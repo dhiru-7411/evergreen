@@ -1,0 +1,87 @@
+{
+  "basedOnVersion": "10.17.0",
+  "intro": "A short route through the official ESLint docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "JavaScript basics"
+  ],
+  "steps": [
+    {
+      "title": "Set it up",
+      "goal": "Lint your first file.",
+      "explanation": "The setup command creates a configuration for your project.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://eslint.org/docs/latest/use/getting-started",
+          "title": "Getting Started with ESLint"
+        }
+      ]
+    },
+    {
+      "title": "Configure it",
+      "goal": "Choose files and settings.",
+      "explanation": "One config file lists rules, plugins and ignored files.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://eslint.org/docs/latest/use/configure/configuration-files",
+          "title": "Configuration Files"
+        }
+      ]
+    },
+    {
+      "title": "Choose rules",
+      "goal": "Decide what matters.",
+      "explanation": "Set each rule to off, warn or error.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://eslint.org/docs/latest/use/configure/rules",
+          "title": "Configure Rules"
+        }
+      ]
+    },
+    {
+      "title": "Add plugins",
+      "goal": "Cover frameworks and TypeScript.",
+      "explanation": "Plugins add rules for specific tools.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://eslint.org/docs/latest/use/configure/plugins",
+          "title": "Configure Plugins"
+        }
+      ]
+    },
+    {
+      "title": "Run it everywhere",
+      "goal": "Fix problems automatically.",
+      "explanation": "Use the command line locally and in automated checks.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://eslint.org/docs/latest/use/command-line-interface",
+          "title": "Command Line Interface Reference"
+        }
+      ]
+    }
+  ]
+}

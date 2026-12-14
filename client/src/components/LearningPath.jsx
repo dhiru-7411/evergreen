@@ -71,8 +71,8 @@ export const LearningPathSection = ({ topic }) => {
         <>
           {path.outdated && (
             <div className="alert alert-warn" style={{ marginBottom: 14 }}>
-              This path was written for {topic.primaryName} {path.basedOnVersion}. Version {path.currentVersion} is out
-              now, so some steps may have changed. An updated path is on its way.
+              This path was written for {topic.name} {path.basedOnVersion}. Version {path.currentVersion} is out now, so
+              check the official docs for anything that has changed.
             </div>
           )}
           <p className="path-intro">{path.intro}</p>
@@ -81,9 +81,9 @@ export const LearningPathSection = ({ topic }) => {
           )}
           <PathSteps path={path} />
           <p className="faint path-credit">
-            Drafted with AI from the official {topic.name} docs for version {path.basedOnVersion}, then checked and
-            published by <UserLink user={path.reviewedBy} /> {path.reviewedAt && `on ${formatDate(path.reviewedAt)}`}.
-            Every linked source was opened during research.
+            Written with AI help for version {path.basedOnVersion} and published by <UserLink user={path.reviewedBy} />{' '}
+            {path.reviewedAt && `on ${formatDate(path.reviewedAt)}`}. Every link was opened to confirm it exists; the
+            linked official docs are the authority if anything differs.
           </p>
         </>
       )}
@@ -101,7 +101,7 @@ const STATUS_BADGE = {
 };
 
 const Usage = ({ g }) =>
-  g ? (
+  g?.inputTokens ? (
     <span className="faint">
       {g.servedBy || g.model} · effort {g.effort} · {Math.round((g.inputTokens + g.outputTokens) / 1000)}k tokens ·{' '}
       {g.webSearches} searches · {g.webFetches} pages read · {Math.round(g.durationMs / 1000)}s
@@ -145,6 +145,8 @@ export const PathAdmin = ({ topic, onPublished }) => {
     try {
       await api.post(`/paths/${id}/${action}`, { reviewNote: note });
       setNote('');
+      // The published path now shows above; don't repeat it here.
+      setOpen(null);
       setRefresh((n) => n + 1);
       if (action === 'publish') onPublished();
     } catch (err) {
@@ -153,19 +155,17 @@ export const PathAdmin = ({ topic, onPublished }) => {
   };
 
   return (
-    <section className="card path-admin" aria-label="Learning path admin">
-      <div className="spread">
-        <h3>Learning path · admin</h3>
-        <button
-          className="btn btn-sm btn-primary"
-          onClick={generate}
-          disabled={busy || generating || data?.aiEnabled === false}
-        >
-          {generating ? 'Drafting… (1-3 min)' : topic.path ? 'Draft an updated path' : 'Draft a path with AI'}
-        </button>
-      </div>
-      {data?.aiEnabled === false && (
-        <p className="faint">AI is not configured on this server (no ANTHROPIC_API_KEY).</p>
+    // Folded away unless a draft is waiting. Only admins see this box.
+    <details className="card path-admin" open={paths.some((p) => ['draft', 'generating'].includes(p.status))}>
+      <summary>
+        Manage learning path <span className="faint">(only admins see this)</span>
+      </summary>
+      {data?.aiEnabled && (
+        <div>
+          <button className="btn btn-sm btn-primary" onClick={generate} disabled={busy || generating}>
+            {generating ? 'Drafting… (1-3 min)' : topic.path ? 'Draft an updated path' : 'Draft a path with AI'}
+          </button>
+        </div>
       )}
       {(error || loadError) && <div className="alert alert-error">{error || loadError}</div>}
       {paths.length === 0 && <p className="faint">No drafts yet.</p>}
@@ -206,7 +206,9 @@ export const PathAdmin = ({ topic, onPublished }) => {
                   </ul>
                 </div>
               ) : (
-                <p className="faint">✓ Every step cites an official page that was opened and confirmed during research.</p>
+                <p className="faint">
+                  ✓ Every step cites an official page that was opened and confirmed during research.
+                </p>
               )}
               <p className="faint">
                 Read each step against its sources. Unverified links are hidden from learners automatically.
@@ -237,6 +239,6 @@ export const PathAdmin = ({ topic, onPublished }) => {
           )}
         </div>
       ))}
-    </section>
+    </details>
   );
 };

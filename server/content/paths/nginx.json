@@ -1,0 +1,88 @@
+{
+  "basedOnVersion": "1.31.11",
+  "intro": "A short route through the official Nginx docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Using a terminal",
+    "HTTP basics"
+  ],
+  "steps": [
+    {
+      "title": "Learn the basics",
+      "goal": "Serve files.",
+      "explanation": "Start the server, read its configuration and serve static files.",
+      "prerequisites": [],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://nginx.org/en/docs/beginners_guide.html",
+          "title": "Beginner’s Guide"
+        }
+      ]
+    },
+    {
+      "title": "Match requests",
+      "goal": "Understand server blocks.",
+      "explanation": "nginx picks a block by the address and name in the request.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://nginx.org/en/docs/http/request_processing.html",
+          "title": "How nginx processes a request"
+        }
+      ]
+    },
+    {
+      "title": "Turn on HTTPS",
+      "goal": "Encrypt traffic.",
+      "explanation": "Add a certificate and choose safe settings.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://nginx.org/en/docs/http/configuring_https_servers.html",
+          "title": "Configuring HTTPS servers"
+        }
+      ]
+    },
+    {
+      "title": "Balance load",
+      "goal": "Spread traffic over servers.",
+      "explanation": "Send requests to several copies of an app.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://nginx.org/en/docs/http/load_balancing.html",
+          "title": "Using nginx as HTTP load balancer"
+        }
+      ]
+    },
+    {
+      "title": "Control caching and compression",
+      "goal": "Speed up responses.",
+      "explanation": "The proxy module covers passing requests to an app, caching and timeouts.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://nginx.org/en/docs/http/ngx_http_proxy_module.html",
+          "title": "Module ngx_http_proxy_module"
+        }
+      ]
+    }
+  ]
+}

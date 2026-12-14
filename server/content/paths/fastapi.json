@@ -1,0 +1,104 @@
+{
+  "basedOnVersion": "0.168.1",
+  "intro": "A short route through the official FastAPI docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Python functions and type hints",
+    "HTTP basics"
+  ],
+  "steps": [
+    {
+      "title": "Write your first API",
+      "goal": "Run an app and open its docs page.",
+      "explanation": "A decorated function becomes an endpoint, and FastAPI creates interactive documentation for it.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://fastapi.tiangolo.com/tutorial/first-steps/",
+          "title": "First Steps"
+        }
+      ]
+    },
+    {
+      "title": "Read path and query parameters",
+      "goal": "Accept input from the URL.",
+      "explanation": "Type hints tell FastAPI how to convert and check each value.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://fastapi.tiangolo.com/tutorial/path-params/",
+          "title": "Path Parameters"
+        }
+      ]
+    },
+    {
+      "title": "Accept JSON bodies",
+      "goal": "Validate complex input.",
+      "explanation": "Pydantic models describe the body, and invalid requests get a clear error.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://fastapi.tiangolo.com/tutorial/body/",
+          "title": "Request Body"
+        }
+      ]
+    },
+    {
+      "title": "Share logic with dependencies",
+      "goal": "Avoid repeating code.",
+      "explanation": "Dependencies provide things like database sessions or the current user to any endpoint.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://fastapi.tiangolo.com/tutorial/dependencies/",
+          "title": "Dependencies"
+        }
+      ]
+    },
+    {
+      "title": "Connect a database",
+      "goal": "Store real data.",
+      "explanation": "Use a session per request to read and write records.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://fastapi.tiangolo.com/tutorial/sql-databases/",
+          "title": "SQL (Relational) Databases"
+        }
+      ]
+    },
+    {
+      "title": "Add security",
+      "goal": "Protect endpoints.",
+      "explanation": "Learn how FastAPI supports token-based login.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://fastapi.tiangolo.com/tutorial/security/",
+          "title": "Security"
+        }
+      ]
+    }
+  ]
+}

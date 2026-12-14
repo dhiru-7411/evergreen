@@ -1,0 +1,88 @@
+{
+  "basedOnVersion": "5.27.1",
+  "intro": "A short route through the official Hugging Face Transformers docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Python basics",
+    "Basic machine learning ideas"
+  ],
+  "steps": [
+    {
+      "title": "Run a ready-made model",
+      "goal": "Try it in a few lines.",
+      "explanation": "Pipelines handle the details for common tasks.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://huggingface.co/docs/transformers/quicktour",
+          "title": "Quickstart"
+        }
+      ]
+    },
+    {
+      "title": "Use pipelines",
+      "goal": "Cover text, images and audio.",
+      "explanation": "Pick a task and a model, then pass in your data.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://huggingface.co/docs/transformers/pipeline_tutorial",
+          "title": "Pipeline"
+        }
+      ]
+    },
+    {
+      "title": "Generate text",
+      "goal": "Control the output.",
+      "explanation": "Settings change how creative or predictable the text is.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://huggingface.co/docs/transformers/llm_tutorial",
+          "title": "Text generation"
+        }
+      ]
+    },
+    {
+      "title": "Fine-tune a model",
+      "goal": "Adapt it to your data.",
+      "explanation": "Start from a trained model and continue training on your examples.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 4,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://huggingface.co/docs/transformers/training",
+          "title": "Fine-tuning"
+        }
+      ]
+    },
+    {
+      "title": "Take the free course",
+      "goal": "Go deeper.",
+      "explanation": "The official course covers the ideas from the beginning.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 10,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+          "title": "Introduction"
+        }
+      ]
+    }
+  ]
+}

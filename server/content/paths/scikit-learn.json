@@ -1,0 +1,104 @@
+{
+  "basedOnVersion": "1.10.0",
+  "intro": "A short route through the official scikit-learn docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Python and NumPy basics",
+    "School-level statistics"
+  ],
+  "steps": [
+    {
+      "title": "Train a first model",
+      "goal": "Fit and predict.",
+      "explanation": "Every model uses the same few methods.",
+      "prerequisites": [],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://scikit-learn.org/stable/getting_started.html",
+          "title": "Getting Started"
+        }
+      ]
+    },
+    {
+      "title": "Prepare your data",
+      "goal": "Scale and encode features.",
+      "explanation": "Most models need numbers on similar scales.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+          "title": "8.3. Preprocessing data"
+        }
+      ]
+    },
+    {
+      "title": "Test fairly",
+      "goal": "Use cross-validation.",
+      "explanation": "Judge a model on data it hasn't seen.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+          "title": "3.1. Cross-validation: evaluating estimator performance"
+        }
+      ]
+    },
+    {
+      "title": "Measure results",
+      "goal": "Pick the right metric.",
+      "explanation": "Accuracy alone can mislead, especially when one class is rare.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+          "title": "3.4. Metrics and scoring: quantifying the quality of predictions"
+        }
+      ]
+    },
+    {
+      "title": "Build pipelines",
+      "goal": "Combine the steps.",
+      "explanation": "Pipelines keep preparation and model together, and help prevent data leaks.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://scikit-learn.org/stable/modules/compose.html",
+          "title": "8.1. Pipelines and composite estimators"
+        }
+      ]
+    },
+    {
+      "title": "Tune settings",
+      "goal": "Find better parameters.",
+      "explanation": "Search through combinations automatically.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://scikit-learn.org/stable/modules/grid_search.html",
+          "title": "3.2. Tuning the hyper-parameters of an estimator"
+        }
+      ]
+    }
+  ]
+}

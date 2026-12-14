@@ -1,0 +1,87 @@
+{
+  "basedOnVersion": "2.5.0",
+  "intro": "A short route through the official Kotlin docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Basic programming in any language"
+  ],
+  "steps": [
+    {
+      "title": "Tour the basics",
+      "goal": "Learn variables and functions.",
+      "explanation": "The official tour teaches the core language in the browser.",
+      "prerequisites": [],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://kotlinlang.org/docs/kotlin-tour-welcome.html",
+          "title": "Welcome to our tour of Kotlin!"
+        }
+      ]
+    },
+    {
+      "title": "Avoid null errors",
+      "goal": "Use null safety.",
+      "explanation": "Kotlin's types show which values may be missing.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://kotlinlang.org/docs/null-safety.html",
+          "title": "Null safety"
+        }
+      ]
+    },
+    {
+      "title": "Work with classes",
+      "goal": "Model data.",
+      "explanation": "Data classes save a lot of repeated code.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://kotlinlang.org/docs/classes.html",
+          "title": "Classes"
+        }
+      ]
+    },
+    {
+      "title": "Transform collections",
+      "goal": "Filter and group data.",
+      "explanation": "Built-in operations replace most loops.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://kotlinlang.org/docs/collections-overview.html",
+          "title": "Collections overview"
+        }
+      ]
+    },
+    {
+      "title": "Write async code with coroutines",
+      "goal": "Run work at the same time.",
+      "explanation": "Coroutines make asynchronous code read like ordinary code.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 4,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://kotlinlang.org/docs/coroutines-guide.html",
+          "title": "Coroutines guide"
+        }
+      ]
+    }
+  ]
+}

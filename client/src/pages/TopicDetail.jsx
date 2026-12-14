@@ -8,6 +8,7 @@ import PostCard from '../components/PostCard';
 import Resources from '../components/Resources';
 import { LearningPathSection, PathAdmin } from '../components/LearningPath';
 import { Loading, ErrorBox, Empty } from '../components/Status';
+import { isProduct, packageLabel, registryName, registrySource, releaseSource } from '../utils/packages';
 import { compactNumber, formatDate, timeAgo } from '../utils/format';
 
 const PackageLinks = ({ pkg }) => (
@@ -24,7 +25,7 @@ const PackageLinks = ({ pkg }) => (
     )}
     {pkg.npmUrl && (
       <a href={pkg.npmUrl} target="_blank" rel="noreferrer">
-        npm
+        {registryName(pkg.name)}
       </a>
     )}
   </span>
@@ -69,10 +70,11 @@ const TopicDetail = () => {
   if (!topic) return null;
 
   const { primary, primaryName, sources } = topic;
+  // Downloads are counted differently per registry, so only compare like with like.
+  const sameRegistry = (p) => registryName(p.name) === registryName(topic.primary?.name);
   const extraPackages = topic.packages.slice(1);
   const cite = makeCite(sources);
-  const npm = (name) => `npm:${name}`;
-  const depsDev = (name) => `depsdev:${name}`;
+  const primaryId = topic.primary?.name ?? primaryName;
 
   const handleDelete = async () => {
     setDeleteError('');
@@ -98,7 +100,7 @@ const TopicDetail = () => {
             {topic.summarySource === 'editor' ? (
               <span className="faint summary-source"> (editor's summary)</span>
             ) : (
-              cite([npm(primaryName)])
+              cite([registrySource(primaryId)])
             )}
           </p>
         )}
@@ -107,7 +109,7 @@ const TopicDetail = () => {
       {primary?.deprecated && (
         <div className="alert alert-error" role="alert" style={{ marginBottom: 20 }}>
           <b>{primaryName} is deprecated.</b> {primary.deprecated}
-          {cite([npm(primaryName)])}
+          {cite([registrySource(primaryId)])}
         </div>
       )}
 
@@ -115,7 +117,7 @@ const TopicDetail = () => {
         <div className="alert alert-warn" style={{ marginBottom: 20 }}>
           {primaryName}@{primary.version} has {primary.advisoryCount} known security{' '}
           {primary.advisoryCount === 1 ? 'advisory' : 'advisories'}. Check the details before using it.
-          {cite([depsDev(primaryName)])}
+          {cite([releaseSource(primaryId)])}
         </div>
       )}
 
@@ -125,34 +127,50 @@ const TopicDetail = () => {
             <div className="stat-number mono-num">{primary.version}</div>
             <div className="faint">
               latest <span className="mono">{primaryName}</span>
-              {cite([npm(primaryName)])}
+              {cite([registrySource(primaryId)])}
             </div>
           </div>
           <div className="card stat">
             <div className="stat-number">{primary.publishedAt ? timeAgo(primary.publishedAt) : '-'}</div>
             <div className="faint">
               {primary.publishedAt ? `released ${formatDate(primary.publishedAt)}` : 'release date unknown'}
-              {cite([depsDev(primaryName)])}
+              {cite([releaseSource(primaryId)])}
             </div>
           </div>
           <div className="card stat">
-            <div className="stat-number">{compactNumber(primary.weeklyDownloads)}</div>
-            <div className="faint">
-              downloads last week
-              {cite([npm(primaryName)])}
-            </div>
+            {isProduct(primaryId) ? (
+              <>
+                <div className="stat-number">
+                  {primary.supportedUntil ? new Date(primary.supportedUntil).getFullYear() : 'Ongoing'}
+                </div>
+                <div className="faint">
+                  {primary.supportedUntil ? `supported until ${formatDate(primary.supportedUntil)}` : 'no end date set'}
+                  {cite([registrySource(primaryId)])}
+                </div>
+              </>
+            ) : (
+              <>
+                <div className="stat-number">{compactNumber(primary.weeklyDownloads)}</div>
+                <div className="faint">
+                  downloads last week
+                  {cite([registrySource(primaryId)])}
+                </div>
+              </>
+            )}
           </div>
-          <div className="card stat">
-            <div className="stat-number">{primary.license || '-'}</div>
-            <div className="faint">
-              license
-              {cite([npm(primaryName)])} · <PackageLinks pkg={primary} />
+          {!isProduct(primaryId) && (
+            <div className="card stat">
+              <div className="stat-number">{primary.license || '-'}</div>
+              <div className="faint">
+                license
+                {cite([registrySource(primaryId)])} · <PackageLinks pkg={primary} />
+              </div>
             </div>
-          </div>
+          )}
         </section>
       ) : (
         <div className="alert alert-warn" style={{ marginBottom: 24 }}>
-          Couldn't load live data for <span className="mono">{primaryName}</span> from npm. Try again later.
+          Couldn't load live data for <span className="mono">{primaryName}</span> right now. Try again later.
         </div>
       )}
 
@@ -171,14 +189,14 @@ const TopicDetail = () => {
             <tbody>
               {extraPackages.map((p) => (
                 <tr key={p.name}>
-                  <td className="mono">{p.name}</td>
+                  <td className="mono">{packageLabel(p.name)}</td>
                   <td className="mono">
                     {p.version ?? '-'}
-                    {cite([npm(p.name)])}
+                    {cite([registrySource(p.name)])}
                   </td>
                   <td>
                     {p.publishedAt ? timeAgo(p.publishedAt) : '-'}
-                    {cite([depsDev(p.name)])}
+                    {cite([releaseSource(p.name)])}
                   </td>
                   <td>{compactNumber(p.weeklyDownloads)}</td>
                 </tr>
@@ -197,7 +215,7 @@ const TopicDetail = () => {
             {topic.alternatives.map((alt) => (
               <article key={alt.name} className="card alt-card">
                 <div className="spread">
-                  <h3 className="mono">{alt.name}</h3>
+                  <h3 className="mono">{packageLabel(alt.name)}</h3>
                   <span className="row">
                     {alt.deprecated && <span className="badge s-stale">Deprecated</span>}
                     {alt.advisoryCount > 0 && (
@@ -208,7 +226,7 @@ const TopicDetail = () => {
                     {alt.found ? (
                       <span className="chip mono">v{alt.version}</span>
                     ) : (
-                      <span className="faint">not found on npm</span>
+                      <span className="faint">no version data</span>
                     )}
                   </span>
                 </div>
@@ -219,16 +237,19 @@ const TopicDetail = () => {
                 )}
                 {alt.found && (
                   <div className="topic-meta faint">
-                    <span>
-                      {compactNumber(alt.weeklyDownloads)}/week
-                      {share(alt.weeklyDownloads, primary?.weeklyDownloads) &&
-                        ` (${share(alt.weeklyDownloads, primary.weeklyDownloads)} of ${primaryName})`}
-                      {cite([npm(alt.name)])}
-                    </span>
+                    {alt.weeklyDownloads != null && (
+                      <span>
+                        {compactNumber(alt.weeklyDownloads)}/week
+                        {sameRegistry(alt) &&
+                          share(alt.weeklyDownloads, primary?.weeklyDownloads) &&
+                          ` (${share(alt.weeklyDownloads, primary.weeklyDownloads)} of ${primaryName})`}
+                        {cite([registrySource(alt.name)])}
+                      </span>
+                    )}
                     {alt.publishedAt && (
                       <span>
                         released {timeAgo(alt.publishedAt)}
-                        {cite([depsDev(alt.name)])}
+                        {cite([releaseSource(alt.name)])}
                       </span>
                     )}
                     <PackageLinks pkg={alt} />
@@ -248,7 +269,7 @@ const TopicDetail = () => {
       <section className="topic-section">
         <h2 className="section-title">Tutorials on Evergreen</h2>
         {topic.posts.length === 0 ? (
-          <Empty>No tutorials on Evergreen use {topic.packages.join(', ')} yet.</Empty>
+          <Empty>No tutorials about {topic.name} on Evergreen yet.</Empty>
         ) : (
           <div className="post-list">
             {topic.posts.map((post) => (
@@ -263,7 +284,8 @@ const TopicDetail = () => {
         <p className="faint">
           Versions, dates, downloads and advisories are fetched automatically from these sources
           {topic.checkedAt && `, last checked ${timeAgo(topic.checkedAt)}`}. Notes marked "editor's" are written by
-          Evergreen editors; community resources show who suggested and reviewed them.
+          Evergreen editors; suggested links show who suggested and reviewed them, and videos and articles are found
+          automatically.
         </p>
         <ol>
           {sources.map((s, i) => (

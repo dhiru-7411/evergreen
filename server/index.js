@@ -3,6 +3,7 @@ require('dotenv').config();
 const mongoose = require('mongoose');
 const app = require('./app');
 const { startFreshnessJob } = require('./services/freshnessService');
+const { syncCatalog } = require('./services/catalogSync');
 
 for (const key of ['MONGO_URI', 'JWT_SECRET']) {
   if (!process.env[key]) {
@@ -19,7 +20,12 @@ mongoose.connect(process.env.MONGO_URI)
     app.listen(PORT, () => {
       console.log(`Server running on port ${PORT}`);
     });
-    startFreshnessJob();
+    syncCatalog()
+      .then(({ topics, paths }) => {
+        if (topics || paths) console.log(`[catalog] added ${topics} topic(s) and ${paths} draft path(s)`);
+      })
+      .catch((err) => console.error('[catalog] sync failed:', err.message))
+      .finally(startFreshnessJob);
   })
   .catch((err) => {
     console.error('MongoDB connection error:', err);

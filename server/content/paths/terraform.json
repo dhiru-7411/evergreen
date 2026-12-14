@@ -1,0 +1,88 @@
+{
+  "basedOnVersion": "1.17.3",
+  "intro": "A short route through the official Terraform docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Using a terminal",
+    "Basic cloud ideas"
+  ],
+  "steps": [
+    {
+      "title": "Understand infrastructure as code",
+      "goal": "Know why it helps.",
+      "explanation": "Files can be reviewed, shared and repeated, unlike clicks in a console.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://developer.hashicorp.com/terraform/intro",
+          "title": "What is Terraform"
+        }
+      ]
+    },
+    {
+      "title": "Learn the language",
+      "goal": "Read and write configuration.",
+      "explanation": "Blocks describe the things you want to exist.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://developer.hashicorp.com/terraform/language",
+          "title": "Overview"
+        }
+      ]
+    },
+    {
+      "title": "Define resources",
+      "goal": "Create real things.",
+      "explanation": "A resource block describes one piece of infrastructure.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://developer.hashicorp.com/terraform/language/resources",
+          "title": "Create and manage resources overview"
+        }
+      ]
+    },
+    {
+      "title": "Understand state",
+      "goal": "Know what Terraform remembers.",
+      "explanation": "State links your files to what really exists.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://developer.hashicorp.com/terraform/language/state",
+          "title": "State"
+        }
+      ]
+    },
+    {
+      "title": "Reuse with modules",
+      "goal": "Avoid copying.",
+      "explanation": "A module groups resources so you can use them again.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://developer.hashicorp.com/terraform/language/modules",
+          "title": "Modules overview"
+        }
+      ]
+    }
+  ]
+}

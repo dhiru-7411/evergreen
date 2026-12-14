@@ -1,0 +1,87 @@
+{
+  "basedOnVersion": "16.5.1",
+  "intro": "A short route through the official Cypress docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "JavaScript basics"
+  ],
+  "steps": [
+    {
+      "title": "Install Cypress",
+      "goal": "Open the app.",
+      "explanation": "Cypress guides you through the setup the first time you open it.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.cypress.io/app/get-started/install-cypress",
+          "title": "Install using npm, Yarn, pnpm, or Bun"
+        }
+      ]
+    },
+    {
+      "title": "Write a first test",
+      "goal": "Visit a page and check it.",
+      "explanation": "Tests chain commands that read like instructions.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.cypress.io/app/end-to-end-testing/writing-your-first-end-to-end-test",
+          "title": "End-to-end testing: your first test with Cypress"
+        }
+      ]
+    },
+    {
+      "title": "Understand how commands run",
+      "goal": "Avoid common confusion.",
+      "explanation": "Commands are queued and retried rather than run at once.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.cypress.io/app/core-concepts/introduction-to-cypress",
+          "title": "Introduction to Cypress"
+        }
+      ]
+    },
+    {
+      "title": "Control the network",
+      "goal": "Test without a real server.",
+      "explanation": "Intercept requests and return your own data.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.cypress.io/app/guides/network-requests",
+          "title": "Intercepting network requests"
+        }
+      ]
+    },
+    {
+      "title": "Follow best practices",
+      "goal": "Keep tests stable.",
+      "explanation": "Learn how to pick elements and keep tests independent.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.cypress.io/app/core-concepts/best-practices",
+          "title": "Cypress best practices"
+        }
+      ]
+    }
+  ]
+}

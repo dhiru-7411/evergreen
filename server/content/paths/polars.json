@@ -1,0 +1,87 @@
+{
+  "basedOnVersion": "2.2.0",
+  "intro": "A short route through the official Polars docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Python basics"
+  ],
+  "steps": [
+    {
+      "title": "Get started",
+      "goal": "Read and filter data.",
+      "explanation": "See the main operations on a small example.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.pola.rs/user-guide/getting-started/",
+          "title": "Getting started"
+        }
+      ]
+    },
+    {
+      "title": "Think in expressions",
+      "goal": "Combine operations.",
+      "explanation": "Expressions describe calculations that Polars can run in parallel.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.pola.rs/user-guide/concepts/expressions-and-contexts/",
+          "title": "Expressions and contexts"
+        }
+      ]
+    },
+    {
+      "title": "Use the lazy API",
+      "goal": "Let Polars optimise.",
+      "explanation": "A lazy query is planned as a whole before it runs.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.pola.rs/user-guide/concepts/lazy-api/",
+          "title": "Lazy API"
+        }
+      ]
+    },
+    {
+      "title": "Aggregate",
+      "goal": "Summarise by group.",
+      "explanation": "Group rows and calculate several results at once.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.pola.rs/user-guide/expressions/aggregation/",
+          "title": "Aggregation"
+        }
+      ]
+    },
+    {
+      "title": "Join tables",
+      "goal": "Combine datasets.",
+      "explanation": "Match rows between tables.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.pola.rs/user-guide/transformations/joins/",
+          "title": "Joins"
+        }
+      ]
+    }
+  ]
+}

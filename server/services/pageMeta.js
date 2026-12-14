@@ -10,6 +10,7 @@ const Post = require('../models/Post');
 const User = require('../models/User');
 const LearningPath = require('../models/LearningPath');
 const appUrl = require('../utils/appUrl');
+const { parsePackageId } = require('../utils/packageId');
 
 const SITE = 'Evergreen';
 const DEFAULT = {
@@ -40,7 +41,7 @@ async function topicMeta(slug) {
     facts.push(`Latest: v${primary.version}${primary.publishedAt ? ` (${formatDate(primary.publishedAt)})` : ''}.`);
   }
   if (path) facts.push('Step-by-step learning path from the official docs.');
-  if (topic.alternatives?.length) facts.push(`Alternatives: ${topic.alternatives.map((a) => a.name).slice(0, 4).join(', ')}.`);
+  if (topic.alternatives?.length) facts.push(`Alternatives: ${topic.alternatives.map((a) => parsePackageId(a.name).name).slice(0, 4).join(', ')}.`);
   return {
     title: `Learn ${topic.name}${primary?.version ? ` ${primary.version.split('.')[0]}` : ''} | ${SITE}`,
     description: clip(`${topic.summary || primary?.description || ''} ${facts.join(' ')}`),

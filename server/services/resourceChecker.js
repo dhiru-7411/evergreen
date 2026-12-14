@@ -4,6 +4,7 @@
 // and tutorials written for an old major version.
 const semver = require('semver');
 const { safeFetchPage } = require('./safeFetch');
+const { parsePackageId } = require('../utils/packageId');
 
 let fetchPage = safeFetchPage;
 
@@ -33,6 +34,10 @@ function extractText(html) {
 const escapeRegex = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
 // Bare names of scoped packages that say nothing about the topic on their own.
+// Topic and package names that are also everyday words ("go", the npm package
+// "ai"); the topic's other names identify it instead.
+const EVERYDAY = new Set(['go', 'ai', 'node']);
+
 const GENERIC = new Set(['sdk', 'core', 'client', 'cli', 'api', 'node', 'js', 'test', 'utils', 'server', 'react', 'vue']);
 
 // Words that identify the topic: its name, extra keywords, and its packages.
@@ -40,12 +45,15 @@ const GENERIC = new Set(['sdk', 'core', 'client', 'cli', 'api', 'node', 'js', 't
 // counts too, unless it's generic ("@anthropic-ai/sdk" -> "sdk").
 function topicTerms(topic) {
   const terms = new Set([topic.name.toLowerCase(), ...(topic.keywords ?? []).map((k) => k.toLowerCase())]);
-  for (const pkg of topic.packages) {
+  for (const id of topic.packages) {
+    const { ecosystem, name: pkg } = parsePackageId(id);
+    // Product slugs ("oracle-jdk") aren't words people use; the topic name is.
+    if (ecosystem === 'eol') continue;
     terms.add(pkg);
     const bare = pkg.startsWith('@') ? pkg.split('/')[1] : null;
     if (bare && !GENERIC.has(bare)) terms.add(bare);
   }
-  return [...terms].filter((t) => t.length >= 2);
+  return [...terms].filter((t) => t.length >= 2 && !EVERYDAY.has(t));
 }
 
 function relevance(topic, { title, text }) {
@@ -66,7 +74,7 @@ function relevance(topic, { title, text }) {
 // Finds which major versions of the primary package the page talks about:
 // "react@18", "react 18.2", "React v19", "next@^14".
 function versionsMentioned(topic, text) {
-  const pkg = topic.packages[0];
+  const pkg = parsePackageId(topic.packages[0]).name;
   const names = [...new Set([pkg, pkg.split('/').pop(), topic.name])].map(escapeRegex).join('|');
   const re = new RegExp(`(?:^|[^a-z0-9])(?:${names})(?:@[\\^~]?|\\s+v?|\\s+version\\s+)(\\d{1,3})(?:\\.\\d+){0,2}(?![\\d])`, 'gi');
   const majors = new Set();

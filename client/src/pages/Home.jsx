@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { useFetch } from '../hooks/useFetch';
+import { searchTopics } from '../utils/packages';
 import { usePageMeta } from '../hooks/usePageMeta';
 import PostCard from '../components/PostCard';
 import { Loading, ErrorBox, Empty } from '../components/Status';
@@ -57,6 +58,10 @@ const Home = () => {
   const query = new URLSearchParams({ page, limit: 10, ...(status !== 'all' && { status }), ...(q && { q }) });
   const { data, loading, error } = useFetch(`/posts?${query}`);
   const { data: stats } = useFetch('/posts/stats');
+  const { data: topics } = useFetch(q ? '/topics' : null);
+  const { data: categories } = useFetch(q ? '/topics/categories' : null);
+  const areaName = Object.fromEntries((categories ?? []).map((c) => [c.id, c.name]));
+  const matchingTopics = q ? searchTopics(topics ?? [], q, areaName) : [];
   usePageMeta();
 
   const go = (next) =>
@@ -89,12 +94,28 @@ const Home = () => {
         <input
           className="input"
           type="search"
-          placeholder="Search posts or packages, e.g. react"
-          aria-label="Search posts"
+          placeholder="Search topics and tutorials, e.g. react"
+          aria-label="Search topics and tutorials"
           value={text}
           onChange={onSearch}
         />
       </form>
+
+      {matchingTopics.length > 0 && (
+        <section className="card topic-hits" aria-label="Matching topics">
+          <h2>Learn</h2>
+          <ul>
+            {matchingTopics.slice(0, 6).map((t) => (
+              <li key={t._id}>
+                <Link to={`/learn/${t.slug}`}>{t.name}</Link> <span className="faint">{t.summary}</span>
+              </li>
+            ))}
+          </ul>
+          {matchingTopics.length > 6 && (
+            <Link to={`/learn?q=${encodeURIComponent(q)}`}>See all {matchingTopics.length} topics →</Link>
+          )}
+        </section>
+      )}
 
       <div className="tabs" role="tablist">
         {FILTERS.map((f) => (
@@ -117,7 +138,10 @@ const Home = () => {
         (data.items.length === 0 ? (
           <Empty>
             {q ? (
-              `No posts match “${q}”.`
+              <>
+                No posts match “{q}”.{' '}
+                {matchingTopics.length === 0 && <Link to="/learn/requests">Ask us to cover it.</Link>}
+              </>
             ) : status === 'all' ? (
               <>
                 No posts yet. <Link to="/create">Write the first one.</Link>

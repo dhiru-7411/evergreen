@@ -1,0 +1,104 @@
+{
+  "basedOnVersion": "12.6.3",
+  "intro": "A short route through the official NestJS docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "TypeScript, including classes and decorators",
+    "HTTP and REST basics"
+  ],
+  "steps": [
+    {
+      "title": "Create a project",
+      "goal": "Run a Nest app.",
+      "explanation": "The CLI creates a starter app with a module, a controller and a service.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.nestjs.com/first-steps",
+          "title": "First steps"
+        }
+      ]
+    },
+    {
+      "title": "Handle requests with controllers",
+      "goal": "Define routes.",
+      "explanation": "A controller maps URLs and HTTP methods to class methods.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.nestjs.com/controllers",
+          "title": "Controllers"
+        }
+      ]
+    },
+    {
+      "title": "Put logic in providers",
+      "goal": "Keep controllers thin.",
+      "explanation": "Providers hold business logic, and Nest injects them where they're needed.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.nestjs.com/providers",
+          "title": "Providers"
+        }
+      ]
+    },
+    {
+      "title": "Organise with modules",
+      "goal": "Structure a growing app.",
+      "explanation": "Modules group related controllers and providers.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.nestjs.com/modules",
+          "title": "Modules"
+        }
+      ]
+    },
+    {
+      "title": "Validate input with pipes",
+      "goal": "Reject bad requests early.",
+      "explanation": "Pipes transform and validate incoming data before your handler runs.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.nestjs.com/pipes",
+          "title": "Pipes"
+        }
+      ]
+    },
+    {
+      "title": "Protect routes with guards",
+      "goal": "Control who can do what.",
+      "explanation": "A guard decides whether a request may continue, which makes it the place for access rules.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.nestjs.com/guards",
+          "title": "Guards"
+        }
+      ]
+    }
+  ]
+}

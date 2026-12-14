@@ -1,0 +1,103 @@
+{
+  "basedOnVersion": "5.61.0",
+  "intro": "A short route through the official Svelte docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "HTML, CSS and JavaScript"
+  ],
+  "steps": [
+    {
+      "title": "Create a project",
+      "goal": "Run your first Svelte app.",
+      "explanation": "Scaffold an app and see how a .svelte file holds its script, markup and styles together.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://svelte.dev/docs/svelte/getting-started",
+          "title": "Getting started"
+        }
+      ]
+    },
+    {
+      "title": "Use reactive state",
+      "goal": "Make values update the page.",
+      "explanation": "The $state rune marks a value as reactive, so changing it updates the page.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://svelte.dev/docs/svelte/$state",
+          "title": "$state"
+        }
+      ]
+    },
+    {
+      "title": "Derive values",
+      "goal": "Compute from other state.",
+      "explanation": "$derived recalculates a value whenever the state it uses changes.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://svelte.dev/docs/svelte/$derived",
+          "title": "$derived"
+        }
+      ]
+    },
+    {
+      "title": "Pass props",
+      "goal": "Build reusable components.",
+      "explanation": "Components receive inputs with $props, including defaults.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://svelte.dev/docs/svelte/$props",
+          "title": "$props"
+        }
+      ]
+    },
+    {
+      "title": "Use logic in markup",
+      "goal": "Render lists and conditions.",
+      "explanation": "Template blocks such as #if and #each control what is rendered.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://svelte.dev/docs/svelte/each",
+          "title": "{#each ...}"
+        }
+      ]
+    },
+    {
+      "title": "Run side effects",
+      "goal": "Work with the outside world.",
+      "explanation": "$effect runs code after the page updates. Use it sparingly, for things like canvas or third-party libraries.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://svelte.dev/docs/svelte/$effect",
+          "title": "$effect"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "basedOnVersion": "8.6.0",
+  "intro": "A short route through the official PHP docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "HTML basics"
+  ],
+  "steps": [
+    {
+      "title": "Write your first page",
+      "goal": "Mix PHP with HTML.",
+      "explanation": "PHP runs on the server and sends HTML to the browser.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://www.php.net/manual/en/tutorial.php",
+          "title": "Write your first page"
+        }
+      ]
+    },
+    {
+      "title": "Learn the types",
+      "goal": "Store values.",
+      "explanation": "Cover strings, arrays and type declarations.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://www.php.net/manual/en/language.types.php",
+          "title": "Learn the types"
+        }
+      ]
+    },
+    {
+      "title": "Write functions",
+      "goal": "Reuse code.",
+      "explanation": "Learn arguments, return types and arrow functions.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://www.php.net/manual/en/language.functions.php",
+          "title": "Write functions"
+        }
+      ]
+    },
+    {
+      "title": "Use classes",
+      "goal": "Structure an app.",
+      "explanation": "Objects are the basis of modern PHP frameworks.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://www.php.net/manual/en/language.oop5.php",
+          "title": "Use classes"
+        }
+      ]
+    },
+    {
+      "title": "Query a database safely",
+      "goal": "Prevent SQL injection.",
+      "explanation": "Prepared statements keep input separate from the query.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://www.php.net/manual/en/pdo.prepared-statements.php",
+          "title": "Query a database safely"
+        }
+      ]
+    }
+  ]
+}

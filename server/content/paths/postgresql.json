@@ -1,0 +1,103 @@
+{
+  "basedOnVersion": "19.0",
+  "intro": "A short route through the official PostgreSQL docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Using a terminal"
+  ],
+  "steps": [
+    {
+      "title": "Create a database",
+      "goal": "Connect and run commands.",
+      "explanation": "Install PostgreSQL, create a database and open it with psql.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://www.postgresql.org/docs/current/tutorial-start.html",
+          "title": "Create a database"
+        }
+      ]
+    },
+    {
+      "title": "Learn core SQL",
+      "goal": "Create tables and query them.",
+      "explanation": "Insert rows, select them with conditions, and join tables together.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 4,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
+          "title": "Learn core SQL"
+        }
+      ]
+    },
+    {
+      "title": "Protect data with constraints",
+      "goal": "Stop bad data at the source.",
+      "explanation": "Primary keys, foreign keys and checks enforce your rules inside the database.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+          "title": "Protect data with constraints"
+        }
+      ]
+    },
+    {
+      "title": "Speed up queries with indexes",
+      "goal": "Find rows without scanning everything.",
+      "explanation": "Indexes make lookups fast, at the cost of slower writes.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://www.postgresql.org/docs/current/indexes.html",
+          "title": "Speed up queries with indexes"
+        }
+      ]
+    },
+    {
+      "title": "Read query plans",
+      "goal": "Find out why a query is slow.",
+      "explanation": "EXPLAIN shows how PostgreSQL will run a query.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://www.postgresql.org/docs/current/using-explain.html",
+          "title": "Read query plans"
+        }
+      ]
+    },
+    {
+      "title": "Use transactions",
+      "goal": "Make changes safely.",
+      "explanation": "A transaction applies all of its changes or none of them.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://www.postgresql.org/docs/current/tutorial-transactions.html",
+          "title": "Use transactions"
+        }
+      ]
+    }
+  ]
+}

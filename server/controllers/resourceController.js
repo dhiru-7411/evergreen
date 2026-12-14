@@ -5,7 +5,7 @@ const HttpError = require('../utils/httpError');
 const { checkResource } = require('../services/resourceChecker');
 const { UnsafeUrlError } = require('../services/safeFetch');
 
-const PUBLIC_FIELDS = 'url title kind description checks.version checks.pageTitle submittedBy reviewedBy reviewedAt createdAt status';
+const PUBLIC_FIELDS = 'url title kind description checks.version checks.pageTitle submittedBy reviewedBy reviewedAt createdAt status origin publisher publishedAt';
 const VERSION_ORDER = { current: 0, unknown: 1, outdated: 2 };
 
 // Approved resources for a topic, current ones first.
@@ -38,7 +38,7 @@ const submitResource = async (req, res) => {
   const urlKey = Resource.normalizeUrl(url);
   const existing = await Resource.findOne({ topic: topic._id, urlKey }).select('status');
   if (existing) {
-    throw new HttpError(409, existing.status === 'rejected' ? 'This link was already reviewed and rejected' : 'This link has already been suggested');
+    throw new HttpError(409, existing.status === 'rejected' ? 'This link was already reviewed and rejected' : 'This link is already listed or waiting for review');
   }
 
   let checks;
@@ -90,7 +90,7 @@ const submitResource = async (req, res) => {
 
 // Admin queue: everything pending, plus approved resources readers reported.
 const reviewQueue = async (req, res) => {
-  const [pending, reported] = await Promise.all([
+  const [pending, reported, expired] = await Promise.all([
     Resource.find({ status: 'pending' })
       .populate('submittedBy', 'username')
       .populate('topic', 'name slug')
@@ -101,8 +101,13 @@ const reviewQueue = async (req, res) => {
       .populate('topic', 'name slug')
       .sort({ updatedAt: -1 })
       .lean(),
+    Resource.find({ status: 'expired' })
+      .populate('submittedBy', 'username')
+      .populate('topic', 'name slug')
+      .sort({ updatedAt: -1 })
+      .lean(),
   ]);
-  res.json({ pending, reported });
+  res.json({ pending, reported, expired });
 };
 
 async function review(req, res, status) {
@@ -113,7 +118,10 @@ async function review(req, res, status) {
   resource.reviewedAt = new Date();
   resource.reviewNote = req.body.reviewNote;
   // Approving again after reports means the reports were checked.
-  if (status === 'approved') resource.reports = [];
+  if (status === 'approved') {
+    resource.reports = [];
+    resource.failCount = 0;
+  }
   await resource.save();
   res.json({ _id: resource._id, status: resource.status });
 }

@@ -1,0 +1,87 @@
+{
+  "basedOnVersion": "26.10.0",
+  "intro": "A short route through the official MySQL docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Using a terminal"
+  ],
+  "steps": [
+    {
+      "title": "Connect and run queries",
+      "goal": "Use the MySQL client.",
+      "explanation": "Connect to a server and run your first statements.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://dev.mysql.com/doc/refman/en/connecting-disconnecting.html",
+          "title": "Connect and run queries"
+        }
+      ]
+    },
+    {
+      "title": "Create and fill tables",
+      "goal": "Store your own data.",
+      "explanation": "Create a database and table, then load and read rows.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://dev.mysql.com/doc/refman/en/database-use.html",
+          "title": "Create and fill tables"
+        }
+      ]
+    },
+    {
+      "title": "Practise common queries",
+      "goal": "Solve everyday questions.",
+      "explanation": "Worked examples cover maximums, groups and foreign keys.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://dev.mysql.com/doc/refman/en/examples.html",
+          "title": "Practise common queries"
+        }
+      ]
+    },
+    {
+      "title": "Add indexes",
+      "goal": "Make lookups fast.",
+      "explanation": "Learn how MySQL uses indexes and when they help.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://dev.mysql.com/doc/refman/en/mysql-indexes.html",
+          "title": "Add indexes"
+        }
+      ]
+    },
+    {
+      "title": "Understand slow queries",
+      "goal": "Read an execution plan.",
+      "explanation": "EXPLAIN shows how MySQL runs a statement.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://dev.mysql.com/doc/refman/en/using-explain.html",
+          "title": "Understand slow queries"
+        }
+      ]
+    }
+  ]
+}

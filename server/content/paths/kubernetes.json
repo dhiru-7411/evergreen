@@ -1,0 +1,103 @@
+{
+  "basedOnVersion": "1.37.4",
+  "intro": "A short route through the official Kubernetes docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Docker basics"
+  ],
+  "steps": [
+    {
+      "title": "Get the overview",
+      "goal": "Decide if you need it.",
+      "explanation": "Learn what Kubernetes does and what it leaves to you.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/overview/",
+          "title": "Overview"
+        }
+      ]
+    },
+    {
+      "title": "Do the basics tutorial",
+      "goal": "Run an app on a cluster.",
+      "explanation": "Create a cluster, deploy an app and scale it.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/",
+          "title": "Learn Kubernetes Basics"
+        }
+      ]
+    },
+    {
+      "title": "Understand Pods",
+      "goal": "Learn the smallest unit.",
+      "explanation": "A Pod holds one or more containers that run together.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
+          "title": "Pods"
+        }
+      ]
+    },
+    {
+      "title": "Use Deployments",
+      "goal": "Update without downtime.",
+      "explanation": "A Deployment keeps the right number of Pods running.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+          "title": "Deployments"
+        }
+      ]
+    },
+    {
+      "title": "Connect with Services",
+      "goal": "Give apps a stable address.",
+      "explanation": "Pods come and go, and a Service finds them.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/services-networking/service/",
+          "title": "Service"
+        }
+      ]
+    },
+    {
+      "title": "Manage settings",
+      "goal": "Keep configuration separate.",
+      "explanation": "ConfigMaps hold settings outside the image.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/configmap/",
+          "title": "ConfigMaps"
+        }
+      ]
+    }
+  ]
+}

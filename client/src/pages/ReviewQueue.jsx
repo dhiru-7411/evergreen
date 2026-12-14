@@ -5,6 +5,7 @@ import { useFetch } from '../hooks/useFetch';
 import { useAuth } from '../context/AuthContext';
 import UserLink from '../components/UserLink';
 import { VersionBadge } from '../components/Resources';
+import { PathSteps } from '../components/LearningPath';
 import { Loading, ErrorBox, Empty } from '../components/Status';
 import { timeAgo } from '../utils/format';
 
@@ -96,6 +97,85 @@ const ReviewItem = ({ resource, reported, onDone }) => {
   );
 };
 
+// All learning-path drafts in one place, so nobody has to open every topic.
+const PathDrafts = () => {
+  const [refresh, setRefresh] = useState(0);
+  const { data: drafts, error: loadError } = useFetch('/paths/drafts', refresh);
+  const [message, setMessage] = useState('');
+  const [error, setError] = useState('');
+
+  const act = async (url, done) => {
+    setError('');
+    setMessage('');
+    try {
+      const res = await api.post(url, {});
+      setMessage(done(res.data));
+      setRefresh((n) => n + 1);
+    } catch (err) {
+      setError(errorMessage(err));
+    }
+  };
+
+  if (loadError) return <ErrorBox>{loadError}</ErrorBox>;
+  if (!drafts) return <Loading />;
+  const ready = drafts.filter((d) => !d.warnings?.length);
+
+  return (
+    <section className="topic-section">
+      <div className="spread">
+        <h2 className="section-title">Learning paths to publish ({drafts.length})</h2>
+        {ready.length > 1 && (
+          <button
+            className="btn btn-primary btn-sm"
+            onClick={() => act('/paths/publish-drafts', (r) => `Published ${r.published} learning paths.`)}
+          >
+            Publish all {ready.length}
+          </button>
+        )}
+      </div>
+      {message && (
+        <div className="alert alert-ok" role="status">
+          {message}
+        </div>
+      )}
+      {error && <ErrorBox>{error}</ErrorBox>}
+      {drafts.length === 0 ? (
+        <Empty>No drafts waiting.</Empty>
+      ) : (
+        <div className="post-list">
+          {drafts.map((d) => (
+            <details key={d._id} className="card draft-item">
+              <summary>
+                <b>{d.topic.name}</b>{' '}
+                <span className="faint">
+                  {d.steps.length} steps · for version {d.basedOnVersion}
+                </span>
+              </summary>
+              {d.warnings?.length > 0 && <div className="alert alert-warn">{d.warnings.join(' ')}</div>}
+              <p>{d.intro}</p>
+              <PathSteps path={d} showVerification />
+              <div className="row review-actions">
+                <button
+                  className="btn btn-primary btn-sm"
+                  onClick={() => act(`/paths/${d._id}/publish`, () => `Published ${d.topic.name}.`)}
+                >
+                  Publish
+                </button>
+                <button
+                  className="btn btn-danger btn-sm"
+                  onClick={() => act(`/paths/${d._id}/reject`, () => `Rejected ${d.topic.name}.`)}
+                >
+                  Reject
+                </button>
+              </div>
+            </details>
+          ))}
+        </div>
+      )}
+    </section>
+  );
+};
+
 const ReviewQueue = () => {
   const { user } = useAuth();
   const { data, loading, error, reload } = useFetch(user?.role === 'admin' ? '/resources/review' : null);
@@ -111,6 +191,8 @@ const ReviewQueue = () => {
         <Link to="/learn">← All topics</Link>
       </p>
       <h1>Review queue</h1>
+
+      <PathDrafts />
 
       <h2 className="section-title">Reported by readers ({data.reported.length})</h2>
       {data.reported.length === 0 ? (
@@ -134,6 +216,19 @@ const ReviewQueue = () => {
             <ReviewItem key={r._id} resource={r} onDone={reload} />
           ))}
         </div>
+      )}
+
+      {data.expired?.length > 0 && (
+        <>
+          <h2 className="section-title" style={{ marginTop: 32 }}>
+            Links that stopped working ({data.expired.length})
+          </h2>
+          <div className="post-list">
+            {data.expired.map((r) => (
+              <ReviewItem key={r._id} resource={r} onDone={reload} />
+            ))}
+          </div>
+        </>
       )}
     </>
   );

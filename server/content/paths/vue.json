@@ -1,0 +1,103 @@
+{
+  "basedOnVersion": "3.5.47",
+  "intro": "A short route through the official Vue docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "HTML, CSS and JavaScript"
+  ],
+  "steps": [
+    {
+      "title": "Start a project",
+      "goal": "Create a Vue app and understand its files.",
+      "explanation": "Scaffold an app with the official create tool and learn how a root component is mounted to the page.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://vuejs.org/guide/quick-start.html",
+          "title": "Quick Start"
+        }
+      ]
+    },
+    {
+      "title": "Write templates and reactive state",
+      "goal": "Show data that updates itself.",
+      "explanation": "Templates bind HTML to your data. Reactive state created with ref() updates the page whenever it changes.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://vuejs.org/guide/essentials/reactivity-fundamentals.html",
+          "title": "Reactivity Fundamentals"
+        }
+      ]
+    },
+    {
+      "title": "Handle events and forms",
+      "goal": "Respond to clicks and typing.",
+      "explanation": "Listen to events with v-on and keep form inputs in sync with state using v-model.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://vuejs.org/guide/essentials/forms.html",
+          "title": "Form Input Bindings"
+        }
+      ]
+    },
+    {
+      "title": "Split the page into components",
+      "goal": "Pass data down and events up.",
+      "explanation": "Props send data into a component; emitted events send messages back to the parent.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://vuejs.org/guide/essentials/component-basics.html",
+          "title": "Components Basics"
+        }
+      ]
+    },
+    {
+      "title": "Reuse logic with composables",
+      "goal": "Share stateful logic between components.",
+      "explanation": "A composable is a function that uses the Composition API to package reusable stateful logic.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://vuejs.org/guide/reusability/composables.html",
+          "title": "Composables"
+        }
+      ]
+    },
+    {
+      "title": "Add routing and shared state",
+      "goal": "Build a multi-page app.",
+      "explanation": "Client-side routing swaps views without reloading the page, and a store holds state many components need.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 4,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://vuejs.org/guide/scaling-up/state-management.html",
+          "title": "State Management"
+        }
+      ]
+    }
+  ]
+}

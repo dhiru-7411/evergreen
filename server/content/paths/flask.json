@@ -1,0 +1,103 @@
+{
+  "basedOnVersion": "3.1.3",
+  "intro": "A short route through the official Flask docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Python basics"
+  ],
+  "steps": [
+    {
+      "title": "Install Flask",
+      "goal": "Set up an isolated environment.",
+      "explanation": "A virtual environment keeps each project's packages separate.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://flask.palletsprojects.com/en/stable/installation/",
+          "title": "Installation"
+        }
+      ]
+    },
+    {
+      "title": "Write routes and templates",
+      "goal": "Serve pages.",
+      "explanation": "Routes connect URLs to functions, and templates create the HTML.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://flask.palletsprojects.com/en/stable/quickstart/",
+          "title": "Quickstart"
+        }
+      ]
+    },
+    {
+      "title": "Build the official tutorial app",
+      "goal": "See a whole project.",
+      "explanation": "The tutorial builds a small blog with a database and login.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 5,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://flask.palletsprojects.com/en/stable/tutorial/",
+          "title": "Tutorial"
+        }
+      ]
+    },
+    {
+      "title": "Organise with blueprints",
+      "goal": "Split a growing app.",
+      "explanation": "Blueprints group related routes so they can live in separate files.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://flask.palletsprojects.com/en/stable/blueprints/",
+          "title": "Modular Applications with Blueprints"
+        }
+      ]
+    },
+    {
+      "title": "Test your app",
+      "goal": "Check routes automatically.",
+      "explanation": "The test client sends requests without running a server.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://flask.palletsprojects.com/en/stable/testing/",
+          "title": "Testing Flask Applications"
+        }
+      ]
+    },
+    {
+      "title": "Deploy it",
+      "goal": "Run it properly.",
+      "explanation": "The built-in server is for development only. Use a production server instead.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://flask.palletsprojects.com/en/stable/deploying/",
+          "title": "Deploying to Production"
+        }
+      ]
+    }
+  ]
+}

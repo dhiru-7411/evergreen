@@ -1,0 +1,87 @@
+{
+  "basedOnVersion": "9.0.9",
+  "intro": "A short route through the official MongoDB docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "JSON"
+  ],
+  "steps": [
+    {
+      "title": "Learn the document model",
+      "goal": "Understand databases and collections.",
+      "explanation": "Records are documents grouped in collections, and each can have its own shape.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://www.mongodb.com/docs/manual/introduction/",
+          "title": "What is MongoDB? An Overview of the Database"
+        }
+      ]
+    },
+    {
+      "title": "Create, read, update and delete",
+      "goal": "Work with documents.",
+      "explanation": "Learn the core operations for changing and finding data.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://www.mongodb.com/docs/manual/crud/",
+          "title": "MongoDB CRUD Operations"
+        }
+      ]
+    },
+    {
+      "title": "Design your schema",
+      "goal": "Decide what to embed.",
+      "explanation": "Data used together is often stored together, which is the main difference from tables.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://www.mongodb.com/docs/manual/data-modeling/",
+          "title": "Data Modeling in MongoDB"
+        }
+      ]
+    },
+    {
+      "title": "Analyse with aggregation",
+      "goal": "Summarise data.",
+      "explanation": "A pipeline passes documents through stages such as match and group.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://www.mongodb.com/docs/manual/aggregation/",
+          "title": "Aggregation Operations"
+        }
+      ]
+    },
+    {
+      "title": "Add indexes",
+      "goal": "Avoid scanning every document.",
+      "explanation": "Indexes support the queries you run most.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://www.mongodb.com/docs/manual/indexes/",
+          "title": "Indexes"
+        }
+      ]
+    }
+  ]
+}

@@ -10,10 +10,12 @@ Evergreen started as a MERN blog (Days 1–4 in the git history), grew a freshne
 - Search, public profiles, route-level code splitting
 
 **Learn by topic**
-- Topics in 8 core areas with live package data from npm and deps.dev, numbered citations, editor text labelled
+- 69 topics in 12 areas with live data from npm, PyPI, endoflife.date and deps.dev, numbered citations, editor text labelled
 - Alternatives with "pick this if…" notes and live comparisons
 - Learning paths from official docs: every source opened and checked (including "soft 404" detection), admin review before publishing, "outdated" banner on new majors. Hand-written by default (`content/paths/`), optional Claude drafting with a monthly budget
 - Community resources with SSRF-safe automatic checks, editor review and reader reports
+- Related videos and articles found and refreshed automatically
+- Topic search on the home and Learn pages
 - Request a topic, with voting and duplicate detection
 
 **Accounts and security**
@@ -25,14 +27,14 @@ Evergreen started as a MERN blog (Days 1–4 in the git history), grew a freshne
 - Readable post URLs, Open Graph link previews, page titles, sitemap and robots.txt
 - Accessibility (axe-core, WCAG 2.2 AA: 0 violations) and mobile layout fixes
 - Deployed on Vercel + Render + MongoDB Atlas + Brevo, with a daily live-site check
-- 100 API and unit tests, CI on every push
+- 119 API and unit tests, CI on every push
 
 ## Next
 
 **For learners**
 - Track progress through a learning path
 - Follow a topic and get an email when it ships a new major version
-- More topics from the request queue (e.g. Docker, Python), including other ecosystems such as PyPI
+- More topics from the request queue
 
 **For contributors**
 - Notifications when a suggestion is approved or a fix is merged

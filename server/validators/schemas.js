@@ -96,7 +96,16 @@ const rejectFix = z.object({
   reviewNote: z.string().trim().max(280).optional(),
 });
 
-const packageName = z.string().trim().toLowerCase().max(214).regex(PACKAGE_NAME, 'Not a valid npm package name');
+// npm name, or pypi:name / eol:product (see utils/packageId.js).
+const packageName = z
+  .string()
+  .trim()
+  .toLowerCase()
+  .max(214)
+  .refine(
+    (v) => PACKAGE_NAME.test(v) || /^(pypi|eol):[a-z0-9][a-z0-9._-]*$/.test(v),
+    'Use an npm name, pypi:name or eol:product'
+  );
 
 const createTopic = z.object({
   name: z.string().trim().min(2).max(60),
@@ -113,6 +122,7 @@ const createTopic = z.object({
     .refine((a) => new Set(a.map((x) => x.name)).size === a.length, 'Duplicate alternative')
     .default([]),
   keywords: z.array(z.string().trim().min(2).max(40)).max(10, 'At most 10 keywords').default([]),
+  docsUrl: z.url({ protocol: /^https$/ }).max(300).optional().or(z.literal('')),
   docsDomains: z
     .array(
       z

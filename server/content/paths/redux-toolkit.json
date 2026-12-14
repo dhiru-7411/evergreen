@@ -1,0 +1,87 @@
+{
+  "basedOnVersion": "2.16.0",
+  "intro": "A short route through the official Redux Toolkit docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "React components and hooks"
+  ],
+  "steps": [
+    {
+      "title": "Understand why Redux exists",
+      "goal": "Decide whether you need it.",
+      "explanation": "Redux keeps shared state in one store that changes only through dispatched actions.",
+      "prerequisites": [],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://redux.js.org/tutorials/essentials/part-1-overview-concepts",
+          "title": "Redux Essentials, Part 1: Redux Overview and Concepts"
+        }
+      ]
+    },
+    {
+      "title": "Create a store and slice",
+      "goal": "Define state and how it changes.",
+      "explanation": "A slice groups state with its reducers, and generates the matching actions.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://redux-toolkit.js.org/tutorials/quick-start",
+          "title": "Quick Start"
+        }
+      ]
+    },
+    {
+      "title": "Connect it to React",
+      "goal": "Read and update state in components.",
+      "explanation": "useSelector reads from the store and useDispatch sends actions.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://redux.js.org/tutorials/essentials/part-3-data-flow",
+          "title": "Redux Essentials, Part 3: Basic Redux Data Flow"
+        }
+      ]
+    },
+    {
+      "title": "Handle async work",
+      "goal": "Load data with clear loading states.",
+      "explanation": "Thunks run async code and dispatch actions as a request starts, succeeds or fails.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://redux.js.org/tutorials/essentials/part-5-async-logic",
+          "title": "Redux Essentials, Part 5: Async Logic and Data Fetching"
+        }
+      ]
+    },
+    {
+      "title": "Fetch and cache with RTK Query",
+      "goal": "Stop writing data-loading code by hand.",
+      "explanation": "RTK Query generates hooks that fetch, cache and refresh server data.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://redux-toolkit.js.org/tutorials/rtk-query",
+          "title": "RTK Query"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "basedOnVersion": "1.6.11",
+  "intro": "A short route through the official LangChain docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "JavaScript or Python",
+    "How to call an AI model"
+  ],
+  "steps": [
+    {
+      "title": "Understand the pieces",
+      "goal": "See what it offers.",
+      "explanation": "LangChain gives one interface to many models, plus agents and tools.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.langchain.com/oss/javascript/langchain/overview",
+          "title": "LangChain overview"
+        }
+      ]
+    },
+    {
+      "title": "Build a first agent",
+      "goal": "Follow the quick start.",
+      "explanation": "An agent lets a model decide which tools to use.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.langchain.com/oss/javascript/langchain/quickstart",
+          "title": "Quickstart"
+        }
+      ]
+    },
+    {
+      "title": "Work with models",
+      "goal": "Switch providers.",
+      "explanation": "Call different providers in the same way.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.langchain.com/oss/javascript/langchain/models",
+          "title": "Models"
+        }
+      ]
+    },
+    {
+      "title": "Give it tools",
+      "goal": "Let the model act.",
+      "explanation": "A tool is a function with a description the model can read.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.langchain.com/oss/javascript/langchain/tools",
+          "title": "Tools"
+        }
+      ]
+    },
+    {
+      "title": "Search your own data",
+      "goal": "Add retrieval.",
+      "explanation": "Find relevant text and give it to the model with the question.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.langchain.com/oss/javascript/langchain/retrieval",
+          "title": "Retrieval"
+        }
+      ]
+    }
+  ]
+}

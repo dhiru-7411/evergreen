@@ -1,0 +1,87 @@
+{
+  "basedOnVersion": "2.5.5",
+  "intro": "A short route through the official NumPy docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Python basics"
+  ],
+  "steps": [
+    {
+      "title": "Create arrays",
+      "goal": "Understand shape and type.",
+      "explanation": "An array holds values of one type in any number of dimensions.",
+      "prerequisites": [],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+          "title": "NumPy: the absolute basics for beginners"
+        }
+      ]
+    },
+    {
+      "title": "Index and slice",
+      "goal": "Pick out values.",
+      "explanation": "Select single values, ranges or values that match a condition.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://numpy.org/doc/stable/user/basics.indexing.html",
+          "title": "Indexing on ndarrays"
+        }
+      ]
+    },
+    {
+      "title": "Calculate without loops",
+      "goal": "Use broadcasting.",
+      "explanation": "NumPy stretches smaller arrays to match larger ones.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://numpy.org/doc/stable/user/basics.broadcasting.html",
+          "title": "Broadcasting"
+        }
+      ]
+    },
+    {
+      "title": "Avoid copy mistakes",
+      "goal": "Know views from copies.",
+      "explanation": "Some operations share memory, so changing one array changes another.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://numpy.org/doc/stable/user/basics.copies.html",
+          "title": "Copies and views"
+        }
+      ]
+    },
+    {
+      "title": "Generate random numbers",
+      "goal": "Create repeatable samples.",
+      "explanation": "A seeded generator gives the same numbers each time.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://numpy.org/doc/stable/reference/random/index.html",
+          "title": "Random sampling"
+        }
+      ]
+    }
+  ]
+}

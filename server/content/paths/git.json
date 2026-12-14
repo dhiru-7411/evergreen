@@ -1,0 +1,103 @@
+{
+  "basedOnVersion": "2.56.1",
+  "intro": "A short route through the official Git docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Using a terminal"
+  ],
+  "steps": [
+    {
+      "title": "Understand version control",
+      "goal": "Know what Git stores.",
+      "explanation": "Git saves snapshots of a project, so you can go back to any of them.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F",
+          "title": "Git"
+        }
+      ]
+    },
+    {
+      "title": "Record changes",
+      "goal": "Make commits.",
+      "explanation": "Choose what to include, then save it with a message.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository",
+          "title": "Git"
+        }
+      ]
+    },
+    {
+      "title": "Branch and merge",
+      "goal": "Work on things separately.",
+      "explanation": "Branches keep unfinished work away from the main version.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging",
+          "title": "Git"
+        }
+      ]
+    },
+    {
+      "title": "Share with remotes",
+      "goal": "Push and pull.",
+      "explanation": "Remotes such as GitHub hold a shared copy.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes",
+          "title": "Git"
+        }
+      ]
+    },
+    {
+      "title": "Undo mistakes",
+      "goal": "Recover safely.",
+      "explanation": "Learn which commands are safe and which can lose work.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://git-scm.com/book/en/v2/Git-Basics-Undoing-Things",
+          "title": "Git"
+        }
+      ]
+    },
+    {
+      "title": "Rebase",
+      "goal": "Tidy up history.",
+      "explanation": "Rebasing replays your commits on top of others. Avoid it on shared branches.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://git-scm.com/book/en/v2/Git-Branching-Rebasing",
+          "title": "Git"
+        }
+      ]
+    }
+  ]
+}

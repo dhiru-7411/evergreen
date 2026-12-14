@@ -1,0 +1,289 @@
+# name | category | packages | docsUrl | docsDomains | tags | keywords
+# ~ summary
+# + alternative id | note
+# > step title | goal | explanation | hours | url
+# intro lines start with "i", prior knowledge with "k"
+
+@ Vue | frontend | vue | https://vuejs.org/guide/introduction.html | vuejs.org | vue | Vue.js, Vue 3
+~ An approachable framework for building user interfaces, with templates close to plain HTML.
++ react | Pick this for the largest ecosystem and job market.
++ svelte | Pick this if you want a compiler that ships very little JavaScript.
++ @angular/core | Pick this for large teams that want everything built in.
+k HTML, CSS and JavaScript
+> Start a project | Create a Vue app and understand its files | Scaffold an app with the official create tool and learn how a root component is mounted to the page. | 1 | https://vuejs.org/guide/quick-start.html
+> Write templates and reactive state | Show data that updates itself | Templates bind HTML to your data. Reactive state created with ref() updates the page whenever it changes. | 3 | https://vuejs.org/guide/essentials/reactivity-fundamentals.html
+> Handle events and forms | Respond to clicks and typing | Listen to events with v-on and keep form inputs in sync with state using v-model. | 2 | https://vuejs.org/guide/essentials/forms.html
+> Split the page into components | Pass data down and events up | Props send data into a component; emitted events send messages back to the parent. | 3 | https://vuejs.org/guide/essentials/component-basics.html
+> Reuse logic with composables | Share stateful logic between components | A composable is a function that uses the Composition API to package reusable stateful logic. | 3 | https://vuejs.org/guide/reusability/composables.html
+> Add routing and shared state | Build a multi-page app | Client-side routing swaps views without reloading the page, and a store holds state many components need. | 4 | https://vuejs.org/guide/scaling-up/state-management.html
+
+@ Angular | frontend | @angular/core, @angular/cli | https://angular.dev/overview | angular.dev | angular | -
+~ A complete framework for large web apps, with routing, forms and HTTP built in.
++ react | Pick this for more freedom in choosing your own libraries.
++ vue | Pick this for a gentler learning curve.
+k TypeScript basics
+k HTML and CSS
+> Set up the CLI and a project | Create and run an Angular app | The Angular CLI generates projects and components, runs the dev server and builds for production. | 1 | https://angular.dev/installation
+> Build components and templates | Compose a page from components | A component joins a TypeScript class with an HTML template. Templates bind to the class's data and events. | 4 | https://angular.dev/guide/components
+> Manage state with signals | Make the page react to changes | A signal wraps a value and tells Angular when it changes, so only what depends on it is updated. | 3 | https://angular.dev/guide/signals
+> Share services with dependency injection | Keep logic out of components | Services hold logic and data. Angular creates them and hands them to whatever asks for them. | 3 | https://angular.dev/guide/di
+> Add routes | Move between pages | The router maps URLs to components and can load parts of the app only when they're needed. | 3 | https://angular.dev/guide/routing
+> Handle forms | Collect and validate input | Angular's forms APIs track values, validation errors and whether a field has been touched. | 3 | https://angular.dev/guide/forms
+
+@ Svelte | frontend | svelte | https://svelte.dev/docs/svelte/overview | svelte.dev | svelte | -
+~ A UI framework that compiles components into small, fast JavaScript.
++ react | Pick this for the largest ecosystem.
++ vue | Pick this for a mature framework with a similar template style.
++ solid-js | Pick this if you prefer JSX with fine-grained updates.
+k HTML, CSS and JavaScript
+> Create a project | Run your first Svelte app | Scaffold an app and see how a .svelte file holds its script, markup and styles together. | 1 | https://svelte.dev/docs/svelte/getting-started
+> Use reactive state | Make values update the page | The $state rune marks a value as reactive, so changing it updates the page. | 2 | https://svelte.dev/docs/svelte/$state
+> Derive values | Compute from other state | $derived recalculates a value whenever the state it uses changes. | 1 | https://svelte.dev/docs/svelte/$derived
+> Pass props | Build reusable components | Components receive inputs with $props, including defaults. | 2 | https://svelte.dev/docs/svelte/$props
+> Use logic in markup | Render lists and conditions | Template blocks such as #if and #each control what is rendered. | 2 | https://svelte.dev/docs/svelte/each
+> Run side effects | Work with the outside world | $effect runs code after the page updates. Use it sparingly, for things like canvas or third-party libraries. | 2 | https://svelte.dev/docs/svelte/$effect
+
+@ Tailwind CSS | frontend | tailwindcss | https://tailwindcss.com/docs | tailwindcss.com | tailwindcss, css | Tailwind
+~ Style pages with small utility classes directly in your HTML.
++ bootstrap | Pick this for ready-made components with a standard look.
++ sass | Pick this if you prefer writing stylesheets with variables and nesting.
+k HTML and CSS
+> Install Tailwind | Add it to a project | Tailwind scans your files for class names and generates only the CSS you use. | 1 | https://tailwindcss.com/docs/installation/using-vite
+> Style with utility classes | Build a component without writing CSS | Each class does one thing, such as padding or colour, and you combine them in the markup. | 3 | https://tailwindcss.com/docs/styling-with-utility-classes
+> Make it responsive | Adapt layouts to screen size | Prefix a class with a breakpoint to apply it from that width upwards. | 2 | https://tailwindcss.com/docs/responsive-design
+> Style states | Handle hover, focus and more | Variants apply a class only in a given state, such as hover or focus. | 2 | https://tailwindcss.com/docs/hover-focus-and-other-states
+> Support dark mode | Offer two themes | The dark variant applies classes when dark mode is on. | 1 | https://tailwindcss.com/docs/dark-mode
+> Customise the theme | Match your brand | Theme variables define your colours, fonts and spacing, and create matching classes. | 2 | https://tailwindcss.com/docs/theme
+
+@ Redux Toolkit | frontend | @reduxjs/toolkit, react-redux | https://redux-toolkit.js.org/introduction/getting-started | redux-toolkit.js.org, redux.js.org | redux, react | Redux
+~ The official, recommended way to write Redux for predictable app-wide state.
++ zustand | Pick this for a much smaller API with no boilerplate.
++ jotai | Pick this for state split into small independent pieces.
++ @tanstack/react-query | Pick this if most of your state is data from a server.
+k React components and hooks
+> Understand why Redux exists | Decide whether you need it | Redux keeps shared state in one store that changes only through dispatched actions. | 2 | https://redux.js.org/tutorials/essentials/part-1-overview-concepts
+> Create a store and slice | Define state and how it changes | A slice groups state with its reducers, and generates the matching actions. | 2 | https://redux-toolkit.js.org/tutorials/quick-start
+> Connect it to React | Read and update state in components | useSelector reads from the store and useDispatch sends actions. | 2 | https://redux.js.org/tutorials/essentials/part-3-data-flow
+> Handle async work | Load data with clear loading states | Thunks run async code and dispatch actions as a request starts, succeeds or fails. | 3 | https://redux.js.org/tutorials/essentials/part-5-async-logic
+> Fetch and cache with RTK Query | Stop writing data-loading code by hand | RTK Query generates hooks that fetch, cache and refresh server data. | 3 | https://redux-toolkit.js.org/tutorials/rtk-query
+
+@ TanStack Query | frontend | @tanstack/react-query | https://tanstack.com/query/latest/docs/framework/react/overview | tanstack.com | reactquery, react | React Query
+~ Fetch, cache and refresh server data in React without managing loading state by hand.
++ swr | Pick this for a smaller API that covers the basics.
++ @reduxjs/toolkit | Pick this if you already use Redux; it includes RTK Query.
+k React components and hooks
+k Calling an API with fetch
+> Set it up | Add a query client to your app | The client holds the cache, and a provider makes it available to every component. | 1 | https://tanstack.com/query/latest/docs/framework/react/quick-start
+> Fetch with useQuery | Load data with built-in states | Give a query a key and a function, and it returns the data with loading and error states. | 2 | https://tanstack.com/query/latest/docs/framework/react/guides/queries
+> Choose good query keys | Cache the right things separately | Keys identify cached data. Include every variable the request depends on. | 1 | https://tanstack.com/query/latest/docs/framework/react/guides/query-keys
+> Change data with mutations | Create, update and delete | Mutations send changes to the server and let you react to success or failure. | 2 | https://tanstack.com/query/latest/docs/framework/react/guides/mutations
+> Keep the cache fresh | Refresh after a change | Invalidating a key marks its data as old, so it's fetched again. | 2 | https://tanstack.com/query/latest/docs/framework/react/guides/query-invalidation
+
+@ Node.js | backend | eol:nodejs | https://nodejs.org/en/learn/getting-started/introduction-to-nodejs | nodejs.org | node | NodeJS
+~ Run JavaScript outside the browser, for servers, scripts and tools.
++ eol:deno | Pick this for built-in TypeScript and a permission system.
++ eol:bun | Pick this for speed and an all-in-one toolkit.
+k JavaScript basics, including functions and promises
+> Run your first script | Understand what Node.js is | Node.js runs JavaScript on your computer and adds access to files, the network and processes. | 1 | https://nodejs.org/en/learn/getting-started/introduction-to-nodejs
+> Use npm packages | Add other people's code safely | npm installs packages, and package.json records which versions your project needs. | 1 | https://nodejs.org/en/learn/getting-started/an-introduction-to-the-npm-package-manager
+> Understand the event loop | Know why code runs in the order it does | Node.js handles many tasks on one main thread by not waiting for slow work to finish. | 3 | https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick
+> Work with files | Read and write data | The fs module reads and writes files, with promise-based versions for async code. | 2 | https://nodejs.org/en/learn/manipulating-files/reading-files-with-nodejs
+> Build an HTTP server | Answer requests without a framework | The http module is what frameworks like Express are built on. | 2 | https://nodejs.org/en/learn/http/anatomy-of-an-http-transaction
+> Write tests | Check your code with the built-in runner | Node.js includes a test runner, so small projects need no extra tools. | 2 | https://nodejs.org/en/learn/test-runner/using-test-runner
+
+@ NestJS | backend | @nestjs/core, @nestjs/common | https://docs.nestjs.com/first-steps | docs.nestjs.com | nestjs | Nest
+~ A structured Node.js framework for large server apps, written with TypeScript.
++ express | Pick this for a minimal framework with no imposed structure.
++ fastify | Pick this for speed with less ceremony.
+k TypeScript, including classes and decorators
+k HTTP and REST basics
+> Create a project | Run a Nest app | The CLI creates a starter app with a module, a controller and a service. | 1 | https://docs.nestjs.com/first-steps
+> Handle requests with controllers | Define routes | A controller maps URLs and HTTP methods to class methods. | 2 | https://docs.nestjs.com/controllers
+> Put logic in providers | Keep controllers thin | Providers hold business logic, and Nest injects them where they're needed. | 2 | https://docs.nestjs.com/providers
+> Organise with modules | Structure a growing app | Modules group related controllers and providers. | 2 | https://docs.nestjs.com/modules
+> Validate input with pipes | Reject bad requests early | Pipes transform and validate incoming data before your handler runs. | 2 | https://docs.nestjs.com/pipes
+> Protect routes with guards | Control who can do what | A guard decides whether a request may continue, which makes it the place for access rules. | 2 | https://docs.nestjs.com/guards
+
+@ Fastify | backend | fastify | https://fastify.dev/docs/latest/ | fastify.dev | fastify, node | -
+~ A fast Node.js web framework with built-in validation.
++ express | Pick this for the most tutorials and middleware.
++ hono | Pick this if you also target edge runtimes.
+k Node.js basics
+> Start a server | Answer your first request | Create an instance, add a route and listen on a port. | 1 | https://fastify.dev/docs/latest/Guides/Getting-Started/
+> Define routes | Build an API | Routes accept async handlers: whatever you return is sent as the response. | 2 | https://fastify.dev/docs/latest/Reference/Routes/
+> Validate with schemas | Reject bad input automatically | JSON Schema describes the request, and Fastify validates it before your handler runs. | 2 | https://fastify.dev/docs/latest/Reference/Validation-and-Serialization/
+> Structure with plugins | Split a growing app | Plugins package routes and helpers, and keep them isolated from each other. | 3 | https://fastify.dev/docs/latest/Reference/Plugins/
+> Use hooks | Run code around each request | Hooks run at set points of a request, for things like authentication. | 2 | https://fastify.dev/docs/latest/Reference/Hooks/
+
+@ FastAPI | backend | pypi:fastapi | https://fastapi.tiangolo.com/ | fastapi.tiangolo.com | fastapi, python | -
+~ Build Python APIs quickly with type hints, validation and automatic docs.
++ pypi:django | Pick this for a full framework with an admin site and ORM.
++ pypi:flask | Pick this for a small, flexible framework without type-driven validation.
+k Python functions and type hints
+k HTTP basics
+> Write your first API | Run an app and open its docs page | A decorated function becomes an endpoint, and FastAPI creates interactive documentation for it. | 1 | https://fastapi.tiangolo.com/tutorial/first-steps/
+> Read path and query parameters | Accept input from the URL | Type hints tell FastAPI how to convert and check each value. | 2 | https://fastapi.tiangolo.com/tutorial/path-params/
+> Accept JSON bodies | Validate complex input | Pydantic models describe the body, and invalid requests get a clear error. | 2 | https://fastapi.tiangolo.com/tutorial/body/
+> Share logic with dependencies | Avoid repeating code | Dependencies provide things like database sessions or the current user to any endpoint. | 3 | https://fastapi.tiangolo.com/tutorial/dependencies/
+> Connect a database | Store real data | Use a session per request to read and write records. | 3 | https://fastapi.tiangolo.com/tutorial/sql-databases/
+> Add security | Protect endpoints | Learn how FastAPI supports token-based login. | 3 | https://fastapi.tiangolo.com/tutorial/security/
+
+@ Django | backend | pypi:django | https://docs.djangoproject.com/en/stable/ | docs.djangoproject.com, djangoproject.com | django, python | -
+~ A complete Python web framework with an ORM, admin site and authentication included.
++ pypi:fastapi | Pick this for APIs with automatic validation and docs.
++ pypi:flask | Pick this for a minimal framework you extend yourself.
+k Python basics
+k HTML basics
+> Start a project | Run a Django site | Create a project and an app, and connect a URL to a view. | 2 | https://docs.djangoproject.com/en/stable/intro/tutorial01/
+> Model your data | Define tables in Python | Models describe your data, and migrations turn them into database tables. | 3 | https://docs.djangoproject.com/en/stable/intro/tutorial02/
+> Build views and templates | Show data on pages | Views fetch data and pass it to templates that produce HTML. | 3 | https://docs.djangoproject.com/en/stable/intro/tutorial03/
+> Process forms | Accept input safely | Handle submitted data and use generic views to write less code. | 2 | https://docs.djangoproject.com/en/stable/intro/tutorial04/
+> Write tests | Catch mistakes early | Django's test tools let you check models and simulate requests. | 3 | https://docs.djangoproject.com/en/stable/intro/tutorial05/
+> Prepare for deployment | Check your settings | The deployment checklist covers the settings that must change before going live. | 2 | https://docs.djangoproject.com/en/stable/howto/deployment/checklist/
+
+@ Flask | backend | pypi:flask | https://flask.palletsprojects.com/ | flask.palletsprojects.com | flask, python | -
+~ A small, flexible Python web framework that leaves most choices to you.
++ pypi:fastapi | Pick this for APIs with type-based validation.
++ pypi:django | Pick this when you want an ORM and admin site included.
+k Python basics
+> Install Flask | Set up an isolated environment | A virtual environment keeps each project's packages separate. | 1 | https://flask.palletsprojects.com/en/stable/installation/
+> Write routes and templates | Serve pages | Routes connect URLs to functions, and templates create the HTML. | 3 | https://flask.palletsprojects.com/en/stable/quickstart/
+> Build the official tutorial app | See a whole project | The tutorial builds a small blog with a database and login. | 5 | https://flask.palletsprojects.com/en/stable/tutorial/
+> Organise with blueprints | Split a growing app | Blueprints group related routes so they can live in separate files. | 2 | https://flask.palletsprojects.com/en/stable/blueprints/
+> Test your app | Check routes automatically | The test client sends requests without running a server. | 2 | https://flask.palletsprojects.com/en/stable/testing/
+> Deploy it | Run it properly | The built-in server is for development only. Use a production server instead. | 2 | https://flask.palletsprojects.com/en/stable/deploying/
+
+@ Spring Boot | backend | eol:spring-boot | https://docs.spring.io/spring-boot/index.html | spring.io, docs.spring.io | springboot, java | Spring
+~ Build production-ready Java services with little configuration.
++ eol:dotnet | Pick this if your team works in C#.
++ @nestjs/core | Pick this for a similar structure in TypeScript.
+k Java basics
+k HTTP basics
+> Build your first service | Run a REST endpoint | Spring Initializr creates the project, and an annotated class answers requests. | 2 | https://spring.io/guides/gs/rest-service
+> Understand auto-configuration | Know what Boot does for you | Spring Boot sets up sensible defaults based on the libraries in your project. | 2 | https://docs.spring.io/spring-boot/reference/using/auto-configuration.html
+> Store data with JPA | Save and query objects | Repositories give you database operations without writing the code yourself. | 3 | https://spring.io/guides/gs/accessing-data-jpa
+> Configure per environment | Keep settings out of code | Properties can come from files, environment variables or the command line. | 2 | https://docs.spring.io/spring-boot/reference/features/external-config.html
+> Secure it | Require login | Spring Security protects pages and endpoints. | 3 | https://spring.io/guides/gs/securing-web
+> Monitor with Actuator | See how the app is doing | Actuator adds endpoints for health checks and metrics. | 2 | https://spring.io/guides/gs/actuator-service
+
+@ GraphQL | backend | graphql | https://graphql.org/learn/ | graphql.org | graphql | -
+~ A query language that lets clients ask an API for exactly the data they need.
++ @trpc/server | Pick this for end-to-end types when both sides are TypeScript.
+k How APIs work over HTTP
+> Understand the idea | See how it differs from REST | One endpoint serves a typed schema, and the client chooses the fields. | 1 | https://graphql.org/learn/introduction/
+> Write queries | Ask for nested data | Queries mirror the shape of the result, with arguments and variables. | 2 | https://graphql.org/learn/queries/
+> Design a schema | Describe your data | Types and fields define what clients may ask for. | 3 | https://graphql.org/learn/schema/
+> Change data with mutations | Create and update | Mutations make writes explicit and return the changed data. | 2 | https://graphql.org/learn/mutations/
+> Run queries on the server | Connect fields to data | Each field has a resolver function that fetches its value. | 2 | https://graphql.org/learn/execution/
+> Paginate long lists | Return data in pages | Learn why cursor-based connections are the common pattern. | 2 | https://graphql.org/learn/pagination/
+
+@ Nuxt | fullstack | nuxt | https://nuxt.com/docs/getting-started/introduction | nuxt.com | nuxt, vue | Nuxt.js
+~ The full-stack framework for Vue, with file-based routing and server rendering.
++ next | Pick this if your team uses React.
++ @sveltejs/kit | Pick this if your team uses Svelte.
+k Vue basics
+> Create a project | Run a Nuxt app | The starter sets up Vue, routing and server rendering together. | 1 | https://nuxt.com/docs/getting-started/installation
+> Add pages | Use file-based routing | Files in the pages folder become routes automatically. | 2 | https://nuxt.com/docs/getting-started/routing
+> Fetch data | Load data on the server | Nuxt's composables avoid fetching the same data twice. | 3 | https://nuxt.com/docs/getting-started/data-fetching
+> Share state | Keep state across components | useState creates shared state that works with server rendering. | 1 | https://nuxt.com/docs/getting-started/state-management
+> Write server routes | Add an API to your app | Nuxt includes a server, so you can write endpoints in the same project. | 2 | https://nuxt.com/docs/getting-started/server
+> Deploy | Put it online | The same app can run on a Node.js server, as static files or on serverless hosts. | 1 | https://nuxt.com/docs/getting-started/deployment
+
+@ Astro | fullstack | astro | https://docs.astro.build/en/getting-started/ | docs.astro.build | astro | -
+~ Build fast content sites that send little or no JavaScript by default.
++ next | Pick this for highly interactive React apps.
++ @11ty/eleventy | Pick this for a simpler static site generator.
+k HTML, CSS and JavaScript
+> Create a site | Run Astro locally | The setup wizard creates a project with a page you can edit straight away. | 1 | https://docs.astro.build/en/install-and-setup/
+> Write components | Build reusable parts | Astro components run on the server and produce HTML. | 2 | https://docs.astro.build/en/basics/astro-components/
+> Add pages and layouts | Share a common design | Files in the pages folder become routes, and layouts wrap them. | 2 | https://docs.astro.build/en/basics/astro-pages/
+> Manage content | Organise Markdown safely | Content collections check that every entry has the right fields. | 3 | https://docs.astro.build/en/guides/content-collections/
+> Add interactivity with islands | Load JavaScript only where needed | Islands are interactive components in an otherwise static page. | 2 | https://docs.astro.build/en/concepts/islands/
+> Deploy | Publish the site | Build the site and host it almost anywhere. | 1 | https://docs.astro.build/en/guides/deploy/
+
+@ SvelteKit | fullstack | @sveltejs/kit | https://svelte.dev/docs/kit/introduction | svelte.dev | sveltekit, svelte | -
+~ The official framework for building full apps with Svelte.
++ next | Pick this for React.
++ nuxt | Pick this for Vue.
+k Svelte basics
+> Create a project | Run a SvelteKit app | The CLI sets up routing, building and server rendering. | 1 | https://svelte.dev/docs/kit/creating-a-project
+> Add routes | Build pages and layouts | Folders define URLs, and special files define the page and its layout. | 2 | https://svelte.dev/docs/kit/routing
+> Load data | Fetch before rendering | Load functions supply data to a page on the server or in the browser. | 3 | https://svelte.dev/docs/kit/load
+> Handle forms | Submit data without extra code | Form actions work even before JavaScript has loaded. | 2 | https://svelte.dev/docs/kit/form-actions
+> Choose how pages render | Balance speed and freshness | Pages can be built ahead of time, rendered per request or rendered in the browser. | 2 | https://svelte.dev/docs/kit/page-options
+> Deploy with adapters | Run it on your host | Adapters prepare the app for a specific platform. | 1 | https://svelte.dev/docs/kit/adapters
+
+@ React Router | fullstack | react-router | https://reactrouter.com/home | reactrouter.com | reactrouter, react | Remix
+~ Routing for React, from simple client-side apps to full-stack ones.
++ next | Pick this for a larger framework with server components.
++ @tanstack/react-router | Pick this for fully typed routes and search parameters.
+k React basics
+> Pick a mode | Choose how much you need | React Router can be a small routing library or a full framework. | 1 | https://reactrouter.com/start/modes
+> Set up framework mode | Create a full-stack app | The template includes routing, data loading and server rendering. | 1 | https://reactrouter.com/start/framework/installation
+> Define routes | Nest pages and layouts | Routes can be nested, so shared layouts stay on screen while content changes. | 2 | https://reactrouter.com/start/framework/routing
+> Load data | Fetch before the page shows | Loaders supply data to a route. | 2 | https://reactrouter.com/start/framework/data-loading
+> Change data with actions | Handle form submissions | Actions process changes, and the page's data reloads afterwards. | 2 | https://reactrouter.com/start/framework/actions
+
+@ PostgreSQL | databases | eol:postgresql | https://www.postgresql.org/docs/current/ | postgresql.org | postgres, sql | Postgres
+~ A powerful open-source relational database, and a strong default choice.
++ eol:mysql | Pick this if your host or team already uses it.
++ eol:sqlite | Pick this for small apps that need no separate server.
++ eol:mongodb | Pick this for flexible documents instead of tables.
+k Using a terminal
+> Create a database | Connect and run commands | Install PostgreSQL, create a database and open it with psql. | 1 | https://www.postgresql.org/docs/current/tutorial-start.html
+> Learn core SQL | Create tables and query them | Insert rows, select them with conditions, and join tables together. | 4 | https://www.postgresql.org/docs/current/tutorial-sql.html
+> Protect data with constraints | Stop bad data at the source | Primary keys, foreign keys and checks enforce your rules inside the database. | 2 | https://www.postgresql.org/docs/current/ddl-constraints.html
+> Speed up queries with indexes | Find rows without scanning everything | Indexes make lookups fast, at the cost of slower writes. | 3 | https://www.postgresql.org/docs/current/indexes.html
+> Read query plans | Find out why a query is slow | EXPLAIN shows how PostgreSQL will run a query. | 2 | https://www.postgresql.org/docs/current/using-explain.html
+> Use transactions | Make changes safely | A transaction applies all of its changes or none of them. | 2 | https://www.postgresql.org/docs/current/tutorial-transactions.html
+
+@ MySQL | databases | eol:mysql | https://dev.mysql.com/doc/ | dev.mysql.com | mysql, sql | -
+~ A widely used open-source relational database.
++ eol:postgresql | Pick this for richer features and data types.
++ eol:mariadb | Pick this for a community-run fork of MySQL.
+k Using a terminal
+> Connect and run queries | Use the MySQL client | Connect to a server and run your first statements. | 1 | https://dev.mysql.com/doc/refman/en/connecting-disconnecting.html
+> Create and fill tables | Store your own data | Create a database and table, then load and read rows. | 3 | https://dev.mysql.com/doc/refman/en/database-use.html
+> Practise common queries | Solve everyday questions | Worked examples cover maximums, groups and foreign keys. | 3 | https://dev.mysql.com/doc/refman/en/examples.html
+> Add indexes | Make lookups fast | Learn how MySQL uses indexes and when they help. | 2 | https://dev.mysql.com/doc/refman/en/mysql-indexes.html
+> Understand slow queries | Read an execution plan | EXPLAIN shows how MySQL runs a statement. | 2 | https://dev.mysql.com/doc/refman/en/using-explain.html
+
+@ MongoDB | databases | eol:mongodb, mongodb | https://www.mongodb.com/docs/manual/ | mongodb.com | mongodb | -
+~ A document database that stores flexible, JSON-like records.
++ eol:postgresql | Pick this when your data is highly related.
++ eol:redis | Pick this for caching and very fast key lookups.
+k JSON
+> Learn the document model | Understand databases and collections | Records are documents grouped in collections, and each can have its own shape. | 1 | https://www.mongodb.com/docs/manual/introduction/
+> Create, read, update and delete | Work with documents | Learn the core operations for changing and finding data. | 3 | https://www.mongodb.com/docs/manual/crud/
+> Design your schema | Decide what to embed | Data used together is often stored together, which is the main difference from tables. | 3 | https://www.mongodb.com/docs/manual/data-modeling/
+> Analyse with aggregation | Summarise data | A pipeline passes documents through stages such as match and group. | 3 | https://www.mongodb.com/docs/manual/aggregation/
+> Add indexes | Avoid scanning every document | Indexes support the queries you run most. | 2 | https://www.mongodb.com/docs/manual/indexes/
+
+@ Redis | databases | eol:redis | https://redis.io/docs/latest/ | redis.io | redis | -
+~ An in-memory data store used for caching, queues and real-time features.
++ eol:postgresql | Pick this as your main store for lasting data.
++ eol:mongodb | Pick this for documents kept on disk.
+k Using a terminal
+> Get started | Run Redis and store a value | Redis keeps data in memory, which makes reads and writes very fast. | 1 | https://redis.io/docs/latest/get-started/
+> Learn the data types | Pick the right structure | Strings, hashes, lists, sets and sorted sets each suit different jobs. | 3 | https://redis.io/docs/latest/develop/data-types/
+> Expire keys | Build a cache | Keys can delete themselves after a set time. | 1 | https://redis.io/docs/latest/develop/using-commands/keyspace/
+> Group commands | Run several as one | Transactions run a set of commands without others in between. | 2 | https://redis.io/docs/latest/develop/using-commands/transactions/
+> Understand persistence | Know what survives a restart | Redis can save snapshots, log every write, or both. | 2 | https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/
+
+@ SQLite | databases | eol:sqlite | https://sqlite.org/docs.html | sqlite.org | sqlite, sql | -
+~ A small database stored in a single file, built into apps everywhere.
++ eol:postgresql | Pick this when many users write at the same time.
++ pypi:duckdb | Pick this for analysing large files.
+k Basic SQL helps
+> Know when to use it | Choose the right tool | SQLite suits apps, small sites and files. It's not meant for many writers at once. | 1 | https://sqlite.org/whentouse.html
+> Use the command line | Open and query a file | The sqlite3 program creates databases and runs SQL. | 1 | https://sqlite.org/cli.html
+> Learn its SQL | Write queries | See which statements SQLite supports. | 3 | https://sqlite.org/lang.html
+> Understand its types | Avoid surprises | SQLite is flexible about column types, unlike most databases. | 1 | https://sqlite.org/datatype3.html
+> See how queries run | Check whether an index is used | EXPLAIN QUERY PLAN shows how a query will run. | 2 | https://sqlite.org/eqp.html
+
+@ Prisma | databases | prisma, @prisma/client | https://www.prisma.io/docs | prisma.io | prisma | Prisma ORM
+~ A TypeScript ORM with a readable schema and typed queries.
++ drizzle-orm | Pick this for a lighter ORM that stays close to SQL.
++ typeorm | Pick this for a decorator-based ORM.
+k TypeScript basics
+k Relational database basics

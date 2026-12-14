@@ -1,0 +1,103 @@
+{
+  "basedOnVersion": "26.15.0",
+  "intro": "A short route through the official Node.js docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "JavaScript basics, including functions and promises"
+  ],
+  "steps": [
+    {
+      "title": "Run your first script",
+      "goal": "Understand what Node.js is.",
+      "explanation": "Node.js runs JavaScript on your computer and adds access to files, the network and processes.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://nodejs.org/en/learn/getting-started/introduction-to-nodejs",
+          "title": "Run your first script"
+        }
+      ]
+    },
+    {
+      "title": "Use npm packages",
+      "goal": "Add other people's code safely.",
+      "explanation": "npm installs packages, and package.json records which versions your project needs.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://nodejs.org/en/learn/getting-started/an-introduction-to-the-npm-package-manager",
+          "title": "An introduction to the npm package manager"
+        }
+      ]
+    },
+    {
+      "title": "Understand the event loop",
+      "goal": "Know why code runs in the order it does.",
+      "explanation": "Node.js handles many tasks on one main thread by not waiting for slow work to finish.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick",
+          "title": "The Node.js Event Loop"
+        }
+      ]
+    },
+    {
+      "title": "Work with files",
+      "goal": "Read and write data.",
+      "explanation": "The fs module reads and writes files, with promise-based versions for async code.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://nodejs.org/en/learn/manipulating-files/reading-files-with-nodejs",
+          "title": "Work with files"
+        }
+      ]
+    },
+    {
+      "title": "Build an HTTP server",
+      "goal": "Answer requests without a framework.",
+      "explanation": "The http module is what frameworks like Express are built on.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://nodejs.org/en/learn/http/anatomy-of-an-http-transaction",
+          "title": "Anatomy of an HTTP Transaction"
+        }
+      ]
+    },
+    {
+      "title": "Write tests",
+      "goal": "Check your code with the built-in runner.",
+      "explanation": "Node.js includes a test runner, so small projects need no extra tools.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://nodejs.org/en/learn/test-runner/using-test-runner",
+          "title": "Using Node.js's test runner"
+        }
+      ]
+    }
+  ]
+}

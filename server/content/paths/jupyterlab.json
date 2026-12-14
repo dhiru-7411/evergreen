@@ -1,0 +1,87 @@
+{
+  "basedOnVersion": "4.7.0",
+  "intro": "A short route through the official JupyterLab docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Python basics"
+  ],
+  "steps": [
+    {
+      "title": "Install it",
+      "goal": "Open JupyterLab.",
+      "explanation": "Install and start it from a terminal.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://jupyterlab.readthedocs.io/en/stable/getting_started/installation.html",
+          "title": "Installation"
+        }
+      ]
+    },
+    {
+      "title": "Find your way around",
+      "goal": "Use the interface.",
+      "explanation": "Learn the file browser, tabs and menus.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://jupyterlab.readthedocs.io/en/stable/user/interface.html",
+          "title": "The JupyterLab Interface"
+        }
+      ]
+    },
+    {
+      "title": "Work in notebooks",
+      "goal": "Run and arrange cells.",
+      "explanation": "Cells hold code or text, and run in any order you choose.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://jupyterlab.readthedocs.io/en/stable/user/notebook.html",
+          "title": "Notebooks"
+        }
+      ]
+    },
+    {
+      "title": "Export your work",
+      "goal": "Share the results.",
+      "explanation": "Turn a notebook into HTML, PDF or other formats.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://jupyterlab.readthedocs.io/en/stable/user/export.html",
+          "title": "Exporting Notebooks"
+        }
+      ]
+    },
+    {
+      "title": "Add extensions",
+      "goal": "Customise it.",
+      "explanation": "Extensions add themes, tools and languages.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://jupyterlab.readthedocs.io/en/stable/user/extensions.html",
+          "title": "Extensions"
+        }
+      ]
+    }
+  ]
+}

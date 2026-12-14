@@ -1,0 +1,87 @@
+{
+  "basedOnVersion": "8.5.4",
+  "intro": "A short route through the official React Router docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "React basics"
+  ],
+  "steps": [
+    {
+      "title": "Pick a mode",
+      "goal": "Choose how much you need.",
+      "explanation": "React Router can be a small routing library or a full framework.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://reactrouter.com/start/modes",
+          "title": "Picking a Mode"
+        }
+      ]
+    },
+    {
+      "title": "Set up framework mode",
+      "goal": "Create a full-stack app.",
+      "explanation": "The template includes routing, data loading and server rendering.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://reactrouter.com/start/framework/installation",
+          "title": "Installation"
+        }
+      ]
+    },
+    {
+      "title": "Define routes",
+      "goal": "Nest pages and layouts.",
+      "explanation": "Routes can be nested, so shared layouts stay on screen while content changes.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://reactrouter.com/start/framework/routing",
+          "title": "Routing"
+        }
+      ]
+    },
+    {
+      "title": "Load data",
+      "goal": "Fetch before the page shows.",
+      "explanation": "Loaders supply data to a route.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://reactrouter.com/start/framework/data-loading",
+          "title": "Data Loading"
+        }
+      ]
+    },
+    {
+      "title": "Change data with actions",
+      "goal": "Handle form submissions.",
+      "explanation": "Actions process changes, and the page's data reloads afterwards.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://reactrouter.com/start/framework/actions",
+          "title": "Actions"
+        }
+      ]
+    }
+  ]
+}

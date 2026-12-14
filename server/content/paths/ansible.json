@@ -1,0 +1,88 @@
+{
+  "basedOnVersion": "2.22.1",
+  "intro": "A short route through the official Ansible docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Using a terminal",
+    "Basic Linux"
+  ],
+  "steps": [
+    {
+      "title": "Get started",
+      "goal": "Run a first command.",
+      "explanation": "Ansible connects over SSH and needs nothing installed on the other machines.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.ansible.com/ansible/latest/getting_started/index.html",
+          "title": "Getting started with Ansible"
+        }
+      ]
+    },
+    {
+      "title": "List your machines",
+      "goal": "Build an inventory.",
+      "explanation": "An inventory names and groups the machines you manage.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.ansible.com/ansible/latest/getting_started/get_started_inventory.html",
+          "title": "Building an inventory"
+        }
+      ]
+    },
+    {
+      "title": "Write a playbook",
+      "goal": "Automate several steps.",
+      "explanation": "A playbook lists the tasks to run on each group.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.ansible.com/ansible/latest/getting_started/get_started_playbook.html",
+          "title": "Creating a playbook"
+        }
+      ]
+    },
+    {
+      "title": "Use variables",
+      "goal": "Adapt to each machine.",
+      "explanation": "Variables let one playbook work in different places.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_variables.html",
+          "title": "Using variables"
+        }
+      ]
+    },
+    {
+      "title": "Organise with roles",
+      "goal": "Reuse your work.",
+      "explanation": "Roles group tasks and files in a standard layout.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_reuse_roles.html",
+          "title": "Roles"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "basedOnVersion": "3.1.2",
+  "intro": "A short route through the official Data analytics docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "No programming experience needed",
+    "Comfort with spreadsheets helps"
+  ],
+  "steps": [
+    {
+      "title": "Learn basic Python",
+      "goal": "Read and write simple programs.",
+      "explanation": "You need variables, lists, dictionaries and functions before working with data tools.",
+      "prerequisites": [],
+      "estimatedHours": 8,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.python.org/3/tutorial/introduction.html",
+          "title": "3. An Informal Introduction to Python"
+        }
+      ]
+    },
+    {
+      "title": "Work in notebooks",
+      "goal": "Run code next to your notes.",
+      "explanation": "JupyterLab lets you mix code, results and explanations, which suits exploring data.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://jupyterlab.readthedocs.io/en/stable/getting_started/overview.html",
+          "title": "Get Started"
+        }
+      ]
+    },
+    {
+      "title": "Load data with pandas",
+      "goal": "Open a CSV and look around.",
+      "explanation": "pandas reads files into a table called a DataFrame that you can inspect and filter.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 4,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/02_read_write.html",
+          "title": "How do I read and write tabular data?"
+        }
+      ]
+    },
+    {
+      "title": "Clean messy data",
+      "goal": "Deal with missing values.",
+      "explanation": "Real data has gaps. Decide whether to fill them, drop them or leave them.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 4,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://pandas.pydata.org/docs/user_guide/missing_data.html",
+          "title": "Working with missing data"
+        }
+      ]
+    },
+    {
+      "title": "Summarise with groups",
+      "goal": "Answer questions per category.",
+      "explanation": "Split the data into groups and calculate totals or averages for each.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 4,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://pandas.pydata.org/docs/user_guide/groupby.html",
+          "title": "Group by: split-apply-combine"
+        }
+      ]
+    },
+    {
+      "title": "Combine tables",
+      "goal": "Join data from several files.",
+      "explanation": "Merge tables on a shared column, much like a lookup in a spreadsheet.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://pandas.pydata.org/docs/user_guide/merging.html",
+          "title": "Merge, join, concatenate and compare"
+        }
+      ]
+    },
+    {
+      "title": "Query databases with SQL",
+      "goal": "Get data from where companies keep it.",
+      "explanation": "Most business data lives in databases. Learn to select, filter, join and group.",
+      "prerequisites": [
+        6
+      ],
+      "estimatedHours": 8,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
+          "title": "Query databases with SQL"
+        }
+      ]
+    },
+    {
+      "title": "Visualise your findings",
+      "goal": "Show the answer in a chart.",
+      "explanation": "Learn the parts of a figure, then pick the chart that fits the question.",
+      "prerequisites": [
+        7
+      ],
+      "estimatedHours": 4,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://matplotlib.org/stable/users/explain/quick_start.html",
+          "title": "Quick start guide"
+        }
+      ]
+    }
+  ]
+}

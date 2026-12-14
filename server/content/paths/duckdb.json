@@ -1,0 +1,87 @@
+{
+  "basedOnVersion": "2.0.1",
+  "intro": "A short route through the official DuckDB docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Basic SQL"
+  ],
+  "steps": [
+    {
+      "title": "Learn its SQL",
+      "goal": "Create and query tables.",
+      "explanation": "The introduction covers the statements you need to start.",
+      "prerequisites": [],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://duckdb.org/docs/current/sql/introduction",
+          "title": "Learn its SQL"
+        }
+      ]
+    },
+    {
+      "title": "Query a CSV directly",
+      "goal": "Skip the import step.",
+      "explanation": "DuckDB detects the columns and types for you.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://duckdb.org/docs/current/data/csv/overview",
+          "title": "Query a CSV directly"
+        }
+      ]
+    },
+    {
+      "title": "Use Parquet files",
+      "goal": "Work with big data.",
+      "explanation": "Parquet stores columns together, so queries read only what they need.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://duckdb.org/docs/current/data/parquet/overview",
+          "title": "Use Parquet files"
+        }
+      ]
+    },
+    {
+      "title": "Use it from Python",
+      "goal": "Mix SQL and DataFrames.",
+      "explanation": "Query DataFrames with SQL and get DataFrames back.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://duckdb.org/docs/current/clients/python/overview",
+          "title": "Use it from Python"
+        }
+      ]
+    },
+    {
+      "title": "Compare rows with window functions",
+      "goal": "Rank and running totals.",
+      "explanation": "Window functions calculate across related rows.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://duckdb.org/docs/current/sql/functions/window_functions",
+          "title": "Compare rows with window functions"
+        }
+      ]
+    }
+  ]
+}

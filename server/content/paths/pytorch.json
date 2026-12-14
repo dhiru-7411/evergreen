@@ -1,0 +1,104 @@
+{
+  "basedOnVersion": "2.15.0",
+  "intro": "A short route through the official PyTorch docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Python and NumPy basics",
+    "Basic machine learning ideas"
+  ],
+  "steps": [
+    {
+      "title": "Learn tensors",
+      "goal": "Work with the core data type.",
+      "explanation": "Tensors are arrays that can run on a graphics card.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.pytorch.org/tutorials/beginner/basics/tensorqs_tutorial.html",
+          "title": "Tensors"
+        }
+      ]
+    },
+    {
+      "title": "Load data",
+      "goal": "Feed a model in batches.",
+      "explanation": "Datasets hold samples, and data loaders serve them in batches.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.pytorch.org/tutorials/beginner/basics/data_tutorial.html",
+          "title": "Datasets & DataLoaders"
+        }
+      ]
+    },
+    {
+      "title": "Build a network",
+      "goal": "Define layers.",
+      "explanation": "A model is a class made of layers.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.pytorch.org/tutorials/beginner/basics/buildmodel_tutorial.html",
+          "title": "Build the Neural Network"
+        }
+      ]
+    },
+    {
+      "title": "Understand gradients",
+      "goal": "See how learning works.",
+      "explanation": "Autograd calculates how each weight affects the error.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html",
+          "title": "Understand gradients"
+        }
+      ]
+    },
+    {
+      "title": "Train it",
+      "goal": "Write a training loop.",
+      "explanation": "Predict, measure the error, adjust and repeat.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.pytorch.org/tutorials/beginner/basics/optimization_tutorial.html",
+          "title": "Optimizing Model Parameters"
+        }
+      ]
+    },
+    {
+      "title": "Save and load",
+      "goal": "Reuse a trained model.",
+      "explanation": "Store the weights and load them later.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.pytorch.org/tutorials/beginner/basics/saveloadrun_tutorial.html",
+          "title": "Save and Load the Model"
+        }
+      ]
+    }
+  ]
+}

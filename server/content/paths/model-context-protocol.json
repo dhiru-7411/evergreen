@@ -1,0 +1,87 @@
+{
+  "basedOnVersion": "1.32.2",
+  "intro": "A short route through the official Model Context Protocol docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "JavaScript or Python basics"
+  ],
+  "steps": [
+    {
+      "title": "Understand the idea",
+      "goal": "Know what MCP solves.",
+      "explanation": "One standard replaces a custom connection for each tool.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://modelcontextprotocol.io/docs/getting-started/intro",
+          "title": "What is the Model Context Protocol (MCP)?"
+        }
+      ]
+    },
+    {
+      "title": "Learn the architecture",
+      "goal": "See hosts, clients and servers.",
+      "explanation": "The app connects to servers that offer tools and data.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+          "title": "Architecture overview"
+        }
+      ]
+    },
+    {
+      "title": "Know what servers offer",
+      "goal": "Tools, resources and prompts.",
+      "explanation": "Each has a different purpose and level of control.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+          "title": "Understanding MCP servers"
+        }
+      ]
+    },
+    {
+      "title": "Build a server",
+      "goal": "Offer your own tool.",
+      "explanation": "Write a small server and connect it to an app.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://modelcontextprotocol.io/docs/develop/build-server",
+          "title": "Build an MCP server"
+        }
+      ]
+    },
+    {
+      "title": "Test it",
+      "goal": "Find problems.",
+      "explanation": "The Inspector lets you try a server without an AI app.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://modelcontextprotocol.io/docs/tools/inspector",
+          "title": "MCP Inspector"
+        }
+      ]
+    }
+  ]
+}

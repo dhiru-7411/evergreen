@@ -1,0 +1,103 @@
+{
+  "basedOnVersion": "3.1.2",
+  "intro": "A short route through the official pandas docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Python basics"
+  ],
+  "steps": [
+    {
+      "title": "Meet the DataFrame",
+      "goal": "Create and inspect a table.",
+      "explanation": "A DataFrame holds rows and named columns.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/01_table_oriented.html",
+          "title": "What kind of data does pandas handle?"
+        }
+      ]
+    },
+    {
+      "title": "Select rows and columns",
+      "goal": "Filter data.",
+      "explanation": "Choose columns by name and rows by condition.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/03_subset_data.html",
+          "title": "How do I select a subset of a DataFrame?"
+        }
+      ]
+    },
+    {
+      "title": "Create new columns",
+      "goal": "Calculate from existing data.",
+      "explanation": "Operations apply to a whole column at once, so loops are rarely needed.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/05_add_columns.html",
+          "title": "How to create new columns derived from existing columns"
+        }
+      ]
+    },
+    {
+      "title": "Summarise",
+      "goal": "Use group by.",
+      "explanation": "Split, calculate and combine results per group.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://pandas.pydata.org/docs/user_guide/groupby.html",
+          "title": "Group by: split-apply-combine"
+        }
+      ]
+    },
+    {
+      "title": "Reshape tables",
+      "goal": "Pivot and melt.",
+      "explanation": "Switch between wide and long layouts.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://pandas.pydata.org/docs/user_guide/reshaping.html",
+          "title": "Reshaping and pivot tables"
+        }
+      ]
+    },
+    {
+      "title": "Work with dates",
+      "goal": "Analyse data over time.",
+      "explanation": "Resample, shift and group by time periods.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://pandas.pydata.org/docs/user_guide/timeseries.html",
+          "title": "Time series / date functionality"
+        }
+      ]
+    }
+  ]
+}

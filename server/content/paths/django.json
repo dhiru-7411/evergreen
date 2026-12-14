@@ -1,0 +1,104 @@
+{
+  "basedOnVersion": "6.1.4",
+  "intro": "A short route through the official Django docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Python basics",
+    "HTML basics"
+  ],
+  "steps": [
+    {
+      "title": "Start a project",
+      "goal": "Run a Django site.",
+      "explanation": "Create a project and an app, and connect a URL to a view.",
+      "prerequisites": [],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.djangoproject.com/en/stable/intro/tutorial01/",
+          "title": "Writing your first Django app, part 1"
+        }
+      ]
+    },
+    {
+      "title": "Model your data",
+      "goal": "Define tables in Python.",
+      "explanation": "Models describe your data, and migrations turn them into database tables.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.djangoproject.com/en/stable/intro/tutorial02/",
+          "title": "Writing your first Django app, part 2"
+        }
+      ]
+    },
+    {
+      "title": "Build views and templates",
+      "goal": "Show data on pages.",
+      "explanation": "Views fetch data and pass it to templates that produce HTML.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.djangoproject.com/en/stable/intro/tutorial03/",
+          "title": "Writing your first Django app, part 3"
+        }
+      ]
+    },
+    {
+      "title": "Process forms",
+      "goal": "Accept input safely.",
+      "explanation": "Handle submitted data and use generic views to write less code.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.djangoproject.com/en/stable/intro/tutorial04/",
+          "title": "Writing your first Django app, part 4"
+        }
+      ]
+    },
+    {
+      "title": "Write tests",
+      "goal": "Catch mistakes early.",
+      "explanation": "Django's test tools let you check models and simulate requests.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.djangoproject.com/en/stable/intro/tutorial05/",
+          "title": "Writing your first Django app, part 5"
+        }
+      ]
+    },
+    {
+      "title": "Prepare for deployment",
+      "goal": "Check your settings.",
+      "explanation": "The deployment checklist covers the settings that must change before going live.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.djangoproject.com/en/stable/howto/deployment/checklist/",
+          "title": "Deployment checklist"
+        }
+      ]
+    }
+  ]
+}
