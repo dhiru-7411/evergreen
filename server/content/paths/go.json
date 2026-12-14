@@ -1,0 +1,103 @@
+{
+  "basedOnVersion": "1.27.5",
+  "intro": "A short route through the official Go docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Basic programming in any language"
+  ],
+  "steps": [
+    {
+      "title": "Write your first module",
+      "goal": "Run Go code.",
+      "explanation": "Create a module, write a program and call a package.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://go.dev/doc/tutorial/getting-started",
+          "title": "Tutorial: Get started with Go"
+        }
+      ]
+    },
+    {
+      "title": "Create your own module",
+      "goal": "Share functions between packages.",
+      "explanation": "Learn how packages, tests and errors fit together.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://go.dev/doc/tutorial/create-module",
+          "title": "Tutorial: Create a Go module"
+        }
+      ]
+    },
+    {
+      "title": "Learn idiomatic Go",
+      "goal": "Write code others recognise.",
+      "explanation": "Effective Go explains the conventions behind the language.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 4,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://go.dev/doc/effective_go",
+          "title": "Effective Go"
+        }
+      ]
+    },
+    {
+      "title": "Build a web API",
+      "goal": "Serve JSON.",
+      "explanation": "Create a small REST service.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://go.dev/doc/tutorial/web-service-gin",
+          "title": "Tutorial: Developing a RESTful API with Go and Gin"
+        }
+      ]
+    },
+    {
+      "title": "Use a database",
+      "goal": "Read and write records.",
+      "explanation": "The standard library includes a database interface.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://go.dev/doc/tutorial/database-access",
+          "title": "Tutorial: Accessing a relational database"
+        }
+      ]
+    },
+    {
+      "title": "Write generic code",
+      "goal": "Avoid duplicate functions.",
+      "explanation": "Type parameters let one function work with several types.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://go.dev/doc/tutorial/generics",
+          "title": "Tutorial: Getting started with generics"
+        }
+      ]
+    }
+  ]
+}

@@ -13,8 +13,21 @@ const resourceSchema = new mongoose.Schema(
     title: { type: String, required: true, trim: true },
     kind: { type: String, enum: KINDS, default: 'tutorial' },
     description: { type: String, trim: true, default: '' },
-    submittedBy: { type: mongoose.Schema.Types.ObjectId, ref: 'User', required: true },
-    status: { type: String, enum: ['pending', 'approved', 'rejected'], default: 'pending' },
+    // 'user' links are suggested by people; 'auto' links are found by services/discovery.js.
+    origin: { type: String, enum: ['user', 'auto'], default: 'user' },
+    publisher: { type: String, trim: true },
+    publishedAt: Date,
+    popularity: Number, // reactions or views, only used to rank automatic links
+    failCount: { type: Number, default: 0 },
+    submittedBy: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: 'User',
+      required() {
+        return this.origin !== 'auto';
+      },
+    },
+    // 'expired': a suggested link that stopped working.
+    status: { type: String, enum: ['pending', 'approved', 'rejected', 'expired'], default: 'pending' },
     reviewedBy: { type: mongoose.Schema.Types.ObjectId, ref: 'User' },
     reviewedAt: Date,
     reviewNote: { type: String, trim: true, default: '' },

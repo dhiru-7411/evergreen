@@ -36,3 +36,5 @@ services:
         sync: false # e.g. Evergreen <you@example.com>
       - key: APP_URL
         sync: false # public site address for email links, e.g. https://evergreen.vercel.app
+      - key: YOUTUBE_API_KEY
+        sync: false # optional, free: finds related videos for every topic

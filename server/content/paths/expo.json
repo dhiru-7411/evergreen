@@ -1,0 +1,87 @@
+{
+  "basedOnVersion": "58.1.3",
+  "intro": "A short route through the official Expo docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "React basics"
+  ],
+  "steps": [
+    {
+      "title": "Create an app",
+      "goal": "Run it on your phone.",
+      "explanation": "Create a project and open it on a device or simulator.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.expo.dev/get-started/create-a-project/",
+          "title": "Create a project"
+        }
+      ]
+    },
+    {
+      "title": "Build the tutorial app",
+      "goal": "See a complete example.",
+      "explanation": "The official tutorial builds a small app from start to finish.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 4,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.expo.dev/tutorial/introduction/",
+          "title": "Tutorial: Using React Native and Expo"
+        }
+      ]
+    },
+    {
+      "title": "Add navigation",
+      "goal": "Use file-based routes.",
+      "explanation": "Expo Router turns files into screens.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.expo.dev/router/introduction/",
+          "title": "Introduction to Expo Router"
+        }
+      ]
+    },
+    {
+      "title": "Make a development build",
+      "goal": "Use native libraries.",
+      "explanation": "A development build is your own version of the app for testing.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.expo.dev/develop/development-builds/introduction/",
+          "title": "Introduction to development builds"
+        }
+      ]
+    },
+    {
+      "title": "Build for the stores",
+      "goal": "Create release files.",
+      "explanation": "EAS Build makes the files that the app stores need.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.expo.dev/build/introduction/",
+          "title": "Expo Build"
+        }
+      ]
+    }
+  ]
+}

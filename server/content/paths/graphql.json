@@ -1,0 +1,103 @@
+{
+  "basedOnVersion": "17.1.0",
+  "intro": "A short route through the official GraphQL docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "How APIs work over HTTP"
+  ],
+  "steps": [
+    {
+      "title": "Understand the idea",
+      "goal": "See how it differs from REST.",
+      "explanation": "One endpoint serves a typed schema, and the client chooses the fields.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://graphql.org/learn/introduction/",
+          "title": "Introduction to GraphQL"
+        }
+      ]
+    },
+    {
+      "title": "Write queries",
+      "goal": "Ask for nested data.",
+      "explanation": "Queries mirror the shape of the result, with arguments and variables.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://graphql.org/learn/queries/",
+          "title": "Queries"
+        }
+      ]
+    },
+    {
+      "title": "Design a schema",
+      "goal": "Describe your data.",
+      "explanation": "Types and fields define what clients may ask for.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://graphql.org/learn/schema/",
+          "title": "Schemas and Types"
+        }
+      ]
+    },
+    {
+      "title": "Change data with mutations",
+      "goal": "Create and update.",
+      "explanation": "Mutations make writes explicit and return the changed data.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://graphql.org/learn/mutations/",
+          "title": "Mutations"
+        }
+      ]
+    },
+    {
+      "title": "Run queries on the server",
+      "goal": "Connect fields to data.",
+      "explanation": "Each field has a resolver function that fetches its value.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://graphql.org/learn/execution/",
+          "title": "Execution"
+        }
+      ]
+    },
+    {
+      "title": "Paginate long lists",
+      "goal": "Return data in pages.",
+      "explanation": "Learn why cursor-based connections are the common pattern.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://graphql.org/learn/pagination/",
+          "title": "Pagination"
+        }
+      ]
+    }
+  ]
+}

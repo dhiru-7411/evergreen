@@ -1,0 +1,104 @@
+{
+  "basedOnVersion": "22.3.3",
+  "intro": "A short route through the official Angular docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "TypeScript basics",
+    "HTML and CSS"
+  ],
+  "steps": [
+    {
+      "title": "Set up the CLI and a project",
+      "goal": "Create and run an Angular app.",
+      "explanation": "The Angular CLI generates projects and components, runs the dev server and builds for production.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://angular.dev/installation",
+          "title": "Installation"
+        }
+      ]
+    },
+    {
+      "title": "Build components and templates",
+      "goal": "Compose a page from components.",
+      "explanation": "A component joins a TypeScript class with an HTML template. Templates bind to the class's data and events.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 4,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://angular.dev/guide/components",
+          "title": "Anatomy of components"
+        }
+      ]
+    },
+    {
+      "title": "Manage state with signals",
+      "goal": "Make the page react to changes.",
+      "explanation": "A signal wraps a value and tells Angular when it changes, so only what depends on it is updated.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://angular.dev/guide/signals",
+          "title": "Signals"
+        }
+      ]
+    },
+    {
+      "title": "Share services with dependency injection",
+      "goal": "Keep logic out of components.",
+      "explanation": "Services hold logic and data. Angular creates them and hands them to whatever asks for them.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://angular.dev/guide/di",
+          "title": "Dependency Injection"
+        }
+      ]
+    },
+    {
+      "title": "Add routes",
+      "goal": "Move between pages.",
+      "explanation": "The router maps URLs to components and can load parts of the app only when they're needed.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://angular.dev/guide/routing",
+          "title": "Routing"
+        }
+      ]
+    },
+    {
+      "title": "Handle forms",
+      "goal": "Collect and validate input.",
+      "explanation": "Angular's forms APIs track values, validation errors and whether a field has been touched.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://angular.dev/guide/forms",
+          "title": "Forms"
+        }
+      ]
+    }
+  ]
+}

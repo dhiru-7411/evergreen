@@ -1,0 +1,104 @@
+{
+  "basedOnVersion": "4.2.0",
+  "intro": "A short route through the official Spring Boot docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Java basics",
+    "HTTP basics"
+  ],
+  "steps": [
+    {
+      "title": "Build your first service",
+      "goal": "Run a REST endpoint.",
+      "explanation": "Spring Initializr creates the project, and an annotated class answers requests.",
+      "prerequisites": [],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://spring.io/guides/gs/rest-service",
+          "title": "Build your first service"
+        }
+      ]
+    },
+    {
+      "title": "Understand auto-configuration",
+      "goal": "Know what Boot does for you.",
+      "explanation": "Spring Boot sets up sensible defaults based on the libraries in your project.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.spring.io/spring-boot/reference/using/auto-configuration.html",
+          "title": "Auto-configuration"
+        }
+      ]
+    },
+    {
+      "title": "Store data with JPA",
+      "goal": "Save and query objects.",
+      "explanation": "Repositories give you database operations without writing the code yourself.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://spring.io/guides/gs/accessing-data-jpa",
+          "title": "Store data with JPA"
+        }
+      ]
+    },
+    {
+      "title": "Configure per environment",
+      "goal": "Keep settings out of code.",
+      "explanation": "Properties can come from files, environment variables or the command line.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.spring.io/spring-boot/reference/features/external-config.html",
+          "title": "Externalized Configuration"
+        }
+      ]
+    },
+    {
+      "title": "Secure it",
+      "goal": "Require login.",
+      "explanation": "Spring Security protects pages and endpoints.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://spring.io/guides/gs/securing-web",
+          "title": "Secure it"
+        }
+      ]
+    },
+    {
+      "title": "Monitor with Actuator",
+      "goal": "See how the app is doing.",
+      "explanation": "Actuator adds endpoints for health checks and metrics.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://spring.io/guides/gs/actuator-service",
+          "title": "Monitor with Actuator"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "basedOnVersion": "8.12.2",
+  "intro": "A short route through the official Redis docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Using a terminal"
+  ],
+  "steps": [
+    {
+      "title": "Get started",
+      "goal": "Run Redis and store a value.",
+      "explanation": "Redis keeps data in memory, which makes reads and writes very fast.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://redis.io/docs/latest/get-started/",
+          "title": "Open Source"
+        }
+      ]
+    },
+    {
+      "title": "Learn the data types",
+      "goal": "Pick the right structure.",
+      "explanation": "Strings, hashes, lists, sets and sorted sets each suit different jobs.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://redis.io/docs/latest/develop/data-types/",
+          "title": "Redis data types"
+        }
+      ]
+    },
+    {
+      "title": "Expire keys",
+      "goal": "Build a cache.",
+      "explanation": "Keys can delete themselves after a set time.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://redis.io/docs/latest/develop/using-commands/keyspace/",
+          "title": "Keys and values"
+        }
+      ]
+    },
+    {
+      "title": "Group commands",
+      "goal": "Run several as one.",
+      "explanation": "Transactions run a set of commands without others in between.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://redis.io/docs/latest/develop/using-commands/transactions/",
+          "title": "Transactions"
+        }
+      ]
+    },
+    {
+      "title": "Understand persistence",
+      "goal": "Know what survives a restart.",
+      "explanation": "Redis can save snapshots, log every write, or both.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/",
+          "title": "Redis persistence"
+        }
+      ]
+    }
+  ]
+}

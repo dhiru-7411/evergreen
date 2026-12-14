@@ -1,0 +1,103 @@
+{
+  "basedOnVersion": "4.3.5",
+  "intro": "A short route through the official Tailwind CSS docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "HTML and CSS"
+  ],
+  "steps": [
+    {
+      "title": "Install Tailwind",
+      "goal": "Add it to a project.",
+      "explanation": "Tailwind scans your files for class names and generates only the CSS you use.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://tailwindcss.com/docs/installation/using-vite",
+          "title": "Installing Tailwind CSS with Vite"
+        }
+      ]
+    },
+    {
+      "title": "Style with utility classes",
+      "goal": "Build a component without writing CSS.",
+      "explanation": "Each class does one thing, such as padding or colour, and you combine them in the markup.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://tailwindcss.com/docs/styling-with-utility-classes",
+          "title": "Styling with utility classes"
+        }
+      ]
+    },
+    {
+      "title": "Make it responsive",
+      "goal": "Adapt layouts to screen size.",
+      "explanation": "Prefix a class with a breakpoint to apply it from that width upwards.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://tailwindcss.com/docs/responsive-design",
+          "title": "Responsive design"
+        }
+      ]
+    },
+    {
+      "title": "Style states",
+      "goal": "Handle hover, focus and more.",
+      "explanation": "Variants apply a class only in a given state, such as hover or focus.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://tailwindcss.com/docs/hover-focus-and-other-states",
+          "title": "Hover, focus, and other states"
+        }
+      ]
+    },
+    {
+      "title": "Support dark mode",
+      "goal": "Offer two themes.",
+      "explanation": "The dark variant applies classes when dark mode is on.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://tailwindcss.com/docs/dark-mode",
+          "title": "Dark mode"
+        }
+      ]
+    },
+    {
+      "title": "Customise the theme",
+      "goal": "Match your brand.",
+      "explanation": "Theme variables define your colours, fonts and spacing, and create matching classes.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://tailwindcss.com/docs/theme",
+          "title": "Theme variables"
+        }
+      ]
+    }
+  ]
+}

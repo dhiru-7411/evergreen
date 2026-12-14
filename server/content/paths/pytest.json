@@ -1,0 +1,87 @@
+{
+  "basedOnVersion": "9.2.0",
+  "intro": "A short route through the official pytest docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Python basics"
+  ],
+  "steps": [
+    {
+      "title": "Write a first test",
+      "goal": "Run pytest.",
+      "explanation": "A test is a function with a plain assert.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.pytest.org/en/stable/getting-started.html",
+          "title": "Get Started"
+        }
+      ]
+    },
+    {
+      "title": "Use assertions",
+      "goal": "Understand failures.",
+      "explanation": "pytest shows the values that made an assert fail.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.pytest.org/en/stable/how-to/assert.html",
+          "title": "How to write and report assertions in tests"
+        }
+      ]
+    },
+    {
+      "title": "Share setup with fixtures",
+      "goal": "Avoid repeating code.",
+      "explanation": "Fixtures provide tests with the data or objects they need.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.pytest.org/en/stable/how-to/fixtures.html",
+          "title": "How to use fixtures"
+        }
+      ]
+    },
+    {
+      "title": "Run one test with many inputs",
+      "goal": "Cover more cases.",
+      "explanation": "Parametrizing repeats a test for each set of values.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.pytest.org/en/stable/how-to/parametrize.html",
+          "title": "How to parametrize fixtures and test functions"
+        }
+      ]
+    },
+    {
+      "title": "Replace parts with monkeypatch",
+      "goal": "Isolate what you test.",
+      "explanation": "Temporarily change functions or environment variables.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.pytest.org/en/stable/how-to/monkeypatch.html",
+          "title": "How to monkeypatch/mock modules and environments"
+        }
+      ]
+    }
+  ]
+}

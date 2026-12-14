@@ -1,0 +1,103 @@
+{
+  "basedOnVersion": "29.10.2",
+  "intro": "A short route through the official Docker docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Using a terminal"
+  ],
+  "steps": [
+    {
+      "title": "Understand containers",
+      "goal": "Know what problem they solve.",
+      "explanation": "A container is an isolated process with its own files.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/",
+          "title": "Understand containers"
+        }
+      ]
+    },
+    {
+      "title": "Understand images",
+      "goal": "Know what a container starts from.",
+      "explanation": "An image contains the files and settings for a container.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-an-image/",
+          "title": "Understand images"
+        }
+      ]
+    },
+    {
+      "title": "Write a Dockerfile",
+      "goal": "Package your own app.",
+      "explanation": "Each instruction adds a step to building the image.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.docker.com/get-started/docker-concepts/building-images/writing-a-dockerfile/",
+          "title": "Write a Dockerfile"
+        }
+      ]
+    },
+    {
+      "title": "Keep data",
+      "goal": "Use volumes.",
+      "explanation": "Files inside a container disappear with it unless you store them in a volume.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.docker.com/get-started/docker-concepts/running-containers/persisting-container-data/",
+          "title": "Keep data"
+        }
+      ]
+    },
+    {
+      "title": "Run several containers",
+      "goal": "Use Compose.",
+      "explanation": "One file describes an app and its database together.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.docker.com/compose/gettingstarted/",
+          "title": "Run several containers"
+        }
+      ]
+    },
+    {
+      "title": "Build better images",
+      "goal": "Make them small and safe.",
+      "explanation": "Follow the official practices for size, speed and security.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.docker.com/build/building/best-practices/",
+          "title": "Build better images"
+        }
+      ]
+    }
+  ]
+}

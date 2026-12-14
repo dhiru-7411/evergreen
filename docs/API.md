@@ -27,12 +27,14 @@ Signed-in requests use httpOnly cookies set by `login` / `register`; there is no
 | Method | Endpoint | Auth | Description |
 | --- | --- | --- | --- |
 | GET | `/topics` | | All topics with live data for their main package |
-| GET | `/topics/categories` | | The 8 knowledge areas Evergreen covers |
+| GET | `/topics/categories` | | The knowledge areas Evergreen covers |
 | GET | `/topics/:slug` | | Topic page: live package data with sources, alternatives, the published learning path, community resources and related posts (live data refreshes after 6h) |
-| POST | `/topics` | admin | Create from a name, area, npm packages, alternatives, keywords and docs domains |
+| POST | `/topics` | admin | Create from a name, area, npm packages, alternatives, keywords and docs domains. Package ids are npm names, `pypi:name` or `eol:product` |
 | DELETE | `/topics/:slug` | admin | Remove a topic, its resources and paths |
 | GET | `/topics/:slug/paths` | admin | All learning-path drafts and versions for a topic, with warnings |
 | POST | `/topics/:slug/paths` | admin | Draft a path with AI (only when `ANTHROPIC_API_KEY` is set; monthly budget enforced) |
+| GET | `/paths/drafts` | admin | Every draft path across all topics |
+| POST | `/paths/publish-drafts` | admin | Publish all drafts whose sources were confirmed |
 | POST | `/paths/:id/publish` · `/reject` | admin | Review a draft; publishing archives the previous path |
 
 ## Community
@@ -40,12 +42,12 @@ Signed-in requests use httpOnly cookies set by `login` / `register`; there is no
 | Method | Endpoint | Auth | Description |
 | --- | --- | --- | --- |
 | POST | `/topics/:slug/resources` | ✓ verified | Suggest a resource; checks reachability, relevance, duplicates and the version it teaches |
-| GET | `/resources/review` | admin | Pending resources and reported ones |
+| GET | `/resources/review` | admin | Pending, reported and no-longer-working resources |
 | POST | `/resources/:id/approve` · `/reject` | admin | Review a resource (optional `reviewNote`) |
 | POST | `/resources/:id/report` | ✓ verified | Report a problem with a published resource |
 | GET | `/topic-requests?status` | | Requests, most votes first (`open` + `planned` by default) |
 | GET | `/topic-requests/mine` | ✓ | Your requests |
-| POST | `/topic-requests` | ✓ verified | Request a topic in one of the 8 areas |
+| POST | `/topic-requests` | ✓ verified | Request a topic in one of the areas |
 | POST | `/topic-requests/:id/vote` | ✓ verified | Toggle your vote |
 | PATCH | `/topic-requests/:id` | admin | Set status (`planned`, `declined`…), note or linked topic |
 

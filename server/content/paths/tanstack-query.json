@@ -1,0 +1,88 @@
+{
+  "basedOnVersion": "5.108.7",
+  "intro": "A short route through the official TanStack Query docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "React components and hooks",
+    "Calling an API with fetch"
+  ],
+  "steps": [
+    {
+      "title": "Set it up",
+      "goal": "Add a query client to your app.",
+      "explanation": "The client holds the cache, and a provider makes it available to every component.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://tanstack.com/query/latest/docs/framework/react/quick-start",
+          "title": "Quick Start"
+        }
+      ]
+    },
+    {
+      "title": "Fetch with useQuery",
+      "goal": "Load data with built-in states.",
+      "explanation": "Give a query a key and a function, and it returns the data with loading and error states.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://tanstack.com/query/latest/docs/framework/react/guides/queries",
+          "title": "Queries"
+        }
+      ]
+    },
+    {
+      "title": "Choose good query keys",
+      "goal": "Cache the right things separately.",
+      "explanation": "Keys identify cached data. Include every variable the request depends on.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://tanstack.com/query/latest/docs/framework/react/guides/query-keys",
+          "title": "Query Keys"
+        }
+      ]
+    },
+    {
+      "title": "Change data with mutations",
+      "goal": "Create, update and delete.",
+      "explanation": "Mutations send changes to the server and let you react to success or failure.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://tanstack.com/query/latest/docs/framework/react/guides/mutations",
+          "title": "Mutations"
+        }
+      ]
+    },
+    {
+      "title": "Keep the cache fresh",
+      "goal": "Refresh after a change.",
+      "explanation": "Invalidating a key marks its data as old, so it's fetched again.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://tanstack.com/query/latest/docs/framework/react/guides/query-invalidation",
+          "title": "Query Invalidation"
+        }
+      ]
+    }
+  ]
+}

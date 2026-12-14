@@ -1,0 +1,87 @@
+{
+  "basedOnVersion": "3.55.0",
+  "intro": "A short route through the official SQLite docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Basic SQL helps"
+  ],
+  "steps": [
+    {
+      "title": "Know when to use it",
+      "goal": "Choose the right tool.",
+      "explanation": "SQLite suits apps, small sites and files. It's not meant for many writers at once.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://sqlite.org/whentouse.html",
+          "title": "Appropriate Uses For SQLite"
+        }
+      ]
+    },
+    {
+      "title": "Use the command line",
+      "goal": "Open and query a file.",
+      "explanation": "The sqlite3 program creates databases and runs SQL.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://sqlite.org/cli.html",
+          "title": "Command Line Shell For SQLite"
+        }
+      ]
+    },
+    {
+      "title": "Learn its SQL",
+      "goal": "Write queries.",
+      "explanation": "See which statements SQLite supports.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://sqlite.org/lang.html",
+          "title": "Query Language Understood by SQLite"
+        }
+      ]
+    },
+    {
+      "title": "Understand its types",
+      "goal": "Avoid surprises.",
+      "explanation": "SQLite is flexible about column types, unlike most databases.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://sqlite.org/datatype3.html",
+          "title": "Datatypes In SQLite"
+        }
+      ]
+    },
+    {
+      "title": "See how queries run",
+      "goal": "Check whether an index is used.",
+      "explanation": "EXPLAIN QUERY PLAN shows how a query will run.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://sqlite.org/eqp.html",
+          "title": "EXPLAIN QUERY PLAN"
+        }
+      ]
+    }
+  ]
+}

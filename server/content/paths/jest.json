@@ -1,0 +1,87 @@
+{
+  "basedOnVersion": "30.5.2",
+  "intro": "A short route through the official Jest docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "JavaScript basics"
+  ],
+  "steps": [
+    {
+      "title": "Write a first test",
+      "goal": "Install and run Jest.",
+      "explanation": "Jest finds test files and reports the results.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://jestjs.io/docs/getting-started",
+          "title": "Getting Started"
+        }
+      ]
+    },
+    {
+      "title": "Use matchers",
+      "goal": "Check values.",
+      "explanation": "Matchers test equality, errors, arrays and more.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://jestjs.io/docs/using-matchers",
+          "title": "Using Matchers"
+        }
+      ]
+    },
+    {
+      "title": "Test async code",
+      "goal": "Wait for promises.",
+      "explanation": "Return or await a promise so Jest knows when the test ends.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://jestjs.io/docs/asynchronous",
+          "title": "Testing Asynchronous Code"
+        }
+      ]
+    },
+    {
+      "title": "Set up and tear down",
+      "goal": "Share preparation.",
+      "explanation": "Run code before and after tests.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://jestjs.io/docs/setup-teardown",
+          "title": "Setup and Teardown"
+        }
+      ]
+    },
+    {
+      "title": "Mock functions",
+      "goal": "Isolate what you test.",
+      "explanation": "Mocks replace real dependencies and record how they were called.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://jestjs.io/docs/mock-functions",
+          "title": "Mock Functions"
+        }
+      ]
+    }
+  ]
+}

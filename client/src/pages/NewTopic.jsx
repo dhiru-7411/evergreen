@@ -94,7 +94,7 @@ const NewTopic = () => {
         </label>
 
         <label className="field">
-          <span>npm packages</span>
+          <span>Packages</span>
           <input
             className="input mono"
             value={packages}
@@ -102,7 +102,7 @@ const NewTopic = () => {
             placeholder="react, react-dom"
             required
           />
-          <span className="hint">The first one is the main package the page leads with.</span>
+          <span className="hint">The first one is the main one the page leads with. Use pypi:pandas for Python packages and eol:postgresql for products listed on endoflife.date.</span>
         </label>
 
         <label className="field">

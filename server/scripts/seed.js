@@ -10,125 +10,12 @@ const User = require('../models/User');
 const Post = require('../models/Post');
 const Revision = require('../models/Revision');
 const FixRequest = require('../models/FixRequest');
-const Topic = require('../models/Topic');
-const { refreshTopic } = require('../services/topicService');
+const { syncCatalog } = require('../services/catalogSync');
+const isLocalDatabase = require('../utils/isLocalDatabase');
 const { refreshPostFreshness } = require('../services/freshnessService');
 
 const DEMO_PASSWORD = 'evergreen-demo';
 
-// Starter topics. Live data (versions, downloads, deprecation) is fetched from
-// npm when seeding and refreshed by the background job afterwards.
-const TOPICS = [
-  {
-    name: 'React',
-    docsDomains: ['react.dev'],
-    category: 'frontend',
-    summary: 'The most widely used library for building user interfaces with components.',
-    packages: ['react', 'react-dom'],
-    alternatives: [
-      { name: 'vue', note: 'Pick this if you want a gentler learning curve and templates closer to plain HTML.' },
-      { name: 'svelte', note: 'Pick this if you want less boilerplate and a compiler that ships very little JavaScript.' },
-      { name: 'solid-js', note: 'Pick this if you like JSX but want fine-grained reactivity and top-tier performance.' },
-      { name: 'preact', note: 'Pick this if you want a React-compatible API in about 4 KB.' },
-    ],
-  },
-  {
-    name: 'Express',
-    docsDomains: ['expressjs.com'],
-    category: 'backend',
-    summary: 'Minimal, unopinionated web framework for building APIs and servers in Node.js.',
-    packages: ['express'],
-    alternatives: [
-      { name: 'fastify', note: 'Pick this for higher throughput and built-in schema validation.' },
-      { name: 'hono', note: 'Pick this if you also target edge runtimes like Cloudflare Workers, Deno or Bun.' },
-      { name: 'koa', note: 'Pick this for a smaller core built around async middleware, from the Express team.' },
-      { name: '@nestjs/core', note: 'Pick this for large teams that want structure, dependency injection and TypeScript first.' },
-    ],
-  },
-  {
-    name: 'Mongoose',
-    docsDomains: ['mongoosejs.com'],
-    category: 'databases',
-    summary: 'Schemas, validation and models for working with MongoDB from Node.js.',
-    packages: ['mongoose'],
-    alternatives: [
-      { name: 'mongodb', note: 'Pick this for the official driver with no schema layer and full control.' },
-      { name: 'prisma', note: 'Pick this for type-safe queries and one tool across MongoDB, Postgres and MySQL.' },
-      { name: 'drizzle-orm', note: 'Pick this if you are on a SQL database and want a lightweight, TypeScript-first ORM.' },
-    ],
-  },
-  {
-    name: 'Vite',
-    docsDomains: ['vite.dev'],
-    category: 'tooling',
-    summary: 'Fast dev server and build tool for modern front-end projects.',
-    packages: ['vite'],
-    alternatives: [
-      { name: 'webpack', note: 'Pick this when maintaining an existing webpack setup or needing its plugin ecosystem.' },
-      { name: '@rsbuild/core', note: 'Pick this for a Rust-powered, webpack-compatible build with very fast builds.' },
-      { name: 'parcel', note: 'Pick this for zero-config bundling of small projects.' },
-    ],
-  },
-  {
-    name: 'Next.js',
-    docsDomains: ['nextjs.org'],
-    category: 'fullstack',
-    summary: 'Full-stack React framework with routing, server rendering and server components.',
-    packages: ['next'],
-    alternatives: [
-      { name: 'react-router', note: 'Pick this (framework mode, formerly Remix) for web-standard loaders and actions.' },
-      { name: 'astro', note: 'Pick this for content-heavy sites that ship little JavaScript by default.' },
-      { name: 'nuxt', note: 'Pick this if your team prefers Vue over React.' },
-    ],
-  },
-  {
-    name: 'TypeScript',
-    docsDomains: ['typescriptlang.org', 'devblogs.microsoft.com'],
-    category: 'tooling',
-    summary: 'JavaScript with static types: catches bugs before they run and powers editor tooling.',
-    packages: ['typescript'],
-    alternatives: [
-      { name: 'flow-bin', note: 'Pick this only when maintaining an existing Flow codebase.' },
-    ],
-  },
-  {
-    name: 'Vitest',
-    docsDomains: ['vitest.dev'],
-    category: 'testing',
-    summary: 'Fast unit test runner built on Vite, with a Jest-compatible API.',
-    packages: ['vitest'],
-    alternatives: [
-      { name: 'jest', note: 'Pick this for older projects or when a library only documents Jest setup.' },
-      { name: 'mocha', note: 'Pick this for a minimal runner where you choose your own assertion library.' },
-      { name: '@playwright/test', note: 'Pick this for end-to-end tests in real browsers (complements a unit runner).' },
-    ],
-  },
-  {
-    name: 'React Native',
-    docsDomains: ['reactnative.dev', 'docs.expo.dev'],
-    category: 'mobile',
-    summary: 'Build native iOS and Android apps with React.',
-    packages: ['react-native', 'expo'],
-    keywords: ['React Native', 'Expo'],
-    alternatives: [
-      { name: '@capacitor/core', note: 'Pick this to wrap an existing web app as a mobile app.' },
-      { name: '@nativescript/core', note: 'Pick this for direct access to native APIs from JavaScript without React.' },
-    ],
-  },
-  {
-    name: 'Building with LLMs',
-    docsDomains: ['platform.claude.com', 'docs.claude.com'],
-    category: 'ai',
-    summary: 'Official SDKs and frameworks for calling large language models from JavaScript.',
-    packages: ['@anthropic-ai/sdk'],
-    keywords: ['Claude', 'Anthropic', 'LLM', 'large language model'],
-    alternatives: [
-      { name: 'openai', note: "Pick this for OpenAI's models." },
-      { name: 'ai', note: 'Pick this (Vercel AI SDK) for one API across many model providers, with React streaming helpers.' },
-      { name: 'langchain', note: 'Pick this for prebuilt chains, retrieval and agent tooling across providers.' },
-    ],
-  },
-];
 const MONTH = 30 * 24 * 60 * 60 * 1000;
 
 const POSTS = [
@@ -229,8 +116,10 @@ async function main() {
   if (!process.env.MONGO_URI) throw new Error('MONGO_URI is not set');
   // The demo accounts use a password published in the README, and the demo
   // author is an admin. Never create them on a live site by accident.
-  if (process.env.NODE_ENV === 'production' && !process.argv.includes('--allow-production')) {
-    throw new Error('Refusing to seed demo accounts with NODE_ENV=production (pass --allow-production to override).');
+  if (!isLocalDatabase(process.env.MONGO_URI) && !process.argv.includes('--allow-remote')) {
+    throw new Error(
+      'MONGO_URI is not a local database. Seeding replaces the demo posts and makes the demo account an admin, so it only runs locally (pass --allow-remote to override).'
+    );
   }
   await mongoose.connect(process.env.MONGO_URI);
 
@@ -239,17 +128,8 @@ async function main() {
   // The demo author can manage topics.
   await User.updateOne({ _id: author._id }, { role: 'admin' });
 
-  for (const t of TOPICS) {
-    const slug = Topic.slugify(t.name);
-    const topic = await Topic.findOneAndUpdate(
-      { slug },
-      { ...t, slug, createdBy: author._id },
-      { upsert: true, new: true, setDefaultsOnInsert: true }
-    );
-    await refreshTopic(topic);
-    const p = topic.live.packages.find((x) => x.name === t.packages[0]);
-    console.log(`  topic     ${t.name.padEnd(18)} ${p?.found ? `${p.name}@${p.version}` : 'npm unreachable'}`);
-  }
+  const added = await syncCatalog();
+  console.log(`  topics    ${added.topics} added, ${added.paths} learning paths as drafts`);
 
   const oldPosts = await Post.find({ author: author._id }).select('_id');
   const ids = oldPosts.map((p) => p._id);
@@ -321,7 +201,7 @@ Express 5 forwards rejected promises to your error handler automatically, so the
 `,
   });
 
-  console.log(`\nSeeded ${TOPICS.length} topics, ${created.length} posts and 1 open fix request.`);
+  console.log(`\nSeeded ${created.length} posts and 1 open fix request.`);
   console.log(`Log in as demo@evergreen.dev / ${DEMO_PASSWORD} (author + admin) or reader@evergreen.dev (reader).`);
   await mongoose.disconnect();
 }

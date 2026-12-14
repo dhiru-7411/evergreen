@@ -1,0 +1,103 @@
+{
+  "basedOnVersion": "11.0.1",
+  "intro": "A short route through the official C# docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "No programming experience needed"
+  ],
+  "steps": [
+    {
+      "title": "Take a tour",
+      "goal": "Understand what C# looks like.",
+      "explanation": "See the main features and a first program.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/",
+          "title": "C# docs"
+        }
+      ]
+    },
+    {
+      "title": "Learn the type system",
+      "goal": "Use values, classes and records.",
+      "explanation": "Types describe what data can hold and do.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/",
+          "title": "The C# type system"
+        }
+      ]
+    },
+    {
+      "title": "Write object-oriented code",
+      "goal": "Organise larger programs.",
+      "explanation": "Classes, inheritance and interfaces help structure an app.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/classes",
+          "title": "Classes and objects tutorial"
+        }
+      ]
+    },
+    {
+      "title": "Query data with LINQ",
+      "goal": "Filter and sort in code.",
+      "explanation": "LINQ gives one way to query lists, databases and more.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/",
+          "title": "Language Integrated Query (LINQ)"
+        }
+      ]
+    },
+    {
+      "title": "Write async code",
+      "goal": "Stay responsive.",
+      "explanation": "async and await let a program continue while it waits.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/",
+          "title": "Asynchronous programming"
+        }
+      ]
+    },
+    {
+      "title": "Build a web API",
+      "goal": "Serve data over HTTP.",
+      "explanation": "Minimal APIs need only a few lines.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/aspnet/core/tutorials/min-web-api",
+          "title": "Tutorial: Create a Minimal API with ASP.NET Core"
+        }
+      ]
+    }
+  ]
+}

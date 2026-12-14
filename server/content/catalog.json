@@ -1,0 +1,1981 @@
+[
+  {
+    "name": "React",
+    "docsDomains": [
+      "react.dev"
+    ],
+    "category": "frontend",
+    "summary": "The most widely used library for building user interfaces with components.",
+    "packages": [
+      "react",
+      "react-dom"
+    ],
+    "alternatives": [
+      {
+        "name": "vue",
+        "note": "Pick this if you want a gentler learning curve and templates closer to plain HTML."
+      },
+      {
+        "name": "svelte",
+        "note": "Pick this if you want less boilerplate and a compiler that ships very little JavaScript."
+      },
+      {
+        "name": "solid-js",
+        "note": "Pick this if you like JSX but want fine-grained reactivity and top-tier performance."
+      },
+      {
+        "name": "preact",
+        "note": "Pick this if you want a React-compatible API in about 4 KB."
+      }
+    ],
+    "slug": "react",
+    "keywords": [],
+    "docsUrl": "https://react.dev/learn",
+    "devtoTags": [
+      "react"
+    ]
+  },
+  {
+    "name": "Express",
+    "docsDomains": [
+      "expressjs.com"
+    ],
+    "category": "backend",
+    "summary": "Minimal, unopinionated web framework for building APIs and servers in Node.js.",
+    "packages": [
+      "express"
+    ],
+    "alternatives": [
+      {
+        "name": "fastify",
+        "note": "Pick this for higher throughput and built-in schema validation."
+      },
+      {
+        "name": "hono",
+        "note": "Pick this if you also target edge runtimes like Cloudflare Workers, Deno or Bun."
+      },
+      {
+        "name": "koa",
+        "note": "Pick this for a smaller core built around async middleware, from the Express team."
+      },
+      {
+        "name": "@nestjs/core",
+        "note": "Pick this for large teams that want structure, dependency injection and TypeScript first."
+      }
+    ],
+    "slug": "express",
+    "keywords": [],
+    "docsUrl": "https://expressjs.com/",
+    "devtoTags": [
+      "express",
+      "node"
+    ]
+  },
+  {
+    "name": "Mongoose",
+    "docsDomains": [
+      "mongoosejs.com"
+    ],
+    "category": "databases",
+    "summary": "Schemas, validation and models for working with MongoDB from Node.js.",
+    "packages": [
+      "mongoose"
+    ],
+    "alternatives": [
+      {
+        "name": "mongodb",
+        "note": "Pick this for the official driver with no schema layer and full control."
+      },
+      {
+        "name": "prisma",
+        "note": "Pick this for type-safe queries and one tool across MongoDB, Postgres and MySQL."
+      },
+      {
+        "name": "drizzle-orm",
+        "note": "Pick this if you are on a SQL database and want a lightweight, TypeScript-first ORM."
+      }
+    ],
+    "slug": "mongoose",
+    "keywords": [],
+    "docsUrl": "https://mongoosejs.com/docs/guide.html",
+    "devtoTags": [
+      "mongoose",
+      "mongodb"
+    ]
+  },
+  {
+    "name": "Vite",
+    "docsDomains": [
+      "vite.dev"
+    ],
+    "category": "tooling",
+    "summary": "Fast dev server and build tool for modern front-end projects.",
+    "packages": [
+      "vite"
+    ],
+    "alternatives": [
+      {
+        "name": "webpack",
+        "note": "Pick this when maintaining an existing webpack setup or needing its plugin ecosystem."
+      },
+      {
+        "name": "@rsbuild/core",
+        "note": "Pick this for a Rust-powered, webpack-compatible build with very fast builds."
+      },
+      {
+        "name": "parcel",
+        "note": "Pick this for zero-config bundling of small projects."
+      }
+    ],
+    "slug": "vite",
+    "keywords": [],
+    "docsUrl": "https://vite.dev/guide/",
+    "devtoTags": [
+      "vite",
+      "javascript"
+    ]
+  },
+  {
+    "name": "Next.js",
+    "docsDomains": [
+      "nextjs.org"
+    ],
+    "category": "fullstack",
+    "summary": "Full-stack React framework with routing, server rendering and server components.",
+    "packages": [
+      "next"
+    ],
+    "alternatives": [
+      {
+        "name": "react-router",
+        "note": "Pick this (framework mode, formerly Remix) for web-standard loaders and actions."
+      },
+      {
+        "name": "astro",
+        "note": "Pick this for content-heavy sites that ship little JavaScript by default."
+      },
+      {
+        "name": "nuxt",
+        "note": "Pick this if your team prefers Vue over React."
+      }
+    ],
+    "slug": "nextjs",
+    "keywords": [],
+    "docsUrl": "https://nextjs.org/docs",
+    "devtoTags": [
+      "nextjs",
+      "react"
+    ]
+  },
+  {
+    "name": "TypeScript",
+    "docsDomains": [
+      "typescriptlang.org",
+      "devblogs.microsoft.com"
+    ],
+    "category": "languages",
+    "summary": "JavaScript with static types: catches bugs before they run and powers editor tooling.",
+    "packages": [
+      "typescript"
+    ],
+    "alternatives": [
+      {
+        "name": "flow-bin",
+        "note": "Pick this only when maintaining an existing Flow codebase."
+      }
+    ],
+    "slug": "typescript",
+    "keywords": [],
+    "docsUrl": "https://www.typescriptlang.org/docs/",
+    "devtoTags": [
+      "typescript"
+    ]
+  },
+  {
+    "name": "Vitest",
+    "docsDomains": [
+      "vitest.dev"
+    ],
+    "category": "testing",
+    "summary": "Fast unit test runner built on Vite, with a Jest-compatible API.",
+    "packages": [
+      "vitest"
+    ],
+    "alternatives": [
+      {
+        "name": "jest",
+        "note": "Pick this for older projects or when a library only documents Jest setup."
+      },
+      {
+        "name": "mocha",
+        "note": "Pick this for a minimal runner where you choose your own assertion library."
+      },
+      {
+        "name": "@playwright/test",
+        "note": "Pick this for end-to-end tests in real browsers (complements a unit runner)."
+      }
+    ],
+    "slug": "vitest",
+    "keywords": [],
+    "docsUrl": "https://vitest.dev/guide/",
+    "devtoTags": [
+      "vitest",
+      "testing"
+    ]
+  },
+  {
+    "name": "React Native",
+    "docsDomains": [
+      "reactnative.dev",
+      "docs.expo.dev"
+    ],
+    "category": "mobile",
+    "summary": "Build native iOS and Android apps with React.",
+    "packages": [
+      "react-native",
+      "expo"
+    ],
+    "keywords": [
+      "React Native",
+      "Expo"
+    ],
+    "alternatives": [
+      {
+        "name": "@capacitor/core",
+        "note": "Pick this to wrap an existing web app as a mobile app."
+      },
+      {
+        "name": "@nativescript/core",
+        "note": "Pick this for direct access to native APIs from JavaScript without React."
+      }
+    ],
+    "slug": "react-native",
+    "docsUrl": "https://reactnative.dev/docs/getting-started",
+    "devtoTags": [
+      "reactnative"
+    ]
+  },
+  {
+    "name": "Building with LLMs",
+    "docsDomains": [
+      "platform.claude.com",
+      "docs.claude.com"
+    ],
+    "category": "ai",
+    "summary": "Official SDKs and frameworks for calling large language models from JavaScript.",
+    "packages": [
+      "@anthropic-ai/sdk"
+    ],
+    "keywords": [
+      "Claude",
+      "Anthropic",
+      "LLM",
+      "large language model"
+    ],
+    "alternatives": [
+      {
+        "name": "openai",
+        "note": "Pick this for OpenAI's models."
+      },
+      {
+        "name": "ai",
+        "note": "Pick this (Vercel AI SDK) for one API across many model providers, with React streaming helpers."
+      },
+      {
+        "name": "langchain",
+        "note": "Pick this for prebuilt chains, retrieval and agent tooling across providers."
+      }
+    ],
+    "slug": "building-with-llms",
+    "docsUrl": "https://platform.claude.com/docs/en/intro",
+    "devtoTags": [
+      "llm",
+      "ai"
+    ]
+  },
+  {
+    "name": "Vue",
+    "slug": "vue",
+    "category": "frontend",
+    "packages": [
+      "vue"
+    ],
+    "docsUrl": "https://vuejs.org/guide/introduction.html",
+    "docsDomains": [
+      "vuejs.org"
+    ],
+    "devtoTags": [
+      "vue"
+    ],
+    "keywords": [
+      "Vue.js",
+      "Vue 3"
+    ],
+    "summary": "An approachable framework for building user interfaces, with templates close to plain HTML.",
+    "alternatives": [
+      {
+        "name": "react",
+        "note": "Pick this for the largest ecosystem and job market."
+      },
+      {
+        "name": "svelte",
+        "note": "Pick this if you want a compiler that ships very little JavaScript."
+      },
+      {
+        "name": "@angular/core",
+        "note": "Pick this for large teams that want everything built in."
+      }
+    ]
+  },
+  {
+    "name": "Angular",
+    "slug": "angular",
+    "category": "frontend",
+    "packages": [
+      "@angular/core",
+      "@angular/cli"
+    ],
+    "docsUrl": "https://angular.dev/overview",
+    "docsDomains": [
+      "angular.dev"
+    ],
+    "devtoTags": [
+      "angular"
+    ],
+    "keywords": [],
+    "summary": "A complete framework for large web apps, with routing, forms and HTTP built in.",
+    "alternatives": [
+      {
+        "name": "react",
+        "note": "Pick this for more freedom in choosing your own libraries."
+      },
+      {
+        "name": "vue",
+        "note": "Pick this for a gentler learning curve."
+      }
+    ]
+  },
+  {
+    "name": "Svelte",
+    "slug": "svelte",
+    "category": "frontend",
+    "packages": [
+      "svelte"
+    ],
+    "docsUrl": "https://svelte.dev/docs/svelte/overview",
+    "docsDomains": [
+      "svelte.dev"
+    ],
+    "devtoTags": [
+      "svelte"
+    ],
+    "keywords": [],
+    "summary": "A UI framework that compiles components into small, fast JavaScript.",
+    "alternatives": [
+      {
+        "name": "react",
+        "note": "Pick this for the largest ecosystem."
+      },
+      {
+        "name": "vue",
+        "note": "Pick this for a mature framework with a similar template style."
+      },
+      {
+        "name": "solid-js",
+        "note": "Pick this if you prefer JSX with fine-grained updates."
+      }
+    ]
+  },
+  {
+    "name": "Tailwind CSS",
+    "slug": "tailwind-css",
+    "category": "frontend",
+    "packages": [
+      "tailwindcss"
+    ],
+    "docsUrl": "https://tailwindcss.com/docs",
+    "docsDomains": [
+      "tailwindcss.com"
+    ],
+    "devtoTags": [
+      "tailwindcss",
+      "css"
+    ],
+    "keywords": [
+      "Tailwind"
+    ],
+    "summary": "Style pages with small utility classes directly in your HTML.",
+    "alternatives": [
+      {
+        "name": "bootstrap",
+        "note": "Pick this for ready-made components with a standard look."
+      },
+      {
+        "name": "sass",
+        "note": "Pick this if you prefer writing stylesheets with variables and nesting."
+      }
+    ]
+  },
+  {
+    "name": "Redux Toolkit",
+    "slug": "redux-toolkit",
+    "category": "frontend",
+    "packages": [
+      "@reduxjs/toolkit",
+      "react-redux"
+    ],
+    "docsUrl": "https://redux-toolkit.js.org/introduction/getting-started",
+    "docsDomains": [
+      "redux-toolkit.js.org",
+      "redux.js.org"
+    ],
+    "devtoTags": [
+      "redux",
+      "react"
+    ],
+    "keywords": [
+      "Redux"
+    ],
+    "summary": "The official, recommended way to write Redux for predictable app-wide state.",
+    "alternatives": [
+      {
+        "name": "zustand",
+        "note": "Pick this for a much smaller API with no boilerplate."
+      },
+      {
+        "name": "jotai",
+        "note": "Pick this for state split into small independent pieces."
+      },
+      {
+        "name": "@tanstack/react-query",
+        "note": "Pick this if most of your state is data from a server."
+      }
+    ]
+  },
+  {
+    "name": "TanStack Query",
+    "slug": "tanstack-query",
+    "category": "frontend",
+    "packages": [
+      "@tanstack/react-query"
+    ],
+    "docsUrl": "https://tanstack.com/query/latest/docs/framework/react/overview",
+    "docsDomains": [
+      "tanstack.com"
+    ],
+    "devtoTags": [
+      "reactquery",
+      "react"
+    ],
+    "keywords": [
+      "React Query"
+    ],
+    "summary": "Fetch, cache and refresh server data in React without managing loading state by hand.",
+    "alternatives": [
+      {
+        "name": "swr",
+        "note": "Pick this for a smaller API that covers the basics."
+      },
+      {
+        "name": "@reduxjs/toolkit",
+        "note": "Pick this if you already use Redux; it includes RTK Query."
+      }
+    ]
+  },
+  {
+    "name": "Node.js",
+    "slug": "nodejs",
+    "category": "backend",
+    "packages": [
+      "eol:nodejs"
+    ],
+    "docsUrl": "https://nodejs.org/en/learn/getting-started/introduction-to-nodejs",
+    "docsDomains": [
+      "nodejs.org"
+    ],
+    "devtoTags": [
+      "node"
+    ],
+    "keywords": [
+      "NodeJS"
+    ],
+    "summary": "Run JavaScript outside the browser, for servers, scripts and tools.",
+    "alternatives": [
+      {
+        "name": "eol:deno",
+        "note": "Pick this for built-in TypeScript and a permission system."
+      },
+      {
+        "name": "eol:bun",
+        "note": "Pick this for speed and an all-in-one toolkit."
+      }
+    ]
+  },
+  {
+    "name": "NestJS",
+    "slug": "nestjs",
+    "category": "backend",
+    "packages": [
+      "@nestjs/core",
+      "@nestjs/common"
+    ],
+    "docsUrl": "https://docs.nestjs.com/first-steps",
+    "docsDomains": [
+      "docs.nestjs.com"
+    ],
+    "devtoTags": [
+      "nestjs"
+    ],
+    "keywords": [
+      "Nest"
+    ],
+    "summary": "A structured Node.js framework for large server apps, written with TypeScript.",
+    "alternatives": [
+      {
+        "name": "express",
+        "note": "Pick this for a minimal framework with no imposed structure."
+      },
+      {
+        "name": "fastify",
+        "note": "Pick this for speed with less ceremony."
+      }
+    ]
+  },
+  {
+    "name": "Fastify",
+    "slug": "fastify",
+    "category": "backend",
+    "packages": [
+      "fastify"
+    ],
+    "docsUrl": "https://fastify.dev/docs/latest/",
+    "docsDomains": [
+      "fastify.dev"
+    ],
+    "devtoTags": [
+      "fastify",
+      "node"
+    ],
+    "keywords": [],
+    "summary": "A fast Node.js web framework with built-in validation.",
+    "alternatives": [
+      {
+        "name": "express",
+        "note": "Pick this for the most tutorials and middleware."
+      },
+      {
+        "name": "hono",
+        "note": "Pick this if you also target edge runtimes."
+      }
+    ]
+  },
+  {
+    "name": "FastAPI",
+    "slug": "fastapi",
+    "category": "backend",
+    "packages": [
+      "pypi:fastapi"
+    ],
+    "docsUrl": "https://fastapi.tiangolo.com/",
+    "docsDomains": [
+      "fastapi.tiangolo.com"
+    ],
+    "devtoTags": [
+      "fastapi",
+      "python"
+    ],
+    "keywords": [],
+    "summary": "Build Python APIs quickly with type hints, validation and automatic docs.",
+    "alternatives": [
+      {
+        "name": "pypi:django",
+        "note": "Pick this for a full framework with an admin site and ORM."
+      },
+      {
+        "name": "pypi:flask",
+        "note": "Pick this for a small, flexible framework without type-driven validation."
+      }
+    ]
+  },
+  {
+    "name": "Django",
+    "slug": "django",
+    "category": "backend",
+    "packages": [
+      "pypi:django"
+    ],
+    "docsUrl": "https://docs.djangoproject.com/en/stable/",
+    "docsDomains": [
+      "docs.djangoproject.com",
+      "djangoproject.com"
+    ],
+    "devtoTags": [
+      "django",
+      "python"
+    ],
+    "keywords": [],
+    "summary": "A complete Python web framework with an ORM, admin site and authentication included.",
+    "alternatives": [
+      {
+        "name": "pypi:fastapi",
+        "note": "Pick this for APIs with automatic validation and docs."
+      },
+      {
+        "name": "pypi:flask",
+        "note": "Pick this for a minimal framework you extend yourself."
+      }
+    ]
+  },
+  {
+    "name": "Flask",
+    "slug": "flask",
+    "category": "backend",
+    "packages": [
+      "pypi:flask"
+    ],
+    "docsUrl": "https://flask.palletsprojects.com/",
+    "docsDomains": [
+      "flask.palletsprojects.com"
+    ],
+    "devtoTags": [
+      "flask",
+      "python"
+    ],
+    "keywords": [],
+    "summary": "A small, flexible Python web framework that leaves most choices to you.",
+    "alternatives": [
+      {
+        "name": "pypi:fastapi",
+        "note": "Pick this for APIs with type-based validation."
+      },
+      {
+        "name": "pypi:django",
+        "note": "Pick this when you want an ORM and admin site included."
+      }
+    ]
+  },
+  {
+    "name": "Spring Boot",
+    "slug": "spring-boot",
+    "category": "backend",
+    "packages": [
+      "eol:spring-boot"
+    ],
+    "docsUrl": "https://docs.spring.io/spring-boot/index.html",
+    "docsDomains": [
+      "spring.io",
+      "docs.spring.io"
+    ],
+    "devtoTags": [
+      "springboot",
+      "java"
+    ],
+    "keywords": [
+      "Spring"
+    ],
+    "summary": "Build production-ready Java services with little configuration.",
+    "alternatives": [
+      {
+        "name": "eol:dotnet",
+        "note": "Pick this if your team works in C#."
+      },
+      {
+        "name": "@nestjs/core",
+        "note": "Pick this for a similar structure in TypeScript."
+      }
+    ]
+  },
+  {
+    "name": "GraphQL",
+    "slug": "graphql",
+    "category": "backend",
+    "packages": [
+      "graphql"
+    ],
+    "docsUrl": "https://graphql.org/learn/",
+    "docsDomains": [
+      "graphql.org"
+    ],
+    "devtoTags": [
+      "graphql"
+    ],
+    "keywords": [],
+    "summary": "A query language that lets clients ask an API for exactly the data they need.",
+    "alternatives": [
+      {
+        "name": "@trpc/server",
+        "note": "Pick this for end-to-end types when both sides are TypeScript."
+      }
+    ]
+  },
+  {
+    "name": "Nuxt",
+    "slug": "nuxt",
+    "category": "fullstack",
+    "packages": [
+      "nuxt"
+    ],
+    "docsUrl": "https://nuxt.com/docs/getting-started/introduction",
+    "docsDomains": [
+      "nuxt.com"
+    ],
+    "devtoTags": [
+      "nuxt",
+      "vue"
+    ],
+    "keywords": [
+      "Nuxt.js"
+    ],
+    "summary": "The full-stack framework for Vue, with file-based routing and server rendering.",
+    "alternatives": [
+      {
+        "name": "next",
+        "note": "Pick this if your team uses React."
+      },
+      {
+        "name": "@sveltejs/kit",
+        "note": "Pick this if your team uses Svelte."
+      }
+    ]
+  },
+  {
+    "name": "Astro",
+    "slug": "astro",
+    "category": "fullstack",
+    "packages": [
+      "astro"
+    ],
+    "docsUrl": "https://docs.astro.build/en/getting-started/",
+    "docsDomains": [
+      "docs.astro.build"
+    ],
+    "devtoTags": [
+      "astro"
+    ],
+    "keywords": [],
+    "summary": "Build fast content sites that send little or no JavaScript by default.",
+    "alternatives": [
+      {
+        "name": "next",
+        "note": "Pick this for highly interactive React apps."
+      },
+      {
+        "name": "@11ty/eleventy",
+        "note": "Pick this for a simpler static site generator."
+      }
+    ]
+  },
+  {
+    "name": "SvelteKit",
+    "slug": "sveltekit",
+    "category": "fullstack",
+    "packages": [
+      "@sveltejs/kit"
+    ],
+    "docsUrl": "https://svelte.dev/docs/kit/introduction",
+    "docsDomains": [
+      "svelte.dev"
+    ],
+    "devtoTags": [
+      "sveltekit",
+      "svelte"
+    ],
+    "keywords": [],
+    "summary": "The official framework for building full apps with Svelte.",
+    "alternatives": [
+      {
+        "name": "next",
+        "note": "Pick this for React."
+      },
+      {
+        "name": "nuxt",
+        "note": "Pick this for Vue."
+      }
+    ]
+  },
+  {
+    "name": "React Router",
+    "slug": "react-router",
+    "category": "fullstack",
+    "packages": [
+      "react-router"
+    ],
+    "docsUrl": "https://reactrouter.com/home",
+    "docsDomains": [
+      "reactrouter.com"
+    ],
+    "devtoTags": [
+      "reactrouter",
+      "react"
+    ],
+    "keywords": [
+      "Remix"
+    ],
+    "summary": "Routing for React, from simple client-side apps to full-stack ones.",
+    "alternatives": [
+      {
+        "name": "next",
+        "note": "Pick this for a larger framework with server components."
+      },
+      {
+        "name": "@tanstack/react-router",
+        "note": "Pick this for fully typed routes and search parameters."
+      }
+    ]
+  },
+  {
+    "name": "PostgreSQL",
+    "slug": "postgresql",
+    "category": "databases",
+    "packages": [
+      "eol:postgresql"
+    ],
+    "docsUrl": "https://www.postgresql.org/docs/current/",
+    "docsDomains": [
+      "postgresql.org"
+    ],
+    "devtoTags": [
+      "postgres",
+      "sql"
+    ],
+    "keywords": [
+      "Postgres"
+    ],
+    "summary": "A powerful open-source relational database, and a strong default choice.",
+    "alternatives": [
+      {
+        "name": "eol:mysql",
+        "note": "Pick this if your host or team already uses it."
+      },
+      {
+        "name": "eol:sqlite",
+        "note": "Pick this for small apps that need no separate server."
+      },
+      {
+        "name": "eol:mongodb",
+        "note": "Pick this for flexible documents instead of tables."
+      }
+    ]
+  },
+  {
+    "name": "MySQL",
+    "slug": "mysql",
+    "category": "databases",
+    "packages": [
+      "eol:mysql"
+    ],
+    "docsUrl": "https://dev.mysql.com/doc/",
+    "docsDomains": [
+      "dev.mysql.com"
+    ],
+    "devtoTags": [
+      "mysql",
+      "sql"
+    ],
+    "keywords": [],
+    "summary": "A widely used open-source relational database.",
+    "alternatives": [
+      {
+        "name": "eol:postgresql",
+        "note": "Pick this for richer features and data types."
+      },
+      {
+        "name": "eol:mariadb",
+        "note": "Pick this for a community-run fork of MySQL."
+      }
+    ]
+  },
+  {
+    "name": "MongoDB",
+    "slug": "mongodb",
+    "category": "databases",
+    "packages": [
+      "eol:mongodb",
+      "mongodb"
+    ],
+    "docsUrl": "https://www.mongodb.com/docs/manual/",
+    "docsDomains": [
+      "mongodb.com"
+    ],
+    "devtoTags": [
+      "mongodb"
+    ],
+    "keywords": [],
+    "summary": "A document database that stores flexible, JSON-like records.",
+    "alternatives": [
+      {
+        "name": "eol:postgresql",
+        "note": "Pick this when your data is highly related."
+      },
+      {
+        "name": "eol:redis",
+        "note": "Pick this for caching and very fast key lookups."
+      }
+    ]
+  },
+  {
+    "name": "Redis",
+    "slug": "redis",
+    "category": "databases",
+    "packages": [
+      "eol:redis"
+    ],
+    "docsUrl": "https://redis.io/docs/latest/",
+    "docsDomains": [
+      "redis.io"
+    ],
+    "devtoTags": [
+      "redis"
+    ],
+    "keywords": [],
+    "summary": "An in-memory data store used for caching, queues and real-time features.",
+    "alternatives": [
+      {
+        "name": "eol:postgresql",
+        "note": "Pick this as your main store for lasting data."
+      },
+      {
+        "name": "eol:mongodb",
+        "note": "Pick this for documents kept on disk."
+      }
+    ]
+  },
+  {
+    "name": "SQLite",
+    "slug": "sqlite",
+    "category": "databases",
+    "packages": [
+      "eol:sqlite"
+    ],
+    "docsUrl": "https://sqlite.org/docs.html",
+    "docsDomains": [
+      "sqlite.org"
+    ],
+    "devtoTags": [
+      "sqlite",
+      "sql"
+    ],
+    "keywords": [],
+    "summary": "A small database stored in a single file, built into apps everywhere.",
+    "alternatives": [
+      {
+        "name": "eol:postgresql",
+        "note": "Pick this when many users write at the same time."
+      },
+      {
+        "name": "pypi:duckdb",
+        "note": "Pick this for analysing large files."
+      }
+    ]
+  },
+  {
+    "name": "Prisma",
+    "slug": "prisma",
+    "category": "databases",
+    "packages": [
+      "prisma",
+      "@prisma/client"
+    ],
+    "docsUrl": "https://www.prisma.io/docs",
+    "docsDomains": [
+      "prisma.io"
+    ],
+    "devtoTags": [
+      "prisma"
+    ],
+    "keywords": [
+      "Prisma ORM"
+    ],
+    "summary": "A TypeScript ORM with a readable schema and typed queries.",
+    "alternatives": [
+      {
+        "name": "drizzle-orm",
+        "note": "Pick this for a lighter ORM that stays close to SQL."
+      },
+      {
+        "name": "typeorm",
+        "note": "Pick this for a decorator-based ORM."
+      }
+    ]
+  },
+  {
+    "name": "Python",
+    "slug": "python",
+    "category": "languages",
+    "packages": [
+      "eol:python"
+    ],
+    "docsUrl": "https://docs.python.org/3/",
+    "docsDomains": [
+      "docs.python.org"
+    ],
+    "devtoTags": [
+      "python"
+    ],
+    "keywords": [
+      "Python 3"
+    ],
+    "summary": "A readable language used for scripting, web apps, data and machine learning.",
+    "alternatives": [
+      {
+        "name": "eol:ruby",
+        "note": "Pick this for a similar feel with a focus on web apps."
+      },
+      {
+        "name": "eol:go",
+        "note": "Pick this for fast, simple services."
+      }
+    ]
+  },
+  {
+    "name": "Java",
+    "slug": "java",
+    "category": "languages",
+    "packages": [
+      "eol:oracle-jdk"
+    ],
+    "docsUrl": "https://dev.java/learn/",
+    "docsDomains": [
+      "dev.java",
+      "docs.oracle.com"
+    ],
+    "devtoTags": [
+      "java"
+    ],
+    "keywords": [
+      "JDK"
+    ],
+    "summary": "A long-established language for large back-end systems and Android.",
+    "alternatives": [
+      {
+        "name": "eol:kotlin",
+        "note": "Pick this for shorter code that runs on the same platform."
+      },
+      {
+        "name": "eol:dotnet",
+        "note": "Pick this for a similar language in Microsoft's ecosystem."
+      }
+    ]
+  },
+  {
+    "name": "Go",
+    "slug": "go",
+    "category": "languages",
+    "packages": [
+      "eol:go"
+    ],
+    "docsUrl": "https://go.dev/doc/",
+    "docsDomains": [
+      "go.dev"
+    ],
+    "devtoTags": [
+      "go"
+    ],
+    "keywords": [
+      "Golang"
+    ],
+    "summary": "A simple, fast language for servers, command-line tools and cloud software.",
+    "alternatives": [
+      {
+        "name": "eol:rust",
+        "note": "Pick this for maximum speed and memory safety."
+      },
+      {
+        "name": "eol:python",
+        "note": "Pick this for quick scripts and data work."
+      }
+    ]
+  },
+  {
+    "name": "Rust",
+    "slug": "rust",
+    "category": "languages",
+    "packages": [
+      "eol:rust"
+    ],
+    "docsUrl": "https://doc.rust-lang.org/book/",
+    "docsDomains": [
+      "doc.rust-lang.org",
+      "rust-lang.org"
+    ],
+    "devtoTags": [
+      "rust"
+    ],
+    "keywords": [
+      "Rustlang"
+    ],
+    "summary": "A fast language that prevents whole classes of memory bugs.",
+    "alternatives": [
+      {
+        "name": "eol:go",
+        "note": "Pick this for a simpler language that's quicker to learn."
+      }
+    ]
+  },
+  {
+    "name": "C#",
+    "slug": "c-sharp",
+    "category": "languages",
+    "packages": [
+      "eol:dotnet"
+    ],
+    "docsUrl": "https://learn.microsoft.com/en-us/dotnet/csharp/",
+    "docsDomains": [
+      "learn.microsoft.com"
+    ],
+    "devtoTags": [
+      "csharp",
+      "dotnet"
+    ],
+    "keywords": [
+      ".NET",
+      "dotnet"
+    ],
+    "summary": "Microsoft's language and platform for web, desktop, cloud and games.",
+    "alternatives": [
+      {
+        "name": "eol:oracle-jdk",
+        "note": "Pick this for a similar language with a wider open ecosystem."
+      },
+      {
+        "name": "eol:kotlin",
+        "note": "Pick this for a modern language on the Java platform."
+      }
+    ]
+  },
+  {
+    "name": "PHP",
+    "slug": "php",
+    "category": "languages",
+    "packages": [
+      "eol:php"
+    ],
+    "docsUrl": "https://www.php.net/manual/en/",
+    "docsDomains": [
+      "php.net"
+    ],
+    "devtoTags": [
+      "php"
+    ],
+    "keywords": [],
+    "summary": "A server language that powers a large share of the web.",
+    "alternatives": [
+      {
+        "name": "eol:nodejs",
+        "note": "Pick this to use JavaScript on the server."
+      },
+      {
+        "name": "eol:python",
+        "note": "Pick this for a general-purpose language beyond the web."
+      }
+    ]
+  },
+  {
+    "name": "Kotlin",
+    "slug": "kotlin",
+    "category": "languages",
+    "packages": [
+      "eol:kotlin"
+    ],
+    "docsUrl": "https://kotlinlang.org/docs/home.html",
+    "docsDomains": [
+      "kotlinlang.org"
+    ],
+    "devtoTags": [
+      "kotlin"
+    ],
+    "keywords": [],
+    "summary": "A concise, modern language for Android and Java platforms.",
+    "alternatives": [
+      {
+        "name": "eol:oracle-jdk",
+        "note": "Pick this for the larger and older ecosystem."
+      }
+    ]
+  },
+  {
+    "name": "Git",
+    "slug": "git",
+    "category": "tooling",
+    "packages": [
+      "eol:git"
+    ],
+    "docsUrl": "https://git-scm.com/docs",
+    "docsDomains": [
+      "git-scm.com"
+    ],
+    "devtoTags": [
+      "git"
+    ],
+    "keywords": [],
+    "summary": "Track every change to your code and work with others safely.",
+    "alternatives": []
+  },
+  {
+    "name": "ESLint",
+    "slug": "eslint",
+    "category": "tooling",
+    "packages": [
+      "eslint"
+    ],
+    "docsUrl": "https://eslint.org/docs/latest/",
+    "docsDomains": [
+      "eslint.org"
+    ],
+    "devtoTags": [
+      "eslint",
+      "javascript"
+    ],
+    "keywords": [],
+    "summary": "Finds problems and enforces a consistent style in JavaScript code.",
+    "alternatives": [
+      {
+        "name": "@biomejs/biome",
+        "note": "Pick this for one fast tool that also formats."
+      },
+      {
+        "name": "oxlint",
+        "note": "Pick this for speed on very large codebases."
+      }
+    ]
+  },
+  {
+    "name": "Playwright",
+    "slug": "playwright",
+    "category": "testing",
+    "packages": [
+      "@playwright/test"
+    ],
+    "docsUrl": "https://playwright.dev/docs/intro",
+    "docsDomains": [
+      "playwright.dev"
+    ],
+    "devtoTags": [
+      "playwright",
+      "testing"
+    ],
+    "keywords": [],
+    "summary": "Test your site in real browsers, the way a visitor would use it.",
+    "alternatives": [
+      {
+        "name": "cypress",
+        "note": "Pick this for an interactive runner that shows each step."
+      },
+      {
+        "name": "vitest",
+        "note": "Pick this for testing functions and components."
+      }
+    ]
+  },
+  {
+    "name": "Jest",
+    "slug": "jest",
+    "category": "testing",
+    "packages": [
+      "jest"
+    ],
+    "docsUrl": "https://jestjs.io/docs/getting-started",
+    "docsDomains": [
+      "jestjs.io"
+    ],
+    "devtoTags": [
+      "jest",
+      "testing"
+    ],
+    "keywords": [],
+    "summary": "A popular JavaScript test runner that works with little setup.",
+    "alternatives": [
+      {
+        "name": "vitest",
+        "note": "Pick this for new projects, especially with Vite."
+      },
+      {
+        "name": "mocha",
+        "note": "Pick this if you want to choose your own assertion library."
+      }
+    ]
+  },
+  {
+    "name": "Cypress",
+    "slug": "cypress",
+    "category": "testing",
+    "packages": [
+      "cypress"
+    ],
+    "docsUrl": "https://docs.cypress.io/app/get-started/why-cypress",
+    "docsDomains": [
+      "docs.cypress.io"
+    ],
+    "devtoTags": [
+      "cypress",
+      "testing"
+    ],
+    "keywords": [],
+    "summary": "End-to-end testing with an interactive runner that shows every step.",
+    "alternatives": [
+      {
+        "name": "@playwright/test",
+        "note": "Pick this for more browsers and faster parallel runs."
+      }
+    ]
+  },
+  {
+    "name": "pytest",
+    "slug": "pytest",
+    "category": "testing",
+    "packages": [
+      "pypi:pytest"
+    ],
+    "docsUrl": "https://docs.pytest.org/en/stable/",
+    "docsDomains": [
+      "docs.pytest.org"
+    ],
+    "devtoTags": [
+      "pytest",
+      "python"
+    ],
+    "keywords": [],
+    "summary": "Write simple, readable tests for Python code.",
+    "alternatives": []
+  },
+  {
+    "name": "Expo",
+    "slug": "expo",
+    "category": "mobile",
+    "packages": [
+      "expo"
+    ],
+    "docsUrl": "https://docs.expo.dev/",
+    "docsDomains": [
+      "docs.expo.dev"
+    ],
+    "devtoTags": [
+      "expo",
+      "reactnative"
+    ],
+    "keywords": [],
+    "summary": "The recommended toolkit for building and shipping React Native apps.",
+    "alternatives": [
+      {
+        "name": "@capacitor/core",
+        "note": "Pick this to turn an existing web app into a mobile app."
+      }
+    ]
+  },
+  {
+    "name": "Capacitor",
+    "slug": "capacitor",
+    "category": "mobile",
+    "packages": [
+      "@capacitor/core"
+    ],
+    "docsUrl": "https://capacitorjs.com/docs",
+    "docsDomains": [
+      "capacitorjs.com"
+    ],
+    "devtoTags": [
+      "capacitor",
+      "ionic"
+    ],
+    "keywords": [],
+    "summary": "Turn a web app into an iOS and Android app.",
+    "alternatives": [
+      {
+        "name": "expo",
+        "note": "Pick this for a native interface built with React."
+      }
+    ]
+  },
+  {
+    "name": "Data analytics",
+    "slug": "data-analytics",
+    "category": "data",
+    "packages": [
+      "pypi:pandas",
+      "pypi:numpy",
+      "pypi:matplotlib",
+      "pypi:jupyterlab"
+    ],
+    "docsUrl": "https://pandas.pydata.org/docs/getting_started/index.html",
+    "docsDomains": [
+      "pandas.pydata.org",
+      "docs.python.org",
+      "numpy.org",
+      "matplotlib.org",
+      "jupyter.org",
+      "jupyterlab.readthedocs.io",
+      "postgresql.org"
+    ],
+    "devtoTags": [
+      "datascience",
+      "dataanalysis"
+    ],
+    "keywords": [
+      "data analysis",
+      "data analyst",
+      "pandas"
+    ],
+    "summary": "Turn raw data into answers with Python, SQL and charts. Start here if you want to become a data analyst.",
+    "alternatives": [
+      {
+        "name": "pypi:polars",
+        "note": "Pick this instead of pandas for very large files and more speed."
+      },
+      {
+        "name": "pypi:duckdb",
+        "note": "Pick this to analyse files directly with SQL."
+      }
+    ]
+  },
+  {
+    "name": "pandas",
+    "slug": "pandas",
+    "category": "data",
+    "packages": [
+      "pypi:pandas"
+    ],
+    "docsUrl": "https://pandas.pydata.org/docs/",
+    "docsDomains": [
+      "pandas.pydata.org"
+    ],
+    "devtoTags": [
+      "pandas",
+      "datascience"
+    ],
+    "keywords": [],
+    "summary": "The standard Python library for working with tables of data.",
+    "alternatives": [
+      {
+        "name": "pypi:polars",
+        "note": "Pick this for speed and larger datasets."
+      },
+      {
+        "name": "pypi:duckdb",
+        "note": "Pick this if you prefer SQL."
+      }
+    ]
+  },
+  {
+    "name": "NumPy",
+    "slug": "numpy",
+    "category": "data",
+    "packages": [
+      "pypi:numpy"
+    ],
+    "docsUrl": "https://numpy.org/doc/stable/",
+    "docsDomains": [
+      "numpy.org"
+    ],
+    "devtoTags": [
+      "numpy",
+      "python"
+    ],
+    "keywords": [],
+    "summary": "Fast number crunching on arrays, and the base of Python's data tools.",
+    "alternatives": [
+      {
+        "name": "pypi:torch",
+        "note": "Pick this for arrays on a graphics card and machine learning."
+      }
+    ]
+  },
+  {
+    "name": "Matplotlib",
+    "slug": "matplotlib",
+    "category": "data",
+    "packages": [
+      "pypi:matplotlib"
+    ],
+    "docsUrl": "https://matplotlib.org/stable/",
+    "docsDomains": [
+      "matplotlib.org"
+    ],
+    "devtoTags": [
+      "matplotlib",
+      "python"
+    ],
+    "keywords": [],
+    "summary": "Python's most widely used library for creating charts.",
+    "alternatives": [
+      {
+        "name": "pypi:seaborn",
+        "note": "Pick this for attractive statistical charts with less code."
+      },
+      {
+        "name": "pypi:plotly",
+        "note": "Pick this for interactive charts."
+      }
+    ]
+  },
+  {
+    "name": "JupyterLab",
+    "slug": "jupyterlab",
+    "category": "data",
+    "packages": [
+      "pypi:jupyterlab"
+    ],
+    "docsUrl": "https://jupyterlab.readthedocs.io/en/stable/",
+    "docsDomains": [
+      "jupyterlab.readthedocs.io",
+      "jupyter.org"
+    ],
+    "devtoTags": [
+      "jupyter",
+      "python"
+    ],
+    "keywords": [
+      "Jupyter",
+      "notebook"
+    ],
+    "summary": "Write code, see results and take notes in one document.",
+    "alternatives": [
+      {
+        "name": "pypi:marimo",
+        "note": "Pick this for notebooks that update themselves and are stored as plain Python."
+      }
+    ]
+  },
+  {
+    "name": "Polars",
+    "slug": "polars",
+    "category": "data",
+    "packages": [
+      "pypi:polars"
+    ],
+    "docsUrl": "https://docs.pola.rs/",
+    "docsDomains": [
+      "docs.pola.rs"
+    ],
+    "devtoTags": [
+      "polars",
+      "python"
+    ],
+    "keywords": [],
+    "summary": "A very fast DataFrame library for large datasets.",
+    "alternatives": [
+      {
+        "name": "pypi:pandas",
+        "note": "Pick this for the most tutorials and compatible tools."
+      },
+      {
+        "name": "pypi:duckdb",
+        "note": "Pick this if you prefer SQL."
+      }
+    ]
+  },
+  {
+    "name": "DuckDB",
+    "slug": "duckdb",
+    "category": "data",
+    "packages": [
+      "pypi:duckdb"
+    ],
+    "docsUrl": "https://duckdb.org/docs/current/",
+    "docsDomains": [
+      "duckdb.org"
+    ],
+    "devtoTags": [
+      "duckdb",
+      "sql"
+    ],
+    "keywords": [],
+    "summary": "Analyse files and large tables with SQL, right on your computer.",
+    "alternatives": [
+      {
+        "name": "eol:sqlite",
+        "note": "Pick this for storing an app's data."
+      },
+      {
+        "name": "pypi:polars",
+        "note": "Pick this if you prefer Python code to SQL."
+      }
+    ]
+  },
+  {
+    "name": "Apache Spark",
+    "slug": "apache-spark",
+    "category": "data",
+    "packages": [
+      "pypi:pyspark"
+    ],
+    "docsUrl": "https://spark.apache.org/docs/latest/",
+    "docsDomains": [
+      "spark.apache.org"
+    ],
+    "devtoTags": [
+      "spark",
+      "dataengineering"
+    ],
+    "keywords": [
+      "PySpark",
+      "Spark"
+    ],
+    "summary": "Process data too large for one computer.",
+    "alternatives": [
+      {
+        "name": "pypi:dask",
+        "note": "Pick this to scale existing pandas code."
+      },
+      {
+        "name": "pypi:duckdb",
+        "note": "Pick this when the data fits on one machine."
+      }
+    ]
+  },
+  {
+    "name": "Streamlit",
+    "slug": "streamlit",
+    "category": "data",
+    "packages": [
+      "pypi:streamlit"
+    ],
+    "docsUrl": "https://docs.streamlit.io/",
+    "docsDomains": [
+      "docs.streamlit.io"
+    ],
+    "devtoTags": [
+      "streamlit",
+      "python"
+    ],
+    "keywords": [],
+    "summary": "Turn a Python script into a shareable data app.",
+    "alternatives": [
+      {
+        "name": "pypi:dash",
+        "note": "Pick this for more control over layout and behaviour."
+      },
+      {
+        "name": "pypi:gradio",
+        "note": "Pick this for quick demos of machine learning models."
+      }
+    ]
+  },
+  {
+    "name": "scikit-learn",
+    "slug": "scikit-learn",
+    "category": "ml",
+    "packages": [
+      "pypi:scikit-learn"
+    ],
+    "docsUrl": "https://scikit-learn.org/stable/",
+    "docsDomains": [
+      "scikit-learn.org"
+    ],
+    "devtoTags": [
+      "machinelearning",
+      "scikitlearn"
+    ],
+    "keywords": [
+      "sklearn"
+    ],
+    "summary": "The best starting point for machine learning in Python.",
+    "alternatives": [
+      {
+        "name": "pypi:xgboost",
+        "note": "Pick this for top results on tables of data."
+      },
+      {
+        "name": "pypi:torch",
+        "note": "Pick this for deep learning."
+      }
+    ]
+  },
+  {
+    "name": "PyTorch",
+    "slug": "pytorch",
+    "category": "ml",
+    "packages": [
+      "pypi:torch"
+    ],
+    "docsUrl": "https://docs.pytorch.org/tutorials/",
+    "docsDomains": [
+      "pytorch.org",
+      "docs.pytorch.org"
+    ],
+    "devtoTags": [
+      "pytorch",
+      "machinelearning"
+    ],
+    "keywords": [],
+    "summary": "A flexible deep learning library used widely in research and industry.",
+    "alternatives": [
+      {
+        "name": "pypi:tensorflow",
+        "note": "Pick this for its deployment tools and existing projects."
+      },
+      {
+        "name": "pypi:jax",
+        "note": "Pick this for high-performance numerical research."
+      }
+    ]
+  },
+  {
+    "name": "TensorFlow",
+    "slug": "tensorflow",
+    "category": "ml",
+    "packages": [
+      "pypi:tensorflow",
+      "pypi:keras"
+    ],
+    "docsUrl": "https://www.tensorflow.org/learn",
+    "docsDomains": [
+      "tensorflow.org",
+      "keras.io"
+    ],
+    "devtoTags": [
+      "tensorflow",
+      "machinelearning"
+    ],
+    "keywords": [
+      "Keras"
+    ],
+    "summary": "Google's machine learning platform, with Keras as its simple interface.",
+    "alternatives": [
+      {
+        "name": "pypi:torch",
+        "note": "Pick this for most current research and examples."
+      },
+      {
+        "name": "pypi:scikit-learn",
+        "note": "Pick this for simpler models on tables of data."
+      }
+    ]
+  },
+  {
+    "name": "Hugging Face Transformers",
+    "slug": "hugging-face-transformers",
+    "category": "ml",
+    "packages": [
+      "pypi:transformers"
+    ],
+    "docsUrl": "https://huggingface.co/docs/transformers/index",
+    "docsDomains": [
+      "huggingface.co"
+    ],
+    "devtoTags": [
+      "huggingface",
+      "machinelearning"
+    ],
+    "keywords": [
+      "Hugging Face",
+      "HuggingFace"
+    ],
+    "summary": "Download and use thousands of ready-trained AI models.",
+    "alternatives": [
+      {
+        "name": "pypi:sentence-transformers",
+        "note": "Pick this for search and text similarity."
+      }
+    ]
+  },
+  {
+    "name": "LangChain",
+    "slug": "langchain",
+    "category": "ai",
+    "packages": [
+      "langchain",
+      "@langchain/core"
+    ],
+    "docsUrl": "https://docs.langchain.com/oss/javascript/langchain/overview",
+    "docsDomains": [
+      "docs.langchain.com"
+    ],
+    "devtoTags": [
+      "langchain",
+      "ai"
+    ],
+    "keywords": [],
+    "summary": "Building blocks for AI apps that use tools and your own data.",
+    "alternatives": [
+      {
+        "name": "ai",
+        "note": "Pick this for a lighter toolkit focused on web apps."
+      },
+      {
+        "name": "llamaindex",
+        "note": "Pick this if your app is mostly about searching documents."
+      }
+    ]
+  },
+  {
+    "name": "Vercel AI SDK",
+    "slug": "vercel-ai-sdk",
+    "category": "ai",
+    "packages": [
+      "ai"
+    ],
+    "docsUrl": "https://ai-sdk.dev/docs/introduction",
+    "docsDomains": [
+      "ai-sdk.dev"
+    ],
+    "devtoTags": [
+      "ai",
+      "vercel"
+    ],
+    "keywords": [
+      "AI SDK"
+    ],
+    "summary": "A TypeScript toolkit for adding AI chat and text generation to web apps.",
+    "alternatives": [
+      {
+        "name": "langchain",
+        "note": "Pick this for more ready-made agent parts."
+      },
+      {
+        "name": "@anthropic-ai/sdk",
+        "note": "Pick this to use one provider directly."
+      }
+    ]
+  },
+  {
+    "name": "Model Context Protocol",
+    "slug": "model-context-protocol",
+    "category": "ai",
+    "packages": [
+      "@modelcontextprotocol/sdk",
+      "pypi:mcp"
+    ],
+    "docsUrl": "https://modelcontextprotocol.io/docs/getting-started/intro",
+    "docsDomains": [
+      "modelcontextprotocol.io"
+    ],
+    "devtoTags": [
+      "mcp",
+      "ai"
+    ],
+    "keywords": [
+      "MCP"
+    ],
+    "summary": "An open standard for connecting AI apps to tools and data.",
+    "alternatives": []
+  },
+  {
+    "name": "Docker",
+    "slug": "docker",
+    "category": "devops",
+    "packages": [
+      "eol:docker-engine"
+    ],
+    "docsUrl": "https://docs.docker.com/get-started/",
+    "docsDomains": [
+      "docs.docker.com"
+    ],
+    "devtoTags": [
+      "docker"
+    ],
+    "keywords": [],
+    "summary": "Package an app with everything it needs so it runs the same everywhere.",
+    "alternatives": [
+      {
+        "name": "eol:podman",
+        "note": "Pick this for a similar tool that runs without a background service."
+      }
+    ]
+  },
+  {
+    "name": "Kubernetes",
+    "slug": "kubernetes",
+    "category": "devops",
+    "packages": [
+      "eol:kubernetes"
+    ],
+    "docsUrl": "https://kubernetes.io/docs/home/",
+    "docsDomains": [
+      "kubernetes.io"
+    ],
+    "devtoTags": [
+      "kubernetes",
+      "devops"
+    ],
+    "keywords": [
+      "K8s"
+    ],
+    "summary": "Runs containers across many machines and keeps them healthy.",
+    "alternatives": [
+      {
+        "name": "eol:nomad",
+        "note": "Pick this for a simpler scheduler."
+      },
+      {
+        "name": "eol:docker-engine",
+        "note": "Pick this alone if one server is enough."
+      }
+    ]
+  },
+  {
+    "name": "Terraform",
+    "slug": "terraform",
+    "category": "devops",
+    "packages": [
+      "eol:terraform"
+    ],
+    "docsUrl": "https://developer.hashicorp.com/terraform/docs",
+    "docsDomains": [
+      "developer.hashicorp.com"
+    ],
+    "devtoTags": [
+      "terraform",
+      "devops"
+    ],
+    "keywords": [],
+    "summary": "Describe your servers and cloud services in files, then create them automatically.",
+    "alternatives": [
+      {
+        "name": "eol:opentofu",
+        "note": "Pick this for an open-source fork."
+      },
+      {
+        "name": "pypi:ansible-core",
+        "note": "Pick this for configuring machines that already exist."
+      }
+    ]
+  },
+  {
+    "name": "Ansible",
+    "slug": "ansible",
+    "category": "devops",
+    "packages": [
+      "pypi:ansible-core"
+    ],
+    "docsUrl": "https://docs.ansible.com/ansible/latest/getting_started/index.html",
+    "docsDomains": [
+      "docs.ansible.com"
+    ],
+    "devtoTags": [
+      "ansible",
+      "devops"
+    ],
+    "keywords": [],
+    "summary": "Set up and manage many machines with simple files.",
+    "alternatives": [
+      {
+        "name": "eol:terraform",
+        "note": "Pick this for creating cloud infrastructure."
+      }
+    ]
+  },
+  {
+    "name": "Nginx",
+    "slug": "nginx",
+    "category": "devops",
+    "packages": [
+      "eol:nginx"
+    ],
+    "docsUrl": "https://nginx.org/en/docs/",
+    "docsDomains": [
+      "nginx.org"
+    ],
+    "devtoTags": [
+      "nginx",
+      "devops"
+    ],
+    "keywords": [],
+    "summary": "A fast web server, also used to route and balance traffic.",
+    "alternatives": [
+      {
+        "name": "eol:apache-http-server",
+        "note": "Pick this for per-folder settings and older setups."
+      }
+    ]
+  }
+]

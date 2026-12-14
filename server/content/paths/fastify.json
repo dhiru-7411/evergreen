@@ -1,0 +1,87 @@
+{
+  "basedOnVersion": "5.12.9",
+  "intro": "A short route through the official Fastify docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Node.js basics"
+  ],
+  "steps": [
+    {
+      "title": "Start a server",
+      "goal": "Answer your first request.",
+      "explanation": "Create an instance, add a route and listen on a port.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://fastify.dev/docs/latest/Guides/Getting-Started/",
+          "title": "Getting Started"
+        }
+      ]
+    },
+    {
+      "title": "Define routes",
+      "goal": "Build an API.",
+      "explanation": "Routes accept async handlers: whatever you return is sent as the response.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://fastify.dev/docs/latest/Reference/Routes/",
+          "title": "Routes"
+        }
+      ]
+    },
+    {
+      "title": "Validate with schemas",
+      "goal": "Reject bad input automatically.",
+      "explanation": "JSON Schema describes the request, and Fastify validates it before your handler runs.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://fastify.dev/docs/latest/Reference/Validation-and-Serialization/",
+          "title": "Validation and Serialization"
+        }
+      ]
+    },
+    {
+      "title": "Structure with plugins",
+      "goal": "Split a growing app.",
+      "explanation": "Plugins package routes and helpers, and keep them isolated from each other.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://fastify.dev/docs/latest/Reference/Plugins/",
+          "title": "Plugins"
+        }
+      ]
+    },
+    {
+      "title": "Use hooks",
+      "goal": "Run code around each request.",
+      "explanation": "Hooks run at set points of a request, for things like authentication.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://fastify.dev/docs/latest/Reference/Hooks/",
+          "title": "Hooks"
+        }
+      ]
+    }
+  ]
+}

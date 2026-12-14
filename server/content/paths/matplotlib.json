@@ -1,0 +1,87 @@
+{
+  "basedOnVersion": "3.11.2",
+  "intro": "A short route through the official Matplotlib docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Python basics"
+  ],
+  "steps": [
+    {
+      "title": "Draw a first chart",
+      "goal": "Learn figures and axes.",
+      "explanation": "A figure holds one or more axes, and each axes is a chart.",
+      "prerequisites": [],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://matplotlib.org/stable/users/explain/quick_start.html",
+          "title": "Quick start guide"
+        }
+      ]
+    },
+    {
+      "title": "Choose a chart type",
+      "goal": "See what's possible.",
+      "explanation": "Browse the standard plot types with examples.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://matplotlib.org/stable/plot_types/index.html",
+          "title": "Plot types"
+        }
+      ]
+    },
+    {
+      "title": "Arrange several charts",
+      "goal": "Build a layout.",
+      "explanation": "Place charts together in one figure.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://matplotlib.org/stable/users/explain/axes/arranging_axes.html",
+          "title": "Arranging multiple Axes in a Figure"
+        }
+      ]
+    },
+    {
+      "title": "Style your charts",
+      "goal": "Make them consistent.",
+      "explanation": "Style sheets change colours, fonts and lines for every chart.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://matplotlib.org/stable/users/explain/customizing.html",
+          "title": "Customizing Matplotlib with style sheets and rcParams"
+        }
+      ]
+    },
+    {
+      "title": "Choose colours",
+      "goal": "Show values honestly.",
+      "explanation": "The right colour map makes patterns clear and readable for everyone.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://matplotlib.org/stable/users/explain/colors/colormaps.html",
+          "title": "Choosing Colormaps in Matplotlib"
+        }
+      ]
+    }
+  ]
+}

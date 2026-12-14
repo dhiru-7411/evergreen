@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import api, { errorMessage } from '../api/axios';
 import { useAuth } from '../context/AuthContext';
 import UserLink from './UserLink';
-import { Empty } from './Status';
 import { timeAgo } from '../utils/format';
 
 const KINDS = [
@@ -197,48 +196,123 @@ const SuggestForm = ({ topic, onSubmitted }) => {
 
 const STATUS_TEXT = { pending: 'Waiting for review', rejected: 'Not accepted' };
 
+// Admins can take down an automatic link; it won't be added again.
+const RemoveButton = ({ resource, onRemoved }) => {
+  const [error, setError] = useState('');
+  const remove = async () => {
+    setError('');
+    try {
+      await api.post(`/resources/${resource._id}/reject`, { reviewNote: 'Removed by an admin' });
+      onRemoved();
+    } catch (err) {
+      setError(errorMessage(err));
+    }
+  };
+  return (
+    <>
+      {error && <span className="field-error">{error}</span>}
+      <button className="btn btn-sm btn-ghost" onClick={remove} aria-label={`Remove ${resource.title}`}>
+        Remove
+      </button>
+    </>
+  );
+};
+
+// A link picked by the weekly finder.
+const FoundLink = ({ resource: r, topic, isAdmin, onChange }) => (
+  <li className="found-link">
+    <div>
+      <a href={r.url} target="_blank" rel="noopener noreferrer nofollow">
+        {r.title} ↗
+      </a>
+      <div className="topic-meta faint">
+        <span>{r.publisher || hostOf(r.url)}</span>
+        {r.publishedAt && <span>{timeAgo(r.publishedAt)}</span>}
+        {r.checks?.version?.status === 'current' && (
+          <VersionBadge version={r.checks.version} packageName={topic.name} />
+        )}
+      </div>
+    </div>
+    {isAdmin && <RemoveButton resource={r} onRemoved={onChange} />}
+  </li>
+);
+
+const FoundGroup = ({ title, items, ...rest }) =>
+  items.length > 0 && (
+    <div className="card found-group">
+      <h3>{title}</h3>
+      <ul>
+        {items.map((r) => (
+          <FoundLink key={r._id} resource={r} {...rest} />
+        ))}
+      </ul>
+    </div>
+  );
+
 const Resources = ({ topic, onChange }) => {
   const { user } = useAuth();
-  const packageName = topic.primaryName;
+  const isAdmin = user?.role === 'admin';
+  const found = topic.resources.filter((r) => r.origin === 'auto');
+  const suggested = topic.resources.filter((r) => r.origin !== 'auto');
+  const shared = { topic, isAdmin, onChange };
 
   return (
     <section className="topic-section" id="resources">
-      <h2 className="section-title">Community resources</h2>
-      {topic.resources.length === 0 ? (
-        <Empty>No community resources yet. Be the first to suggest one.</Empty>
-      ) : (
-        <div className="resource-list">
-          {topic.resources.map((r) => (
-            <article key={r._id} className="card resource-card">
-              <div className="spread">
-                <span className="row">
-                  <span className="chip">{KIND_LABEL[r.kind] ?? r.kind}</span>
-                  <VersionBadge version={r.checks?.version} packageName={packageName} />
-                </span>
-                <span className="faint mono">{hostOf(r.url)}</span>
-              </div>
-              <h3>
-                <a href={r.url} target="_blank" rel="noopener noreferrer nofollow ugc">
-                  {r.title} ↗
-                </a>
-              </h3>
-              {r.description && <p>{r.description}</p>}
-              <div className="spread">
-                <span className="faint">
-                  Suggested by <UserLink user={r.submittedBy} />
-                  {r.reviewedBy && r.reviewedBy._id !== r.submittedBy?._id && (
-                    <>
-                      {' '}
-                      · reviewed by <UserLink user={r.reviewedBy} />
-                    </>
-                  )}
-                  {r.reviewedAt && ` ${timeAgo(r.reviewedAt)}`}
-                </span>
-                <ReportButton resource={r} />
-              </div>
-            </article>
-          ))}
-        </div>
+      <h2 className="section-title">Related links</h2>
+      {topic.docsUrl && (
+        <p className="docs-link">
+          <span className="chip">Official docs</span>{' '}
+          <a href={topic.docsUrl} target="_blank" rel="noreferrer">
+            {topic.name} documentation ↗
+          </a>
+        </p>
+      )}
+      <div className="found-groups">
+        <FoundGroup title="Videos" items={found.filter((r) => r.kind === 'video')} {...shared} />
+        <FoundGroup title="Articles and tutorials" items={found.filter((r) => r.kind !== 'video')} {...shared} />
+      </div>
+      <p className="faint">
+        {found.length > 0
+          ? 'Videos and articles are found automatically and refreshed every week. They are chosen by rules, not read by an editor, so use your judgement.'
+          : 'No recent videos or articles found yet. This list is checked again every week.'}
+      </p>
+
+      {suggested.length > 0 && (
+        <>
+          <h3>Suggested by the community</h3>
+          <div className="resource-list">
+            {suggested.map((r) => (
+              <article key={r._id} className="card resource-card">
+                <div className="spread">
+                  <span className="row">
+                    <span className="chip">{KIND_LABEL[r.kind] ?? r.kind}</span>
+                    <VersionBadge version={r.checks?.version} packageName={topic.name} />
+                  </span>
+                  <span className="faint mono">{hostOf(r.url)}</span>
+                </div>
+                <h4>
+                  <a href={r.url} target="_blank" rel="noopener noreferrer nofollow ugc">
+                    {r.title} ↗
+                  </a>
+                </h4>
+                {r.description && <p>{r.description}</p>}
+                <div className="spread">
+                  <span className="faint">
+                    Suggested by <UserLink user={r.submittedBy} />
+                    {r.reviewedBy && r.reviewedBy._id !== r.submittedBy?._id && (
+                      <>
+                        {' '}
+                        · reviewed by <UserLink user={r.reviewedBy} />
+                      </>
+                    )}
+                    {r.reviewedAt && ` ${timeAgo(r.reviewedAt)}`}
+                  </span>
+                  <ReportButton resource={r} />
+                </div>
+              </article>
+            ))}
+          </div>
+        </>
       )}
 
       {topic.myResources?.length > 0 && (

@@ -1,0 +1,87 @@
+{
+  "basedOnVersion": "9.2.0",
+  "intro": "A short route through the official Capacitor docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "A working web app"
+  ],
+  "steps": [
+    {
+      "title": "Add it to a web app",
+      "goal": "Create native projects.",
+      "explanation": "Capacitor wraps your built web app in native iOS and Android projects.",
+      "prerequisites": [],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://capacitorjs.com/docs/getting-started",
+          "title": "Installing Capacitor"
+        }
+      ]
+    },
+    {
+      "title": "Learn the workflow",
+      "goal": "Build, sync and run.",
+      "explanation": "After each web build, copy it into the native projects.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://capacitorjs.com/docs/basics/workflow",
+          "title": "Development Workflow"
+        }
+      ]
+    },
+    {
+      "title": "Use device features",
+      "goal": "Reach the camera and more.",
+      "explanation": "Official plugins give JavaScript access to native features.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://capacitorjs.com/docs/apis",
+          "title": "Capacitor Plugins"
+        }
+      ]
+    },
+    {
+      "title": "Run on iOS",
+      "goal": "Open it in Xcode.",
+      "explanation": "Configure and test the iOS project.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://capacitorjs.com/docs/ios",
+          "title": "Getting Started"
+        }
+      ]
+    },
+    {
+      "title": "Run on Android",
+      "goal": "Open it in Android Studio.",
+      "explanation": "Configure and test the Android project.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://capacitorjs.com/docs/android",
+          "title": "Capacitor Android Documentation"
+        }
+      ]
+    }
+  ]
+}

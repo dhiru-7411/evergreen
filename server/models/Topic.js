@@ -6,13 +6,16 @@ const { slugify } = require('../utils/slugify');
 // render (with a "last checked" time) if npm is unreachable.
 const packageSnapshotSchema = new mongoose.Schema(
   {
-    name: { type: String, required: true },
+    name: { type: String, required: true }, // package id, see utils/packageId.js
+    ecosystem: { type: String, default: 'npm' },
+    label: String,
     found: { type: Boolean, default: true },
     version: String,
     description: String,
     publishedAt: Date,
     weeklyDownloads: Number,
     advisoryCount: Number, // known security advisories affecting this version
+    supportedUntil: Date, // end of support, for endoflife.date products
     deprecated: String,
     license: String,
     homepage: String,
@@ -49,6 +52,11 @@ const topicSchema = new mongoose.Schema(
     keywords: { type: [{ type: String, trim: true }], default: [] },
     // Official documentation sites. AI research is restricted to these.
     docsDomains: { type: [{ type: String, trim: true, lowercase: true }], default: [] },
+    // Where to start in the official docs.
+    docsUrl: { type: String, trim: true, default: '' },
+    // How related links are found (see services/discovery.js).
+    devtoTags: { type: [{ type: String, trim: true, lowercase: true }], default: [] },
+    discoveredAt: Date,
     live: {
       checkedAt: Date,
       packages: { type: [packageSnapshotSchema], default: [] },

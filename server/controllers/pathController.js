@@ -17,6 +17,16 @@ function present(path) {
   return obj;
 }
 
+// A path is outdated after a new major version. 0.x tools (React Native) never
+// reach 1.0 but break between minors, so two minors behind counts instead.
+function isOutdated(basedOn, current) {
+  const a = semver.coerce(basedOn);
+  const b = semver.coerce(current);
+  if (!a || !b) return false;
+  if (a.major === 0 && b.major === 0) return b.minor - a.minor >= 2;
+  return b.major > a.major;
+}
+
 // What learners see: the published path with only verified sources, plus
 // whether a newer major version has come out since it was written.
 async function publicPath(topic) {
@@ -26,13 +36,12 @@ async function publicPath(topic) {
     .lean();
   if (!path) return null;
   const current = topic.live?.packages?.find((p) => p.name === topic.packages[0])?.version;
-  const currentMajor = semver.coerce(current)?.major;
   return {
     _id: path._id,
     intro: path.intro,
     assumedKnowledge: path.assumedKnowledge,
     basedOnVersion: path.basedOnVersion,
-    outdated: currentMajor != null && path.basedOnMajor != null && currentMajor > path.basedOnMajor,
+    outdated: isOutdated(path.basedOnVersion, current),
     currentVersion: current ?? null,
     reviewedBy: path.reviewedBy,
     reviewedAt: path.reviewedAt,
@@ -81,7 +90,30 @@ async function review(req, res, status) {
   res.json(present(path));
 }
 
+// Every draft across all topics, so they can be reviewed in one place.
+const listDrafts = async (req, res) => {
+  const drafts = await LearningPath.find({ status: 'draft' }).populate('topic', 'name slug category').lean();
+  res.json(drafts.filter((d) => d.topic).sort((a, b) => a.topic.name.localeCompare(b.topic.name)));
+};
+
+// Publishes every draft whose sources were all confirmed. Drafts with
+// warnings are left for a closer look.
+const publishDrafts = async (req, res) => {
+  const drafts = await LearningPath.find({ status: 'draft', 'warnings.0': { $exists: false } }).sort({ createdAt: -1 });
+  const done = new Set();
+  for (const path of drafts) {
+    if (done.has(String(path.topic))) continue; // newest draft per topic wins
+    done.add(String(path.topic));
+    await LearningPath.updateMany({ topic: path.topic, status: 'published' }, { status: 'archived' });
+    path.status = 'published';
+    path.reviewedBy = req.user.id;
+    path.reviewedAt = new Date();
+    await path.save();
+  }
+  res.json({ published: done.size });
+};
+
 const publish = (req, res) => review(req, res, 'published');
 const reject = (req, res) => review(req, res, 'rejected');
 
-module.exports = { publicPath, generate, listForTopic, publish, reject };
+module.exports = { publicPath, isOutdated, generate, listForTopic, listDrafts, publishDrafts, publish, reject };

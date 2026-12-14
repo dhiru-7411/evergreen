@@ -1,0 +1,87 @@
+{
+  "basedOnVersion": "1.68.0",
+  "intro": "A short route through the official Streamlit docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Python basics"
+  ],
+  "steps": [
+    {
+      "title": "Install it",
+      "goal": "Run the demo.",
+      "explanation": "Start an app from the command line.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.streamlit.io/get-started/installation",
+          "title": "Install Streamlit"
+        }
+      ]
+    },
+    {
+      "title": "Learn the basics",
+      "goal": "Show data and widgets.",
+      "explanation": "The script runs from top to bottom each time someone interacts with it.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.streamlit.io/get-started/fundamentals/main-concepts",
+          "title": "Basic concepts of Streamlit"
+        }
+      ]
+    },
+    {
+      "title": "Build a first app",
+      "goal": "Follow a full example.",
+      "explanation": "Load data, draw a chart and add a filter.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.streamlit.io/get-started/tutorials/create-an-app",
+          "title": "Create an app"
+        }
+      ]
+    },
+    {
+      "title": "Cache slow work",
+      "goal": "Keep it fast.",
+      "explanation": "Caching avoids repeating expensive steps.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.streamlit.io/develop/concepts/architecture/caching",
+          "title": "Caching overview"
+        }
+      ]
+    },
+    {
+      "title": "Remember values",
+      "goal": "Use session state.",
+      "explanation": "Session state keeps values between runs.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.streamlit.io/develop/concepts/architecture/session-state",
+          "title": "Add statefulness to apps"
+        }
+      ]
+    }
+  ]
+}

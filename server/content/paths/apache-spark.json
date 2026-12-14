@@ -1,0 +1,88 @@
+{
+  "basedOnVersion": "4.3.0",
+  "intro": "A short route through the official Apache Spark docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Python basics",
+    "Basic SQL"
+  ],
+  "steps": [
+    {
+      "title": "Try it out",
+      "goal": "Run Spark locally.",
+      "explanation": "The quick start uses an interactive shell.",
+      "prerequisites": [],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://spark.apache.org/docs/latest/quick-start.html",
+          "title": "Quick Start"
+        }
+      ]
+    },
+    {
+      "title": "Use DataFrames and SQL",
+      "goal": "Query structured data.",
+      "explanation": "The same query can be written in Python or SQL.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 4,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://spark.apache.org/docs/latest/sql-getting-started.html",
+          "title": "Getting Started"
+        }
+      ]
+    },
+    {
+      "title": "Read and write data",
+      "goal": "Connect to sources.",
+      "explanation": "Spark reads Parquet, JSON, CSV and databases.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://spark.apache.org/docs/latest/sql-data-sources.html",
+          "title": "Data Sources"
+        }
+      ]
+    },
+    {
+      "title": "Understand clusters",
+      "goal": "Know where code runs.",
+      "explanation": "A driver plans the work and executors do it.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://spark.apache.org/docs/latest/cluster-overview.html",
+          "title": "Cluster Mode Overview"
+        }
+      ]
+    },
+    {
+      "title": "Tune performance",
+      "goal": "Make jobs faster.",
+      "explanation": "Learn about caching, joins and partitions.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://spark.apache.org/docs/latest/sql-performance-tuning.html",
+          "title": "Performance Tuning"
+        }
+      ]
+    }
+  ]
+}

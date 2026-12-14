@@ -1,0 +1,403 @@
+@ Python | languages | eol:python | https://docs.python.org/3/ | docs.python.org | python | Python 3
+~ A readable language used for scripting, web apps, data and machine learning.
++ eol:ruby | Pick this for a similar feel with a focus on web apps.
++ eol:go | Pick this for fast, simple services.
+k Using a computer terminal helps
+> Start with the interpreter | Run your first code | Type expressions and see results straight away, then write simple programs. | 2 | https://docs.python.org/3/tutorial/introduction.html
+> Control the flow | Use conditions, loops and functions | Learn if, for and how to define your own functions. | 3 | https://docs.python.org/3/tutorial/controlflow.html
+> Use data structures | Store collections | Lists, dictionaries, sets and tuples cover most everyday needs. | 3 | https://docs.python.org/3/tutorial/datastructures.html
+> Read and write files | Work with real data | Open files safely and save structured data as JSON. | 2 | https://docs.python.org/3/tutorial/inputoutput.html
+> Handle errors | Keep programs from crashing | Catch exceptions you expect, and let the others show you what went wrong. | 2 | https://docs.python.org/3/tutorial/errors.html
+> Install packages | Use other people's code | Virtual environments keep each project's packages apart. | 1 | https://docs.python.org/3/tutorial/venv.html
+
+@ Java | languages | eol:oracle-jdk | https://dev.java/learn/ | dev.java, docs.oracle.com | java | JDK
+~ A long-established language for large back-end systems and Android.
++ eol:kotlin | Pick this for shorter code that runs on the same platform.
++ eol:dotnet | Pick this for a similar language in Microsoft's ecosystem.
+k No programming experience needed
+> Run your first program | Install the JDK and compile code | Write a class, compile it and run it. | 1 | https://dev.java/learn/getting-started/
+> Learn the language basics | Use variables and control flow | Cover types, operators and loops. | 4 | https://dev.java/learn/language-basics/
+> Work with classes and objects | Model real things | Classes combine data with the methods that use it. | 4 | https://dev.java/learn/classes-objects/
+> Use collections | Store groups of objects | Lists, sets and maps are in almost every program. | 3 | https://dev.java/learn/api/collections-framework/
+> Process data with streams | Filter and transform collections | Streams describe what to do with data, step by step. | 3 | https://dev.java/learn/api/streams/
+> Handle exceptions | Deal with failure | Learn how to catch, throw and declare errors. | 2 | https://dev.java/learn/exceptions/
+
+@ Go | languages | eol:go | https://go.dev/doc/ | go.dev | go | Golang
+~ A simple, fast language for servers, command-line tools and cloud software.
++ eol:rust | Pick this for maximum speed and memory safety.
++ eol:python | Pick this for quick scripts and data work.
+k Basic programming in any language
+> Write your first module | Run Go code | Create a module, write a program and call a package. | 1 | https://go.dev/doc/tutorial/getting-started
+> Create your own module | Share functions between packages | Learn how packages, tests and errors fit together. | 2 | https://go.dev/doc/tutorial/create-module
+> Learn idiomatic Go | Write code others recognise | Effective Go explains the conventions behind the language. | 4 | https://go.dev/doc/effective_go
+> Build a web API | Serve JSON | Create a small REST service. | 3 | https://go.dev/doc/tutorial/web-service-gin
+> Use a database | Read and write records | The standard library includes a database interface. | 2 | https://go.dev/doc/tutorial/database-access
+> Write generic code | Avoid duplicate functions | Type parameters let one function work with several types. | 2 | https://go.dev/doc/tutorial/generics
+
+@ Rust | languages | eol:rust | https://doc.rust-lang.org/book/ | doc.rust-lang.org, rust-lang.org | rust | Rustlang
+~ A fast language that prevents whole classes of memory bugs.
++ eol:go | Pick this for a simpler language that's quicker to learn.
+k Programming experience in another language
+> Install Rust | Use cargo | Cargo creates, builds and tests projects. | 1 | https://doc.rust-lang.org/book/ch01-00-getting-started.html
+> Build a guessing game | See the language in action | A small project introduces variables, input and loops. | 2 | https://doc.rust-lang.org/book/ch02-00-guessing-game-tutorial.html
+> Understand ownership | Learn Rust's key idea | Ownership rules let Rust manage memory safely without a garbage collector. | 4 | https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html
+> Model data with enums | Handle every case | Pattern matching makes sure you haven't missed one. | 2 | https://doc.rust-lang.org/book/ch06-00-enums.html
+> Handle errors | Recover or stop | Result makes failure part of a function's type. | 2 | https://doc.rust-lang.org/book/ch09-00-error-handling.html
+> Use generics and traits | Write reusable code | Traits describe shared behaviour. | 4 | https://doc.rust-lang.org/book/ch10-00-generics.html
+
+@ C# | languages | eol:dotnet | https://learn.microsoft.com/en-us/dotnet/csharp/ | learn.microsoft.com | csharp, dotnet | .NET, dotnet
+~ Microsoft's language and platform for web, desktop, cloud and games.
++ eol:oracle-jdk | Pick this for a similar language with a wider open ecosystem.
++ eol:kotlin | Pick this for a modern language on the Java platform.
+k No programming experience needed
+> Take a tour | Understand what C# looks like | See the main features and a first program. | 1 | https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/
+> Learn the type system | Use values, classes and records | Types describe what data can hold and do. | 3 | https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/
+> Write object-oriented code | Organise larger programs | Classes, inheritance and interfaces help structure an app. | 3 | https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/classes
+> Query data with LINQ | Filter and sort in code | LINQ gives one way to query lists, databases and more. | 3 | https://learn.microsoft.com/en-us/dotnet/csharp/linq/
+> Write async code | Stay responsive | async and await let a program continue while it waits. | 3 | https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/
+> Build a web API | Serve data over HTTP | Minimal APIs need only a few lines. | 3 | https://learn.microsoft.com/en-us/aspnet/core/tutorials/min-web-api
+
+@ PHP | languages | eol:php | https://www.php.net/manual/en/ | php.net | php | -
+~ A server language that powers a large share of the web.
++ eol:nodejs | Pick this to use JavaScript on the server.
++ eol:python | Pick this for a general-purpose language beyond the web.
+k HTML basics
+> Write your first page | Mix PHP with HTML | PHP runs on the server and sends HTML to the browser. | 1 | https://www.php.net/manual/en/tutorial.php
+> Learn the types | Store values | Cover strings, arrays and type declarations. | 3 | https://www.php.net/manual/en/language.types.php
+> Write functions | Reuse code | Learn arguments, return types and arrow functions. | 2 | https://www.php.net/manual/en/language.functions.php
+> Use classes | Structure an app | Objects are the basis of modern PHP frameworks. | 3 | https://www.php.net/manual/en/language.oop5.php
+> Query a database safely | Prevent SQL injection | Prepared statements keep input separate from the query. | 2 | https://www.php.net/manual/en/pdo.prepared-statements.php
+
+@ Kotlin | languages | eol:kotlin | https://kotlinlang.org/docs/home.html | kotlinlang.org | kotlin | -
+~ A concise, modern language for Android and Java platforms.
++ eol:oracle-jdk | Pick this for the larger and older ecosystem.
+k Basic programming in any language
+> Tour the basics | Learn variables and functions | The official tour teaches the core language in the browser. | 3 | https://kotlinlang.org/docs/kotlin-tour-welcome.html
+> Avoid null errors | Use null safety | Kotlin's types show which values may be missing. | 2 | https://kotlinlang.org/docs/null-safety.html
+> Work with classes | Model data | Data classes save a lot of repeated code. | 2 | https://kotlinlang.org/docs/classes.html
+> Transform collections | Filter and group data | Built-in operations replace most loops. | 2 | https://kotlinlang.org/docs/collections-overview.html
+> Write async code with coroutines | Run work at the same time | Coroutines make asynchronous code read like ordinary code. | 4 | https://kotlinlang.org/docs/coroutines-guide.html
+
+@ Git | tooling | eol:git | https://git-scm.com/docs | git-scm.com | git | -
+~ Track every change to your code and work with others safely.
+k Using a terminal
+> Understand version control | Know what Git stores | Git saves snapshots of a project, so you can go back to any of them. | 1 | https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
+> Record changes | Make commits | Choose what to include, then save it with a message. | 2 | https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository
+> Branch and merge | Work on things separately | Branches keep unfinished work away from the main version. | 3 | https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging
+> Share with remotes | Push and pull | Remotes such as GitHub hold a shared copy. | 2 | https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes
+> Undo mistakes | Recover safely | Learn which commands are safe and which can lose work. | 2 | https://git-scm.com/book/en/v2/Git-Basics-Undoing-Things
+> Rebase | Tidy up history | Rebasing replays your commits on top of others. Avoid it on shared branches. | 2 | https://git-scm.com/book/en/v2/Git-Branching-Rebasing
+
+@ ESLint | tooling | eslint | https://eslint.org/docs/latest/ | eslint.org | eslint, javascript | -
+~ Finds problems and enforces a consistent style in JavaScript code.
++ @biomejs/biome | Pick this for one fast tool that also formats.
++ oxlint | Pick this for speed on very large codebases.
+k JavaScript basics
+> Set it up | Lint your first file | The setup command creates a configuration for your project. | 1 | https://eslint.org/docs/latest/use/getting-started
+> Configure it | Choose files and settings | One config file lists rules, plugins and ignored files. | 2 | https://eslint.org/docs/latest/use/configure/configuration-files
+> Choose rules | Decide what matters | Set each rule to off, warn or error. | 1 | https://eslint.org/docs/latest/use/configure/rules
+> Add plugins | Cover frameworks and TypeScript | Plugins add rules for specific tools. | 1 | https://eslint.org/docs/latest/use/configure/plugins
+> Run it everywhere | Fix problems automatically | Use the command line locally and in automated checks. | 1 | https://eslint.org/docs/latest/use/command-line-interface
+
+@ Playwright | testing | @playwright/test | https://playwright.dev/docs/intro | playwright.dev | playwright, testing | -
+~ Test your site in real browsers, the way a visitor would use it.
++ cypress | Pick this for an interactive runner that shows each step.
++ vitest | Pick this for testing functions and components.
+k JavaScript or TypeScript basics
+> Install and run | Run the example tests | Setup downloads the browsers and creates a sample test. | 1 | https://playwright.dev/docs/intro
+> Write tests | Click, type and check | Tests perform actions and then check the result. | 2 | https://playwright.dev/docs/writing-tests
+> Find elements reliably | Avoid tests that break easily | Locators find elements by role or text, as a person would. | 2 | https://playwright.dev/docs/locators
+> Debug failures | See what went wrong | Traces record every step of a test. | 2 | https://playwright.dev/docs/trace-viewer-intro
+> Reuse login | Keep tests fast | Save a signed-in session and reuse it. | 2 | https://playwright.dev/docs/auth
+> Run in CI | Test every change | Run the tests automatically when code is pushed. | 1 | https://playwright.dev/docs/ci-intro
+
+@ Jest | testing | jest | https://jestjs.io/docs/getting-started | jestjs.io | jest, testing | -
+~ A popular JavaScript test runner that works with little setup.
++ vitest | Pick this for new projects, especially with Vite.
++ mocha | Pick this if you want to choose your own assertion library.
+k JavaScript basics
+> Write a first test | Install and run Jest | Jest finds test files and reports the results. | 1 | https://jestjs.io/docs/getting-started
+> Use matchers | Check values | Matchers test equality, errors, arrays and more. | 1 | https://jestjs.io/docs/using-matchers
+> Test async code | Wait for promises | Return or await a promise so Jest knows when the test ends. | 1 | https://jestjs.io/docs/asynchronous
+> Set up and tear down | Share preparation | Run code before and after tests. | 1 | https://jestjs.io/docs/setup-teardown
+> Mock functions | Isolate what you test | Mocks replace real dependencies and record how they were called. | 2 | https://jestjs.io/docs/mock-functions
+
+@ Cypress | testing | cypress | https://docs.cypress.io/app/get-started/why-cypress | docs.cypress.io | cypress, testing | -
+~ End-to-end testing with an interactive runner that shows every step.
++ @playwright/test | Pick this for more browsers and faster parallel runs.
+k JavaScript basics
+> Install Cypress | Open the app | Cypress guides you through the setup the first time you open it. | 1 | https://docs.cypress.io/app/get-started/install-cypress
+> Write a first test | Visit a page and check it | Tests chain commands that read like instructions. | 2 | https://docs.cypress.io/app/end-to-end-testing/writing-your-first-end-to-end-test
+> Understand how commands run | Avoid common confusion | Commands are queued and retried rather than run at once. | 2 | https://docs.cypress.io/app/core-concepts/introduction-to-cypress
+> Control the network | Test without a real server | Intercept requests and return your own data. | 2 | https://docs.cypress.io/app/guides/network-requests
+> Follow best practices | Keep tests stable | Learn how to pick elements and keep tests independent. | 1 | https://docs.cypress.io/app/core-concepts/best-practices
+
+@ pytest | testing | pypi:pytest | https://docs.pytest.org/en/stable/ | docs.pytest.org | pytest, python | -
+~ Write simple, readable tests for Python code.
+k Python basics
+> Write a first test | Run pytest | A test is a function with a plain assert. | 1 | https://docs.pytest.org/en/stable/getting-started.html
+> Use assertions | Understand failures | pytest shows the values that made an assert fail. | 1 | https://docs.pytest.org/en/stable/how-to/assert.html
+> Share setup with fixtures | Avoid repeating code | Fixtures provide tests with the data or objects they need. | 2 | https://docs.pytest.org/en/stable/how-to/fixtures.html
+> Run one test with many inputs | Cover more cases | Parametrizing repeats a test for each set of values. | 1 | https://docs.pytest.org/en/stable/how-to/parametrize.html
+> Replace parts with monkeypatch | Isolate what you test | Temporarily change functions or environment variables. | 2 | https://docs.pytest.org/en/stable/how-to/monkeypatch.html
+
+@ Expo | mobile | expo | https://docs.expo.dev/ | docs.expo.dev | expo, reactnative | -
+~ The recommended toolkit for building and shipping React Native apps.
++ @capacitor/core | Pick this to turn an existing web app into a mobile app.
+k React basics
+> Create an app | Run it on your phone | Create a project and open it on a device or simulator. | 1 | https://docs.expo.dev/get-started/create-a-project/
+> Build the tutorial app | See a complete example | The official tutorial builds a small app from start to finish. | 4 | https://docs.expo.dev/tutorial/introduction/
+> Add navigation | Use file-based routes | Expo Router turns files into screens. | 3 | https://docs.expo.dev/router/introduction/
+> Make a development build | Use native libraries | A development build is your own version of the app for testing. | 2 | https://docs.expo.dev/develop/development-builds/introduction/
+> Build for the stores | Create release files | EAS Build makes the files that the app stores need. | 2 | https://docs.expo.dev/build/introduction/
+
+@ Capacitor | mobile | @capacitor/core | https://capacitorjs.com/docs | capacitorjs.com | capacitor, ionic | -
+~ Turn a web app into an iOS and Android app.
++ expo | Pick this for a native interface built with React.
+k A working web app
+> Add it to a web app | Create native projects | Capacitor wraps your built web app in native iOS and Android projects. | 2 | https://capacitorjs.com/docs/getting-started
+> Learn the workflow | Build, sync and run | After each web build, copy it into the native projects. | 1 | https://capacitorjs.com/docs/basics/workflow
+> Use device features | Reach the camera and more | Official plugins give JavaScript access to native features. | 2 | https://capacitorjs.com/docs/apis
+> Run on iOS | Open it in Xcode | Configure and test the iOS project. | 2 | https://capacitorjs.com/docs/ios
+> Run on Android | Open it in Android Studio | Configure and test the Android project. | 2 | https://capacitorjs.com/docs/android
+
+@ Data analytics | data | pypi:pandas, pypi:numpy, pypi:matplotlib, pypi:jupyterlab | https://pandas.pydata.org/docs/getting_started/index.html | pandas.pydata.org, docs.python.org, numpy.org, matplotlib.org, jupyter.org, jupyterlab.readthedocs.io, postgresql.org | datascience, dataanalysis | data analysis, data analyst, pandas
+~ Turn raw data into answers with Python, SQL and charts. Start here if you want to become a data analyst.
++ pypi:polars | Pick this instead of pandas for very large files and more speed.
++ pypi:duckdb | Pick this to analyse files directly with SQL.
+k No programming experience needed
+k Comfort with spreadsheets helps
+> Learn basic Python | Read and write simple programs | You need variables, lists, dictionaries and functions before working with data tools. | 8 | https://docs.python.org/3/tutorial/introduction.html
+> Work in notebooks | Run code next to your notes | JupyterLab lets you mix code, results and explanations, which suits exploring data. | 2 | https://jupyterlab.readthedocs.io/en/stable/getting_started/overview.html
+> Load data with pandas | Open a CSV and look around | pandas reads files into a table called a DataFrame that you can inspect and filter. | 4 | https://pandas.pydata.org/docs/getting_started/intro_tutorials/02_read_write.html
+> Clean messy data | Deal with missing values | Real data has gaps. Decide whether to fill them, drop them or leave them. | 4 | https://pandas.pydata.org/docs/user_guide/missing_data.html
+> Summarise with groups | Answer questions per category | Split the data into groups and calculate totals or averages for each. | 4 | https://pandas.pydata.org/docs/user_guide/groupby.html
+> Combine tables | Join data from several files | Merge tables on a shared column, much like a lookup in a spreadsheet. | 3 | https://pandas.pydata.org/docs/user_guide/merging.html
+> Query databases with SQL | Get data from where companies keep it | Most business data lives in databases. Learn to select, filter, join and group. | 8 | https://www.postgresql.org/docs/current/tutorial-sql.html
+> Visualise your findings | Show the answer in a chart | Learn the parts of a figure, then pick the chart that fits the question. | 4 | https://matplotlib.org/stable/users/explain/quick_start.html
+
+@ pandas | data | pypi:pandas | https://pandas.pydata.org/docs/ | pandas.pydata.org | pandas, datascience | -
+~ The standard Python library for working with tables of data.
++ pypi:polars | Pick this for speed and larger datasets.
++ pypi:duckdb | Pick this if you prefer SQL.
+k Python basics
+> Meet the DataFrame | Create and inspect a table | A DataFrame holds rows and named columns. | 1 | https://pandas.pydata.org/docs/getting_started/intro_tutorials/01_table_oriented.html
+> Select rows and columns | Filter data | Choose columns by name and rows by condition. | 2 | https://pandas.pydata.org/docs/getting_started/intro_tutorials/03_subset_data.html
+> Create new columns | Calculate from existing data | Operations apply to a whole column at once, so loops are rarely needed. | 2 | https://pandas.pydata.org/docs/getting_started/intro_tutorials/05_add_columns.html
+> Summarise | Use group by | Split, calculate and combine results per group. | 3 | https://pandas.pydata.org/docs/user_guide/groupby.html
+> Reshape tables | Pivot and melt | Switch between wide and long layouts. | 3 | https://pandas.pydata.org/docs/user_guide/reshaping.html
+> Work with dates | Analyse data over time | Resample, shift and group by time periods. | 3 | https://pandas.pydata.org/docs/user_guide/timeseries.html
+
+@ NumPy | data | pypi:numpy | https://numpy.org/doc/stable/ | numpy.org | numpy, python | -
+~ Fast number crunching on arrays, and the base of Python's data tools.
++ pypi:torch | Pick this for arrays on a graphics card and machine learning.
+k Python basics
+> Create arrays | Understand shape and type | An array holds values of one type in any number of dimensions. | 2 | https://numpy.org/doc/stable/user/absolute_beginners.html
+> Index and slice | Pick out values | Select single values, ranges or values that match a condition. | 2 | https://numpy.org/doc/stable/user/basics.indexing.html
+> Calculate without loops | Use broadcasting | NumPy stretches smaller arrays to match larger ones. | 2 | https://numpy.org/doc/stable/user/basics.broadcasting.html
+> Avoid copy mistakes | Know views from copies | Some operations share memory, so changing one array changes another. | 1 | https://numpy.org/doc/stable/user/basics.copies.html
+> Generate random numbers | Create repeatable samples | A seeded generator gives the same numbers each time. | 1 | https://numpy.org/doc/stable/reference/random/index.html
+
+@ Matplotlib | data | pypi:matplotlib | https://matplotlib.org/stable/ | matplotlib.org | matplotlib, python | -
+~ Python's most widely used library for creating charts.
++ pypi:seaborn | Pick this for attractive statistical charts with less code.
++ pypi:plotly | Pick this for interactive charts.
+k Python basics
+> Draw a first chart | Learn figures and axes | A figure holds one or more axes, and each axes is a chart. | 2 | https://matplotlib.org/stable/users/explain/quick_start.html
+> Choose a chart type | See what's possible | Browse the standard plot types with examples. | 1 | https://matplotlib.org/stable/plot_types/index.html
+> Arrange several charts | Build a layout | Place charts together in one figure. | 2 | https://matplotlib.org/stable/users/explain/axes/arranging_axes.html
+> Style your charts | Make them consistent | Style sheets change colours, fonts and lines for every chart. | 1 | https://matplotlib.org/stable/users/explain/customizing.html
+> Choose colours | Show values honestly | The right colour map makes patterns clear and readable for everyone. | 1 | https://matplotlib.org/stable/users/explain/colors/colormaps.html
+
+@ JupyterLab | data | pypi:jupyterlab | https://jupyterlab.readthedocs.io/en/stable/ | jupyterlab.readthedocs.io, jupyter.org | jupyter, python | Jupyter, notebook
+~ Write code, see results and take notes in one document.
++ pypi:marimo | Pick this for notebooks that update themselves and are stored as plain Python.
+k Python basics
+> Install it | Open JupyterLab | Install and start it from a terminal. | 1 | https://jupyterlab.readthedocs.io/en/stable/getting_started/installation.html
+> Find your way around | Use the interface | Learn the file browser, tabs and menus. | 1 | https://jupyterlab.readthedocs.io/en/stable/user/interface.html
+> Work in notebooks | Run and arrange cells | Cells hold code or text, and run in any order you choose. | 1 | https://jupyterlab.readthedocs.io/en/stable/user/notebook.html
+> Export your work | Share the results | Turn a notebook into HTML, PDF or other formats. | 1 | https://jupyterlab.readthedocs.io/en/stable/user/export.html
+> Add extensions | Customise it | Extensions add themes, tools and languages. | 1 | https://jupyterlab.readthedocs.io/en/stable/user/extensions.html
+
+@ Polars | data | pypi:polars | https://docs.pola.rs/ | docs.pola.rs | polars, python | -
+~ A very fast DataFrame library for large datasets.
++ pypi:pandas | Pick this for the most tutorials and compatible tools.
++ pypi:duckdb | Pick this if you prefer SQL.
+k Python basics
+> Get started | Read and filter data | See the main operations on a small example. | 1 | https://docs.pola.rs/user-guide/getting-started/
+> Think in expressions | Combine operations | Expressions describe calculations that Polars can run in parallel. | 2 | https://docs.pola.rs/user-guide/concepts/expressions-and-contexts/
+> Use the lazy API | Let Polars optimise | A lazy query is planned as a whole before it runs. | 2 | https://docs.pola.rs/user-guide/concepts/lazy-api/
+> Aggregate | Summarise by group | Group rows and calculate several results at once. | 2 | https://docs.pola.rs/user-guide/expressions/aggregation/
+> Join tables | Combine datasets | Match rows between tables. | 2 | https://docs.pola.rs/user-guide/transformations/joins/
+
+@ DuckDB | data | pypi:duckdb | https://duckdb.org/docs/current/ | duckdb.org | duckdb, sql | -
+~ Analyse files and large tables with SQL, right on your computer.
++ eol:sqlite | Pick this for storing an app's data.
++ pypi:polars | Pick this if you prefer Python code to SQL.
+k Basic SQL
+> Learn its SQL | Create and query tables | The introduction covers the statements you need to start. | 2 | https://duckdb.org/docs/current/sql/introduction
+> Query a CSV directly | Skip the import step | DuckDB detects the columns and types for you. | 1 | https://duckdb.org/docs/current/data/csv/overview
+> Use Parquet files | Work with big data | Parquet stores columns together, so queries read only what they need. | 1 | https://duckdb.org/docs/current/data/parquet/overview
+> Use it from Python | Mix SQL and DataFrames | Query DataFrames with SQL and get DataFrames back. | 2 | https://duckdb.org/docs/current/clients/python/overview
+> Compare rows with window functions | Rank and running totals | Window functions calculate across related rows. | 3 | https://duckdb.org/docs/current/sql/functions/window_functions
+
+@ Apache Spark | data | pypi:pyspark | https://spark.apache.org/docs/latest/ | spark.apache.org | spark, dataengineering | PySpark, Spark
+~ Process data too large for one computer.
++ pypi:dask | Pick this to scale existing pandas code.
++ pypi:duckdb | Pick this when the data fits on one machine.
+k Python basics
+k Basic SQL
+> Try it out | Run Spark locally | The quick start uses an interactive shell. | 2 | https://spark.apache.org/docs/latest/quick-start.html
+> Use DataFrames and SQL | Query structured data | The same query can be written in Python or SQL. | 4 | https://spark.apache.org/docs/latest/sql-getting-started.html
+> Read and write data | Connect to sources | Spark reads Parquet, JSON, CSV and databases. | 2 | https://spark.apache.org/docs/latest/sql-data-sources.html
+> Understand clusters | Know where code runs | A driver plans the work and executors do it. | 2 | https://spark.apache.org/docs/latest/cluster-overview.html
+> Tune performance | Make jobs faster | Learn about caching, joins and partitions. | 3 | https://spark.apache.org/docs/latest/sql-performance-tuning.html
+
+@ Streamlit | data | pypi:streamlit | https://docs.streamlit.io/ | docs.streamlit.io | streamlit, python | -
+~ Turn a Python script into a shareable data app.
++ pypi:dash | Pick this for more control over layout and behaviour.
++ pypi:gradio | Pick this for quick demos of machine learning models.
+k Python basics
+> Install it | Run the demo | Start an app from the command line. | 1 | https://docs.streamlit.io/get-started/installation
+> Learn the basics | Show data and widgets | The script runs from top to bottom each time someone interacts with it. | 2 | https://docs.streamlit.io/get-started/fundamentals/main-concepts
+> Build a first app | Follow a full example | Load data, draw a chart and add a filter. | 2 | https://docs.streamlit.io/get-started/tutorials/create-an-app
+> Cache slow work | Keep it fast | Caching avoids repeating expensive steps. | 1 | https://docs.streamlit.io/develop/concepts/architecture/caching
+> Remember values | Use session state | Session state keeps values between runs. | 1 | https://docs.streamlit.io/develop/concepts/architecture/session-state
+
+@ scikit-learn | ml | pypi:scikit-learn | https://scikit-learn.org/stable/ | scikit-learn.org | machinelearning, scikitlearn | sklearn
+~ The best starting point for machine learning in Python.
++ pypi:xgboost | Pick this for top results on tables of data.
++ pypi:torch | Pick this for deep learning.
+k Python and NumPy basics
+k School-level statistics
+> Train a first model | Fit and predict | Every model uses the same few methods. | 2 | https://scikit-learn.org/stable/getting_started.html
+> Prepare your data | Scale and encode features | Most models need numbers on similar scales. | 3 | https://scikit-learn.org/stable/modules/preprocessing.html
+> Test fairly | Use cross-validation | Judge a model on data it hasn't seen. | 2 | https://scikit-learn.org/stable/modules/cross_validation.html
+> Measure results | Pick the right metric | Accuracy alone can mislead, especially when one class is rare. | 2 | https://scikit-learn.org/stable/modules/model_evaluation.html
+> Build pipelines | Combine the steps | Pipelines keep preparation and model together, and help prevent data leaks. | 2 | https://scikit-learn.org/stable/modules/compose.html
+> Tune settings | Find better parameters | Search through combinations automatically. | 2 | https://scikit-learn.org/stable/modules/grid_search.html
+
+@ PyTorch | ml | pypi:torch | https://docs.pytorch.org/tutorials/ | pytorch.org, docs.pytorch.org | pytorch, machinelearning | -
+~ A flexible deep learning library used widely in research and industry.
++ pypi:tensorflow | Pick this for its deployment tools and existing projects.
++ pypi:jax | Pick this for high-performance numerical research.
+k Python and NumPy basics
+k Basic machine learning ideas
+> Learn tensors | Work with the core data type | Tensors are arrays that can run on a graphics card. | 1 | https://docs.pytorch.org/tutorials/beginner/basics/tensorqs_tutorial.html
+> Load data | Feed a model in batches | Datasets hold samples, and data loaders serve them in batches. | 2 | https://docs.pytorch.org/tutorials/beginner/basics/data_tutorial.html
+> Build a network | Define layers | A model is a class made of layers. | 2 | https://docs.pytorch.org/tutorials/beginner/basics/buildmodel_tutorial.html
+> Understand gradients | See how learning works | Autograd calculates how each weight affects the error. | 2 | https://docs.pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html
+> Train it | Write a training loop | Predict, measure the error, adjust and repeat. | 3 | https://docs.pytorch.org/tutorials/beginner/basics/optimization_tutorial.html
+> Save and load | Reuse a trained model | Store the weights and load them later. | 1 | https://docs.pytorch.org/tutorials/beginner/basics/saveloadrun_tutorial.html
+
+@ TensorFlow | ml | pypi:tensorflow, pypi:keras | https://www.tensorflow.org/learn | tensorflow.org, keras.io | tensorflow, machinelearning | Keras
+~ Google's machine learning platform, with Keras as its simple interface.
++ pypi:torch | Pick this for most current research and examples.
++ pypi:scikit-learn | Pick this for simpler models on tables of data.
+k Python and NumPy basics
+> Train a first model | Recognise handwritten digits | A short example shows the whole process. | 1 | https://www.tensorflow.org/tutorials/quickstart/beginner
+> Classify images | Build a network | Prepare images, train a model and check its predictions. | 2 | https://www.tensorflow.org/tutorials/keras/classification
+> Avoid overfitting | Do well on new data | A model that memorises its training data performs badly elsewhere. | 2 | https://www.tensorflow.org/tutorials/keras/overfit_and_underfit
+> Load data efficiently | Build input pipelines | tf.data reads and prepares data while the model trains. | 2 | https://www.tensorflow.org/guide/data
+> Save models | Reuse and share | Save a trained model and load it again. | 1 | https://www.tensorflow.org/tutorials/keras/save_and_load
+
+@ Hugging Face Transformers | ml | pypi:transformers | https://huggingface.co/docs/transformers/index | huggingface.co | huggingface, machinelearning | Hugging Face, HuggingFace
+~ Download and use thousands of ready-trained AI models.
++ pypi:sentence-transformers | Pick this for search and text similarity.
+k Python basics
+k Basic machine learning ideas
+> Run a ready-made model | Try it in a few lines | Pipelines handle the details for common tasks. | 1 | https://huggingface.co/docs/transformers/quicktour
+> Use pipelines | Cover text, images and audio | Pick a task and a model, then pass in your data. | 2 | https://huggingface.co/docs/transformers/pipeline_tutorial
+> Generate text | Control the output | Settings change how creative or predictable the text is. | 2 | https://huggingface.co/docs/transformers/llm_tutorial
+> Fine-tune a model | Adapt it to your data | Start from a trained model and continue training on your examples. | 4 | https://huggingface.co/docs/transformers/training
+> Take the free course | Go deeper | The official course covers the ideas from the beginning. | 10 | https://huggingface.co/learn/llm-course/chapter1/1
+
+@ LangChain | ai | langchain, @langchain/core | https://docs.langchain.com/oss/javascript/langchain/overview | docs.langchain.com | langchain, ai | -
+~ Building blocks for AI apps that use tools and your own data.
++ ai | Pick this for a lighter toolkit focused on web apps.
++ llamaindex | Pick this if your app is mostly about searching documents.
+k JavaScript or Python
+k How to call an AI model
+> Understand the pieces | See what it offers | LangChain gives one interface to many models, plus agents and tools. | 1 | https://docs.langchain.com/oss/javascript/langchain/overview
+> Build a first agent | Follow the quick start | An agent lets a model decide which tools to use. | 2 | https://docs.langchain.com/oss/javascript/langchain/quickstart
+> Work with models | Switch providers | Call different providers in the same way. | 1 | https://docs.langchain.com/oss/javascript/langchain/models
+> Give it tools | Let the model act | A tool is a function with a description the model can read. | 2 | https://docs.langchain.com/oss/javascript/langchain/tools
+> Search your own data | Add retrieval | Find relevant text and give it to the model with the question. | 3 | https://docs.langchain.com/oss/javascript/langchain/retrieval
+
+@ Vercel AI SDK | ai | ai | https://ai-sdk.dev/docs/introduction | ai-sdk.dev | ai, vercel | AI SDK
+~ A TypeScript toolkit for adding AI chat and text generation to web apps.
++ langchain | Pick this for more ready-made agent parts.
++ @anthropic-ai/sdk | Pick this to use one provider directly.
+k TypeScript basics
+k React helps
+> Understand the toolkit | See what it covers | One part generates text and data, and another builds chat interfaces. | 1 | https://ai-sdk.dev/docs/introduction
+> Generate text | Call a model | The same function works with many providers. | 1 | https://ai-sdk.dev/docs/ai-sdk-core/generating-text
+> Get structured data | Receive typed objects | A schema makes the model's answer predictable. | 2 | https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data
+> Let it use tools | Connect your own functions | The model can ask your code for information. | 2 | https://ai-sdk.dev/docs/ai-sdk-core/tools-and-tool-calling
+> Build a chat page | Stream answers | A hook manages messages and shows text as it arrives. | 2 | https://ai-sdk.dev/docs/ai-sdk-ui/chatbot
+
+@ Model Context Protocol | ai | @modelcontextprotocol/sdk, pypi:mcp | https://modelcontextprotocol.io/docs/getting-started/intro | modelcontextprotocol.io | mcp, ai | MCP
+~ An open standard for connecting AI apps to tools and data.
+k JavaScript or Python basics
+> Understand the idea | Know what MCP solves | One standard replaces a custom connection for each tool. | 1 | https://modelcontextprotocol.io/docs/getting-started/intro
+> Learn the architecture | See hosts, clients and servers | The app connects to servers that offer tools and data. | 1 | https://modelcontextprotocol.io/docs/learn/architecture
+> Know what servers offer | Tools, resources and prompts | Each has a different purpose and level of control. | 1 | https://modelcontextprotocol.io/docs/learn/server-concepts
+> Build a server | Offer your own tool | Write a small server and connect it to an app. | 3 | https://modelcontextprotocol.io/docs/develop/build-server
+> Test it | Find problems | The Inspector lets you try a server without an AI app. | 1 | https://modelcontextprotocol.io/docs/tools/inspector
+
+@ Docker | devops | eol:docker-engine | https://docs.docker.com/get-started/ | docs.docker.com | docker | -
+~ Package an app with everything it needs so it runs the same everywhere.
++ eol:podman | Pick this for a similar tool that runs without a background service.
+k Using a terminal
+> Understand containers | Know what problem they solve | A container is an isolated process with its own files. | 1 | https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/
+> Understand images | Know what a container starts from | An image contains the files and settings for a container. | 1 | https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-an-image/
+> Write a Dockerfile | Package your own app | Each instruction adds a step to building the image. | 2 | https://docs.docker.com/get-started/docker-concepts/building-images/writing-a-dockerfile/
+> Keep data | Use volumes | Files inside a container disappear with it unless you store them in a volume. | 1 | https://docs.docker.com/get-started/docker-concepts/running-containers/persisting-container-data/
+> Run several containers | Use Compose | One file describes an app and its database together. | 2 | https://docs.docker.com/compose/gettingstarted/
+> Build better images | Make them small and safe | Follow the official practices for size, speed and security. | 2 | https://docs.docker.com/build/building/best-practices/
+
+@ Kubernetes | devops | eol:kubernetes | https://kubernetes.io/docs/home/ | kubernetes.io | kubernetes, devops | K8s
+~ Runs containers across many machines and keeps them healthy.
++ eol:nomad | Pick this for a simpler scheduler.
++ eol:docker-engine | Pick this alone if one server is enough.
+k Docker basics
+> Get the overview | Decide if you need it | Learn what Kubernetes does and what it leaves to you. | 1 | https://kubernetes.io/docs/concepts/overview/
+> Do the basics tutorial | Run an app on a cluster | Create a cluster, deploy an app and scale it. | 3 | https://kubernetes.io/docs/tutorials/kubernetes-basics/
+> Understand Pods | Learn the smallest unit | A Pod holds one or more containers that run together. | 1 | https://kubernetes.io/docs/concepts/workloads/pods/
+> Use Deployments | Update without downtime | A Deployment keeps the right number of Pods running. | 2 | https://kubernetes.io/docs/concepts/workloads/controllers/deployment/
+> Connect with Services | Give apps a stable address | Pods come and go, and a Service finds them. | 2 | https://kubernetes.io/docs/concepts/services-networking/service/
+> Manage settings | Keep configuration separate | ConfigMaps hold settings outside the image. | 1 | https://kubernetes.io/docs/concepts/configuration/configmap/
+
+@ Terraform | devops | eol:terraform | https://developer.hashicorp.com/terraform/docs | developer.hashicorp.com | terraform, devops | -
+~ Describe your servers and cloud services in files, then create them automatically.
++ eol:opentofu | Pick this for an open-source fork.
++ pypi:ansible-core | Pick this for configuring machines that already exist.
+k Using a terminal
+k Basic cloud ideas
+> Understand infrastructure as code | Know why it helps | Files can be reviewed, shared and repeated, unlike clicks in a console. | 1 | https://developer.hashicorp.com/terraform/intro
+> Learn the language | Read and write configuration | Blocks describe the things you want to exist. | 2 | https://developer.hashicorp.com/terraform/language
+> Define resources | Create real things | A resource block describes one piece of infrastructure. | 2 | https://developer.hashicorp.com/terraform/language/resources
+> Understand state | Know what Terraform remembers | State links your files to what really exists. | 2 | https://developer.hashicorp.com/terraform/language/state
+> Reuse with modules | Avoid copying | A module groups resources so you can use them again. | 2 | https://developer.hashicorp.com/terraform/language/modules
+
+@ Ansible | devops | pypi:ansible-core | https://docs.ansible.com/ansible/latest/getting_started/index.html | docs.ansible.com | ansible, devops | -
+~ Set up and manage many machines with simple files.
++ eol:terraform | Pick this for creating cloud infrastructure.
+k Using a terminal
+k Basic Linux
+> Get started | Run a first command | Ansible connects over SSH and needs nothing installed on the other machines. | 1 | https://docs.ansible.com/ansible/latest/getting_started/index.html
+> List your machines | Build an inventory | An inventory names and groups the machines you manage. | 1 | https://docs.ansible.com/ansible/latest/getting_started/get_started_inventory.html
+> Write a playbook | Automate several steps | A playbook lists the tasks to run on each group. | 2 | https://docs.ansible.com/ansible/latest/getting_started/get_started_playbook.html
+> Use variables | Adapt to each machine | Variables let one playbook work in different places. | 2 | https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_variables.html
+> Organise with roles | Reuse your work | Roles group tasks and files in a standard layout. | 2 | https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_reuse_roles.html
+
+@ Nginx | devops | eol:nginx | https://nginx.org/en/docs/ | nginx.org | nginx, devops | -
+~ A fast web server, also used to route and balance traffic.
++ eol:apache-http-server | Pick this for per-folder settings and older setups.
+k Using a terminal
+k HTTP basics
+> Learn the basics | Serve files | Start the server, read its configuration and serve static files. | 2 | https://nginx.org/en/docs/beginners_guide.html
+> Match requests | Understand server blocks | nginx picks a block by the address and name in the request. | 2 | https://nginx.org/en/docs/http/request_processing.html
+> Turn on HTTPS | Encrypt traffic | Add a certificate and choose safe settings. | 2 | https://nginx.org/en/docs/http/configuring_https_servers.html
+> Balance load | Spread traffic over servers | Send requests to several copies of an app. | 2 | https://nginx.org/en/docs/http/load_balancing.html
+> Control caching and compression | Speed up responses | The proxy module covers passing requests to an app, caching and timeouts. | 2 | https://nginx.org/en/docs/http/ngx_http_proxy_module.html

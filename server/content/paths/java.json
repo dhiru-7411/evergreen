@@ -1,0 +1,103 @@
+{
+  "basedOnVersion": "27.0.1.0.3",
+  "intro": "A short route through the official Java docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "No programming experience needed"
+  ],
+  "steps": [
+    {
+      "title": "Run your first program",
+      "goal": "Install the JDK and compile code.",
+      "explanation": "Write a class, compile it and run it.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://dev.java/learn/getting-started/",
+          "title": "Run your first program"
+        }
+      ]
+    },
+    {
+      "title": "Learn the language basics",
+      "goal": "Use variables and control flow.",
+      "explanation": "Cover types, operators and loops.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 4,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://dev.java/learn/language-basics/",
+          "title": "Learn the language basics"
+        }
+      ]
+    },
+    {
+      "title": "Work with classes and objects",
+      "goal": "Model real things.",
+      "explanation": "Classes combine data with the methods that use it.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 4,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://dev.java/learn/classes-objects/",
+          "title": "Work with classes and objects"
+        }
+      ]
+    },
+    {
+      "title": "Use collections",
+      "goal": "Store groups of objects.",
+      "explanation": "Lists, sets and maps are in almost every program.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://dev.java/learn/api/collections-framework/",
+          "title": "Use collections"
+        }
+      ]
+    },
+    {
+      "title": "Process data with streams",
+      "goal": "Filter and transform collections.",
+      "explanation": "Streams describe what to do with data, step by step.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://dev.java/learn/api/streams/",
+          "title": "Process data with streams"
+        }
+      ]
+    },
+    {
+      "title": "Handle exceptions",
+      "goal": "Deal with failure.",
+      "explanation": "Learn how to catch, throw and declare errors.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://dev.java/learn/exceptions/",
+          "title": "Handle exceptions"
+        }
+      ]
+    }
+  ]
+}

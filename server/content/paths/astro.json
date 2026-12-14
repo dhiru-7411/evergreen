@@ -1,0 +1,103 @@
+{
+  "basedOnVersion": "7.5.1",
+  "intro": "A short route through the official Astro docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "HTML, CSS and JavaScript"
+  ],
+  "steps": [
+    {
+      "title": "Create a site",
+      "goal": "Run Astro locally.",
+      "explanation": "The setup wizard creates a project with a page you can edit straight away.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.astro.build/en/install-and-setup/",
+          "title": "Install Astro"
+        }
+      ]
+    },
+    {
+      "title": "Write components",
+      "goal": "Build reusable parts.",
+      "explanation": "Astro components run on the server and produce HTML.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.astro.build/en/basics/astro-components/",
+          "title": "Components"
+        }
+      ]
+    },
+    {
+      "title": "Add pages and layouts",
+      "goal": "Share a common design.",
+      "explanation": "Files in the pages folder become routes, and layouts wrap them.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.astro.build/en/basics/astro-pages/",
+          "title": "Pages"
+        }
+      ]
+    },
+    {
+      "title": "Manage content",
+      "goal": "Organise Markdown safely.",
+      "explanation": "Content collections check that every entry has the right fields.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.astro.build/en/guides/content-collections/",
+          "title": "Content collections"
+        }
+      ]
+    },
+    {
+      "title": "Add interactivity with islands",
+      "goal": "Load JavaScript only where needed.",
+      "explanation": "Islands are interactive components in an otherwise static page.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.astro.build/en/concepts/islands/",
+          "title": "Islands architecture"
+        }
+      ]
+    },
+    {
+      "title": "Deploy",
+      "goal": "Publish the site.",
+      "explanation": "Build the site and host it almost anywhere.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://docs.astro.build/en/guides/deploy/",
+          "title": "Deploy your Astro Site"
+        }
+      ]
+    }
+  ]
+}

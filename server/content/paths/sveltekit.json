@@ -1,0 +1,103 @@
+{
+  "basedOnVersion": "3.5.3",
+  "intro": "A short route through the official SvelteKit docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Svelte basics"
+  ],
+  "steps": [
+    {
+      "title": "Create a project",
+      "goal": "Run a SvelteKit app.",
+      "explanation": "The CLI sets up routing, building and server rendering.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://svelte.dev/docs/kit/creating-a-project",
+          "title": "Creating a project"
+        }
+      ]
+    },
+    {
+      "title": "Add routes",
+      "goal": "Build pages and layouts.",
+      "explanation": "Folders define URLs, and special files define the page and its layout.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://svelte.dev/docs/kit/routing",
+          "title": "Routing"
+        }
+      ]
+    },
+    {
+      "title": "Load data",
+      "goal": "Fetch before rendering.",
+      "explanation": "Load functions supply data to a page on the server or in the browser.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://svelte.dev/docs/kit/load",
+          "title": "Loading data"
+        }
+      ]
+    },
+    {
+      "title": "Handle forms",
+      "goal": "Submit data without extra code.",
+      "explanation": "Form actions work even before JavaScript has loaded.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://svelte.dev/docs/kit/form-actions",
+          "title": "Form actions"
+        }
+      ]
+    },
+    {
+      "title": "Choose how pages render",
+      "goal": "Balance speed and freshness.",
+      "explanation": "Pages can be built ahead of time, rendered per request or rendered in the browser.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://svelte.dev/docs/kit/page-options",
+          "title": "Page options"
+        }
+      ]
+    },
+    {
+      "title": "Deploy with adapters",
+      "goal": "Run it on your host.",
+      "explanation": "Adapters prepare the app for a specific platform.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://svelte.dev/docs/kit/adapters",
+          "title": "Adapters"
+        }
+      ]
+    }
+  ]
+}

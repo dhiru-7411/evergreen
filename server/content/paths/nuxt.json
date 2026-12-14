@@ -1,0 +1,103 @@
+{
+  "basedOnVersion": "4.7.1",
+  "intro": "A short route through the official Nuxt docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Vue basics"
+  ],
+  "steps": [
+    {
+      "title": "Create a project",
+      "goal": "Run a Nuxt app.",
+      "explanation": "The starter sets up Vue, routing and server rendering together.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://nuxt.com/docs/getting-started/installation",
+          "title": "Installation"
+        }
+      ]
+    },
+    {
+      "title": "Add pages",
+      "goal": "Use file-based routing.",
+      "explanation": "Files in the pages folder become routes automatically.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://nuxt.com/docs/getting-started/routing",
+          "title": "Routing"
+        }
+      ]
+    },
+    {
+      "title": "Fetch data",
+      "goal": "Load data on the server.",
+      "explanation": "Nuxt's composables avoid fetching the same data twice.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 3,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://nuxt.com/docs/getting-started/data-fetching",
+          "title": "Data Fetching"
+        }
+      ]
+    },
+    {
+      "title": "Share state",
+      "goal": "Keep state across components.",
+      "explanation": "useState creates shared state that works with server rendering.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://nuxt.com/docs/getting-started/state-management",
+          "title": "State Management"
+        }
+      ]
+    },
+    {
+      "title": "Write server routes",
+      "goal": "Add an API to your app.",
+      "explanation": "Nuxt includes a server, so you can write endpoints in the same project.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://nuxt.com/docs/getting-started/server",
+          "title": "Server"
+        }
+      ]
+    },
+    {
+      "title": "Deploy",
+      "goal": "Put it online.",
+      "explanation": "The same app can run on a Node.js server, as static files or on serverless hosts.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://nuxt.com/docs/getting-started/deployment",
+          "title": "Deployment"
+        }
+      ]
+    }
+  ]
+}

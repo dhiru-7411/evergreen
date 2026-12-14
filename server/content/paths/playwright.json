@@ -1,0 +1,103 @@
+{
+  "basedOnVersion": "1.66.0",
+  "intro": "A short route through the official Playwright docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "JavaScript or TypeScript basics"
+  ],
+  "steps": [
+    {
+      "title": "Install and run",
+      "goal": "Run the example tests.",
+      "explanation": "Setup downloads the browsers and creates a sample test.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://playwright.dev/docs/intro",
+          "title": "Installation"
+        }
+      ]
+    },
+    {
+      "title": "Write tests",
+      "goal": "Click, type and check.",
+      "explanation": "Tests perform actions and then check the result.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://playwright.dev/docs/writing-tests",
+          "title": "Writing tests"
+        }
+      ]
+    },
+    {
+      "title": "Find elements reliably",
+      "goal": "Avoid tests that break easily.",
+      "explanation": "Locators find elements by role or text, as a person would.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://playwright.dev/docs/locators",
+          "title": "Locators"
+        }
+      ]
+    },
+    {
+      "title": "Debug failures",
+      "goal": "See what went wrong.",
+      "explanation": "Traces record every step of a test.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://playwright.dev/docs/trace-viewer-intro",
+          "title": "Trace viewer"
+        }
+      ]
+    },
+    {
+      "title": "Reuse login",
+      "goal": "Keep tests fast.",
+      "explanation": "Save a signed-in session and reuse it.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://playwright.dev/docs/auth",
+          "title": "Authentication"
+        }
+      ]
+    },
+    {
+      "title": "Run in CI",
+      "goal": "Test every change.",
+      "explanation": "Run the tests automatically when code is pushed.",
+      "prerequisites": [
+        5
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://playwright.dev/docs/ci-intro",
+          "title": "Setting up CI"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "basedOnVersion": "2.22.0",
+  "intro": "A short route through the official TensorFlow docs, from the first steps to the skills used in real projects.",
+  "assumedKnowledge": [
+    "Python and NumPy basics"
+  ],
+  "steps": [
+    {
+      "title": "Train a first model",
+      "goal": "Recognise handwritten digits.",
+      "explanation": "A short example shows the whole process.",
+      "prerequisites": [],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://www.tensorflow.org/tutorials/quickstart/beginner",
+          "title": "TensorFlow 2 quickstart for beginners"
+        }
+      ]
+    },
+    {
+      "title": "Classify images",
+      "goal": "Build a network.",
+      "explanation": "Prepare images, train a model and check its predictions.",
+      "prerequisites": [
+        1
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://www.tensorflow.org/tutorials/keras/classification",
+          "title": "Basic classification: Classify images of clothing"
+        }
+      ]
+    },
+    {
+      "title": "Avoid overfitting",
+      "goal": "Do well on new data.",
+      "explanation": "A model that memorises its training data performs badly elsewhere.",
+      "prerequisites": [
+        2
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://www.tensorflow.org/tutorials/keras/overfit_and_underfit",
+          "title": "Overfit and underfit"
+        }
+      ]
+    },
+    {
+      "title": "Load data efficiently",
+      "goal": "Build input pipelines.",
+      "explanation": "tf.data reads and prepares data while the model trains.",
+      "prerequisites": [
+        3
+      ],
+      "estimatedHours": 2,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://www.tensorflow.org/guide/data",
+          "title": "tf.data: Build TensorFlow input pipelines"
+        }
+      ]
+    },
+    {
+      "title": "Save models",
+      "goal": "Reuse and share.",
+      "explanation": "Save a trained model and load it again.",
+      "prerequisites": [
+        4
+      ],
+      "estimatedHours": 1,
+      "versionNote": "",
+      "sources": [
+        {
+          "url": "https://www.tensorflow.org/tutorials/keras/save_and_load",
+          "title": "Save and load models"
+        }
+      ]
+    }
+  ]
+}
